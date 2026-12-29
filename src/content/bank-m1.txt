@@ -1,0 +1,628 @@
+#a-trans | A | 1 | trans | d22/1:3 n24/1:3 d24/1:3 d25/1:3
+Q State and explain the principle of transmissibility of a force. Draw a sketch and give its limitation.
+F geo([['p',[0,0,6,0,6,3,0,3],'body'],['a',-3,1.5,0,1.5,'F'],['a',6,1.5,9,1.5,'F'],['dl',0,1.5,6,1.5],['k',0,1.5,'A','n'],['k',6,1.5,'B','n']])
+S **Statement:** a force acting on a rigid body can be moved to any other point on its own line of action. The effect on the body as a whole (its motion or equilibrium) stays the same.
+S **Explain:** a force F pushes the block at A. Add two equal and opposite forces F at B, on the same line. They cancel, so nothing changes. Now the F at A and the opposite F at B also cancel. What is left is F acting at B. So F has simply moved from A to B.
+S **Limitation:** it works only for rigid bodies and only for external effects. It cannot be used to find internal forces. Pushing a bar at one end compresses it, but pulling it at the other end stretches it.
+
+#a-super | A | 1 | trans | d23/1:3
+Q State the principle of superposition and the principle of transmissibility of forces.
+S **Superposition:** the effect of a system of forces on a rigid body does not change if we add or remove a set of forces that are already in equilibrium. The combined effect of many forces is the sum of their separate effects.
+S **Transmissibility:** a force can be moved anywhere along its own line of action on a rigid body without changing its external effect.
+S **Link:** transmissibility is proved using superposition. We add a balanced pair of forces at the new point, and the original force cancels one of them.
+
+#a-varig | A | 1 | varig | d19/2:3 d21/2:3 n22/1:3 n23/5:3 d25/3:3 m26/2:3
+Q State and prove (explain) Varignon's theorem of moments.
+F geo([['a',0,0,6,1,'P'],['a',0,0,2,5,'Q'],['a',0,0,8,6,'R'],['dl',6,1,8,6],['dl',2,5,8,6],['k',0,0,'A','w'],['k',-1,6.5,'O','n'],['dl',-1,6.5,0,0]])
+S **Statement:** the moment of the resultant of a force system about any point is equal to the algebraic sum of the moments of the separate forces about the same point.
+S **Proof:** let P and Q act at A with resultant R. Take O as the moment centre and take the line OA as the y-axis. Let P, Q and R make angles θ_1, θ_2 and θ with the x-axis (perpendicular to OA).
+S Moment of a force about O = force × perpendicular distance = F × OA cos θ_F. So the moments are P × OA cos θ_1, Q × OA cos θ_2 and R × OA cos θ.
+S Sum of moments = OA (P cos θ_1 + Q cos θ_2) = OA (P_x + Q_x).
+S But the x-component of the resultant is R_x = P_x + Q_x. So the sum = OA × R_x = R × OA cos θ = moment of R about O. Proved.
+T Use: split an inclined force into x and y parts and take the moment of each part. No need to find the perpendicular distance.
+
+#a-fbd | A | 1 | fbd | d20/2:3 d22/2:3 a24/1:3
+Q What is a free body diagram? Why is it important? Explain with an example.
+F geo([['w',0,0,0,6],['l',0,5.5,2,2],['c',2,2,2,''],['t',2,-1.4,'Given'],['c',10,2,2,''],['a',10,2,10,-1.2,'W'],['a',10,2,8.2,5.2,'T'],['a',6,2,8,2,'R'],['t',10,-2.6,'FBD']])
+S **Definition:** a free body diagram (FBD) is a sketch of one body cut free from everything it touches. All the forces acting on it are drawn: its weight, applied loads, and a reaction at every place where a support was removed.
+S **Importance:** it shows known and unknown forces clearly, so we can write the equilibrium equations without missing a force.
+S **Example:** a ball of weight W is held by a string and rests on a smooth wall. Remove the wall and draw reaction R perpendicular to it. Remove the string and draw tension T along it, away from the ball. Draw W downwards. These three forces are the FBD.
+
+#a-fbdladder | A | 1 | fbd | d19/1:3
+Q A uniform 30 kg ladder PQ leans on a smooth wall (top P, 10 m high) and a smooth floor (foot Q, 5 m from the wall), where a small step stops the foot from sliding. A 72 kg man stands on it 8 m above the floor and a 100 kg load acts down at the top. Draw the FBD.
+F geo([['l',0,0,5,10],['a',5,10,3,10,'R_P'],['a',5,12.4,5,10,'100 kgf'],['a',4,8,4,5.4,'72 kgf'],['a',2.5,5,2.5,2.4,'30 kgf'],['a',0,-3,0,0,'R_Q'],['a',-2.4,0,0,0,'H'],['k',0,0,'Q','e'],['k',5,10,'P','e']])
+D Remove the wall: draw R_P at the top, horizontal, pushing the ladder away from the wall.
+D Remove the floor: draw R_Q upwards at the foot. The step gives a horizontal force H towards the wall. Without it a ladder on smooth surfaces cannot stand.
+D Loads: 100 kgf down at P, 72 kgf down at 8 m height (4 m from Q horizontally), 30 kgf down at the middle (2.5 m from Q horizontally).
+= R_P, R_Q and H are the unknowns. The loads are 100, 72 and 30 kgf.
+
+#a-fbdsphere | A | 1 | fbd | l21/1:3
+Q Define free body diagram. Draw the FBD of a ball of weight W held by a string and resting against a wall.
+F geo([['c',0,0,2,''],['a',0,0,0,-3.6,'W'],['a',0,0,-2,3.6,'T'],['a',-4.6,0,-2,0,'R']])
+S **Definition:** an FBD shows one body separated from its surroundings, with all the external forces acting on it.
+D Three forces act on the ball: weight W downwards at the centre, tension T along the string (pulling away from the ball), and wall reaction R perpendicular to the wall, pushing the ball away.
+S All three lines pass through the centre, so the forces are concurrent. Lami's theorem can be used.
+
+#a-fbdtwo | A | 1 | fbd | d23/2:3
+Q Two spheres rest one over the other in a smooth channel with vertical walls. Draw the FBD of each sphere.
+F geo([['w',0,8,0,0],['w',0,0,8,0],['w',8,0,8,8],['c',2.6,2.6,2.6,'1'],['c',5.4,6.98,2.6,'2']])
+D **Upper sphere (2):** weight W_2 down, reaction R_C from the wall (horizontal, towards the centre), and reaction R_D from the lower sphere (along the line joining the centres, pushing up).
+D **Lower sphere (1):** weight W_1 down, R_D from the upper sphere (same line, pushing down), R_A from the other wall (horizontal) and R_B from the floor (upwards).
+S The force between the spheres is equal and opposite on the two diagrams. That is Newton's third law.
+
+#a-fbdwedge | A | 2 | wdg | n22/3:3
+Q A 1500 N block rests on a 10° wedge and touches a vertical wall. The wedge is pushed in to lift the block. Draw the FBDs of the block and the wedge.
+F geo([['w',0,9,0,0],['w',0,0,11,0],['p',[0,1,9,2.6,9,0,0,0],'body','wedge'],['p',[0,1,5,1.9,5,7,0,7],'body2','1500 N'],['a',12,1.2,9,1.2,'P']])
+D **Block (moves up):** weight 1500 N down. Wall normal N_1 pushes away from the wall, and friction µN_1 acts down. From the wedge, normal N_2 acts at 10° to the vertical, and friction µN_2 acts along the sloping face against the block's sliding.
+D **Wedge (moves in):** push P. N_2 and µN_2 act in the opposite sense to those on the block. Floor normal N_3 acts up and friction µN_3 acts opposite to P.
+
+#a-lami | A | 1 | lami | d20/1:3 l21/2:3
+Q State and explain (prove) Lami's theorem.
+F star([['P',20],['Q',140],['R',265]],{ax:0,arcs:[[20,140,'γ'],[140,265,'α'],[265,380,'β']]})
+S **Statement:** if three concurrent coplanar forces keep a body in equilibrium, each force is proportional to the sine of the angle between the other two.
+S $\dfrac{P}{\sin\alpha}=\dfrac{Q}{\sin\beta}=\dfrac{R}{\sin\gamma}$ where α is the angle between Q and R, β between R and P, and γ between P and Q.
+S **Proof:** since the forces balance, they form a closed triangle when drawn head to tail. The angles inside this triangle are 180° - α, 180° - β and 180° - γ. Apply the sine rule. Since sin(180° - α) = sin α, we get Lami's equation.
+T Use it only when there are exactly three forces and all pull away from the point (or all push towards it).
+
+#a-signal | A | 1 | lami | j21/1:3
+Q A 500 N traffic signal hangs at P from two strings. PQ goes up to the right at 65° to the horizontal and PR goes up to the left at 40° to the horizontal. Find the tensions by Lami's theorem.
+F star([['T_PQ',65,'65°'],['T_PR',140,'40°'],['500 N',270]],{})
+D At P: T_{PQ}, T_{PR} and 500 N (down).
+E Angles between the forces: between the strings = 180 - 65 - 40 = 75°, between T_{PR} and the load = 130°, between T_{PQ} and the load = 155°.
+E T_{PQ}/sin 130° = T_{PR}/sin 155° = 500/sin 75°
+S T_{PQ} = 500 × 0.766/0.966 = 396.5 N and T_{PR} = 500 × 0.4226/0.966 = 218.8 N
+= T_{PQ} = 396.5 N, T_{PR} = 218.8 N
+
+#a-equil | A | 1 | equi | j21/2:3
+Q State the conditions of equilibrium of a coplanar concurrent force system.
+S **Analytical:** the resultant must be zero, so the sum of the components in two perpendicular directions is zero: ΣF_x = 0 and ΣF_y = 0.
+S No moment equation is needed, because all the forces pass through one point and cannot turn the body.
+S **Graphical:** when the forces are drawn head to tail, the force polygon must close.
+
+#a-23force | A | 1 | equi | d24/2:3
+Q Explain the equilibrium of two-force and three-force systems.
+F geo([['c',0,0,1.6,''],['a',-1.6,0,-5,0,'F'],['a',1.6,0,5,0,'F'],['a',13,0,10,2.4,'P'],['a',13,0,16.4,2,'Q'],['a',13,0,13,-3.4,'R'],['k',13,0,'','n']])
+S **Two forces:** a body under two forces is in equilibrium only if the forces are equal in size, opposite in direction and on the same line. Example: a lamp hanging from a wire.
+S **Three forces:** if three non-parallel forces keep a body in equilibrium, they must be coplanar and meet at one point. They also form a closed triangle, so Lami's theorem can be used.
+S If they did not meet at one point, the third force would have a moment about the meeting point of the other two, and the body would rotate.
+
+#a-systems | A | 1 | equi | d21/1:3
+Q List and explain the different systems of forces.
+S **Coplanar:** all the forces lie in one plane. Types: collinear (same line), concurrent (meet at one point), parallel, and general (neither all meeting nor all parallel).
+S **Non-coplanar (space forces):** the forces lie in different planes. Types: concurrent (tripod legs), parallel (loads on the four corners of a slab), and general.
+S **Examples:** tug of war is collinear, a lamp on two strings is coplanar concurrent, a loaded beam is coplanar parallel.
+
+#a-plaw | A | 1 | plaw | n23/1:3 m24/2:3
+Q State and prove the parallelogram law of forces.
+F geo([['a',0,0,6,0,'P'],['a',0,0,2.6,4.5,'Q'],['a',0,0,8.6,4.5,'R'],['dl',6,0,8.6,4.5],['dl',2.6,4.5,8.6,4.5],['dl',6,0,8.6,0],['dl',8.6,0,8.6,4.5],['g',0,0,1.6,0,60,'θ'],['g',0,0,3.4,0,27.6,'α'],['k',0,0,'O','w'],['k',6,0,'A','s'],['k',8.6,0,'D','s'],['k',8.6,4.5,'C','e']])
+S **Statement:** if two forces acting at a point are shown in size and direction by two adjacent sides of a parallelogram, their resultant is shown by the diagonal through that point.
+S **Proof:** extend OA to D so that CD is perpendicular to OD. Then AD = Q cos θ and CD = Q sin θ.
+S In triangle OCD: R^2 = (P + Q cos θ)^2 + (Q sin θ)^2
+S $R=\sqrt{P^2+Q^2+2PQ\cos\theta},\qquad \tan\alpha=\dfrac{Q\sin\theta}{P+Q\cos\theta}$
+
+#a-1512 | A | 1 | plaw | n24/2:3
+Q Find the resultant of 15 N and 12 N with 60° between them.
+E R = √(P^2 + Q^2 + 2PQ cos θ) = √(225 + 144 + 2 × 15 × 12 × 0.5) = √549
+S tan α = 12 sin 60°/(15 + 12 cos 60°) = 10.39/21 = 0.495, so α = 26.3°
+= R = 23.43 N at 26.3° to the 15 N force
+
+#a-129 | A | 1 | plaw | m24/1:3
+Q Find the resultant of 12 N and 9 N with 30° between them.
+E R = √(144 + 81 + 2 × 12 × 9 × cos 30°) = √412.1
+S tan α = 9 sin 30°/(12 + 9 cos 30°) = 4.5/19.79, so α = 12.8°
+= R = 20.3 N at 12.8° to the 12 N force
+
+#a-405 | A | 1 | plaw | m25/1:3
+Q The greatest and least resultants of two forces are 40 kN and 5 kN. Find the two forces.
+E The greatest resultant is when both act in the same direction: P + Q = 40. The least is when they act opposite: P - Q = 5.
+S Add: 2P = 45, so P = 22.5. Then Q = 17.5.
+= P = 22.5 kN, Q = 17.5 kN
+
+#a-600875 | A | 1 | plaw | d25/2:3
+Q Two forces 600 N and 875 N have a resultant of 1350 N. Find the angle between them.
+E R^2 = P^2 + Q^2 + 2PQ cos θ
+S 1350^2 = 600^2 + 875^2 + 2 × 600 × 875 cos θ, so cos θ = 696875/1050000 = 0.6637
+= θ = 48.4°
+
+#a-120 | A | 1 | plaw | m26/1:3
+Q Two forces act at 120°. The bigger is 40 N and the resultant is perpendicular to the smaller. Find the smaller force.
+E Let the smaller be Q. If the resultant is perpendicular to Q, the total component along Q is zero: Q + 40 cos 120° = 0
+S Q = 40 × 0.5 = 20 N
+= Smaller force = 20 N
+
+#a-root | A | 1 | plaw | n22/2:3
+Q Two forces have a resultant √10 N when at right angles and √13 N when at 60°. Find the forces.
+E At 90°: P^2 + Q^2 = 10. At 60°: P^2 + Q^2 + PQ = 13.
+S So PQ = 3. Then (P + Q)^2 = 10 + 6 = 16, which gives P + Q = 4. And (P - Q)^2 = 10 - 6 = 4, which gives P - Q = 2.
+= P = 3 N, Q = 1 N
+
+#a-ball10 | A | 1 | lami | m25/2:3
+Q A 10 N ball rests against a smooth vertical wall, held by a string at 20° to the wall. Find the tension and the wall reaction.
+F geo([['w',0,8,0,-2],['l',0,7.5,2,2],['c',2,2,2,''],['a',2,2,2,-1.6,'10 N'],['g',0,7.5,2,-90,-70,'20°']])
+E Vertical: T cos 20° = 10. Horizontal: R = T sin 20°.
+S T = 10/0.9397 = 10.64 N and R = 10 tan 20° = 3.64 N
+= T = 10.64 N, R = 3.64 N
+
+#a-tri345 | A | 1 | sqr | a24/2:3
+Q In a right triangle ABC, AB = 40 mm (horizontal) and BC = 30 mm (vertical). Forces 40, 50 and 30 N act along AB, BC and CA. Find the resultant.
+F geo([['p',[0,0,4,0,4,3],'body'],['a',0.8,-0.5,3.2,-0.5,'40 N'],['a',4.5,0.5,4.5,2.5,'50 N'],['a',2.9,2.7,1.1,1.35,'30 N'],['k',0,0,'A','w'],['k',4,0,'B','e'],['k',4,3,'C','n']])
+E CA slopes down to the left with cos = 0.8 and sin = 0.6.
+E ΣF_x = 40 - 30 × 0.8 = 16 N. ΣF_y = 50 - 30 × 0.6 = 32 N.
+S R = √(16^2 + 32^2) = 35.8 N, tan θ = 32/16 = 2, θ = 63.4°
+S Position: the moment about A = 50 × 40 = 2000 N mm, so the distance from A = 2000/35.8 = 55.9 mm.
+= R = 35.8 N at 63.4° to AB, 55.9 mm from A
+
+#a-gymnast | A | 1 | fbd | mod/5:3
+Q A gymnast hangs still from a bar held by two ropes fixed to the ceiling. Draw the forces on the gymnast and bar together.
+F geo([['l',-4,0,4,0],['a',-3,0,-3,4,'T_1'],['a',3,0,3,4,'T_2'],['a',0,0,0,-4,'W_g + W_b']])
+D Take the gymnast and bar as one body. Forces: tension T_1 up in rope 1, tension T_2 up in rope 2, and the total weight of the gymnast and bar down.
+S The grip between the hands and the bar is an internal force, so it is not shown.
+S Equilibrium: T_1 + T_2 = W_g + W_b. If the gymnast is at the middle, T_1 = T_2.
+
+#b-rope9 | B | 1 | str | d19/11a:5 d20/11a:5 m25/11a:7
+Q A 9 m rope is tied at A and B, 8 m apart at the same level. A 300 N load hangs at C, 3 m along the rope from A. What load W at D, 2 m from B, keeps CD horizontal?
+F geo([['w',-0.6,0,0.6,0],['w',7.4,0,8.6,0],['l',0,0,2.625,-1.45],['l',2.625,-1.45,6.625,-1.45],['l',6.625,-1.45,8,0],['a',2.625,-1.45,2.625,-3,'300 N'],['a',6.625,-1.45,6.625,-3,'W'],['t',1,-1.1,'3 m'],['t',4.6,-1.05,'4 m'],['t',7.8,-1.1,'2 m'],['k',0,0,'A','n'],['k',8,0,'B','n'],['k',2.625,-1.45,'C','w'],['k',6.625,-1.45,'D','e']])
+D CD = 9 - 3 - 2 = 4 m and it is horizontal. Let C be x to the right of A, D be z to the left of B, and the sag be y.
+E x + z = 8 - 4 = 4. Also y^2 = 3^2 - x^2 = 2^2 - z^2, so x^2 - z^2 = 5 and x - z = 5/4 = 1.25.
+S x = 2.625 m, z = 1.375 m, y = √(9 - 2.625^2) = 1.452 m
+E At C (tension T in CD): the ratio of horizontal to vertical is T/300 = x/y
+S T = 300 × 2.625/1.452 = 542.2 N
+E At D: T/W = z/y
+S W = 542.2 × 1.452/1.375 = 572.7 N
+= W = 572.7 N
+T This exact question has come three times. Learn it fully.
+
+#b-hex135 | B | 1 | res | d19/11b:9
+Q Forces 1, 3, 5, 7, 9 and 11 N act from the centre of a regular hexagon towards its corners, going clockwise from the top left corner. Find the resultant.
+F star([['1 N',120],['3 N',60],['5 N',0],['7 N',300],['9 N',240],['11 N',180]],{hex:1})
+D Take the x-axis along the 5 N force. The forces are at 120°, 60°, 0°, 300°, 240° and 180° from it.
+E ΣF_x = 1 cos 120° + 3 cos 60° + 5 + 7 cos 300° + 9 cos 240° - 11 = -0.5 + 1.5 + 5 + 3.5 - 4.5 - 11 = -6 N
+E ΣF_y = 1 sin 120° + 3 sin 60° - 7 sin 60° - 9 sin 60° = (1 + 3 - 7 - 9) × 0.866 = -10.39 N
+S R = √(6^2 + 10.39^2) = 12 N, tan θ = 10.39/6, θ = 60°
+= R = 12 N, pointing down-left at 60° below the negative x-axis (along the 9 N force)
+
+#b-wheel60 | B | 1 | whl | d19/12a:5 n23/12b:9
+Q A wheel of 60 cm diameter and weight 1000 N rests against a block 15 cm high. Find the least force through the centre that will just turn it over the corner, and the reaction of the block.
+F geo([['w',-5,0,8,0],['c',0,3,3,''],['p',[2.6,0,6,0,6,1.5,2.6,1.5],'body','15 cm'],['k',0,3,'C','n'],['a',0,3,2.6,7.5,'P'],['a',0,3,0,-1.6,'1000 N'],['l',0,3,2.6,1.5],['k',2.6,1.5,'A','n']])
+D When the wheel is about to turn, it leaves the floor, so the floor reaction is zero. Only the weight, P and the reaction R_A (along AC) act.
+E Let θ be the angle between CA and the vertical: cos θ = (30 - 15)/30 = 0.5, so θ = 60°.
+E Take moments about A: P × (perpendicular distance) = 1000 × 30 sin 60°. P is least when its distance from A is greatest. That happens when P is perpendicular to CA, and the distance is 30 cm.
+S P = 1000 × sin 60° = 866 N
+S Along CA: R_A = 1000 cos 60° = 500 N
+= Least P = 866 N at 60° above the horizontal (perpendicular to CA), R_A = 500 N
+
+#b-cable550 | B | 1 | str | d19/12b:9 d25/11b:7
+Q Cables carry 550 N at B and 600 N at D. AB is horizontal. BC goes up at 30° to the vertical, BD goes down to the right at 60° to the vertical, and DE goes up at 45° to the vertical. Find all the tensions.
+F geo([['w',0,1,0,-1],['l',0,0,4,0],['l',4,0,6,3.46],['w',5.2,3.46,6.8,3.46],['l',4,0,8.5,-2.6],['l',8.5,-2.6,11,-0.1],['w',10.2,-0.1,11.8,-0.1],['a',4,0,4,-3,'550 N'],['a',8.5,-2.6,8.5,-5.4,'600 N'],['k',0,0,'A','n'],['k',4,0,'B','n'],['k',6,3.46,'C','e'],['k',8.5,-2.6,'D','e'],['k',11,-0.1,'E','n']])
+D Start at D, because it has only two unknowns. BD makes 30° with the horizontal, DE makes 45°.
+E At D: T_{DE} cos 45° = T_{BD} cos 30° and T_{DE} sin 45° + T_{BD} sin 30° = 600
+S T_{BD}(0.866 + 0.5) = 600, so T_{BD} = 439.2 N and T_{DE} = 537.9 N
+E At B: T_{BC} cos 30° = 550 + T_{BD} sin 30° and T_{AB} = T_{BC} sin 30° + T_{BD} cos 30°
+S T_{BC} = 769.6/0.866 = 888.7 N and T_{AB} = 444.3 + 380.4 = 824.7 N
+= T_{AB} = 824.7 N, T_{BC} = 888.7 N, T_{BD} = 439.2 N, T_{DE} = 537.9 N
+
+#b-fourP | B | 1 | res | d20/11b:9
+Q Four forces act at O: 2 kN at 45° above +x, 5 kN at 20° below -x, 2 kN downwards, and P at angle φ above -x. Their resultant is 5 kN along +x. Find P and φ.
+F star([['2 kN',45,'45°'],['P',150,'φ'],['5 kN',200,'20°'],['2 kN',270]],{})
+E ΣF_x = 5: 2 cos 45° - 5 cos 20° + P_x = 5, so P_x = 5 - 1.414 + 4.698 = 8.284 kN
+E ΣF_y = 0: 2 sin 45° - 5 sin 20° - 2 + P_y = 0, so P_y = 2 + 1.710 - 1.414 = 2.296 kN
+S P = √(8.284^2 + 2.296^2) = 8.6 kN, tan θ = 2.296/8.284, θ = 15.5°
+= P = 8.6 kN at 15.5° above the +x axis
+! The figure draws P to the left, but P_x comes out positive. So P really acts to the right. Measured from -x as in the figure, φ = 164.5°.
+
+#b-ditch360 | B | 1 | cyl | d20/12:14
+Q Three smooth cylinders lie in a ditch 360 mm wide. A (30 N, radius 80) is at the bottom left, B (80 N, radius 120) touches the right wall, and C (40 N, radius 100) is at the top left. Find the reaction between A and the vertical wall.
+F geo([['w',0,460,0,0],['w',0,0,360,0],['w',360,0,360,460],['c',80,80,80,'A 30 N'],['c',240,200,120,'B 80 N'],['c',100,369.7,100,'C 40 N'],['d',0,-40,360,-40,'360 mm']])
+D Centres A and B: horizontal gap = 360 - 80 - 120 = 160, distance = 80 + 120 = 200. So cos α = 0.8, sin α = 0.6 (α = 36.87°).
+D Centres B and C: horizontal gap = 360 - 100 - 120 = 140, distance = 220. So cos β = 0.636, sin β = 0.771.
+E Cylinder C, vertical: R_{BC} sin β = 40, so R_{BC} = 51.85 N. (Its wall reaction is 51.85 cos β = 33 N.)
+E Cylinder B, vertical: R_{AB} sin α = 80 + R_{BC} sin β = 80 + 40 = 120
+S R_{AB} = 120/0.6 = 200 N
+E Cylinder A, horizontal: R_{wall} = R_{AB} cos α
+S R_{wall} = 200 × 0.8 = 160 N
+= Reaction between A and the wall = 160 N
+T Shortcut check: floor reaction on A = 30 + 80 + 40 = 150 N, because only A touches the floor.
+
+#b-ditch18 | B | 1 | cyl | m26/12:14
+Q Three smooth cylinders lie in a ditch 18 cm wide: A (150 N, r = 4 cm) at the bottom left, B (400 N, r = 6 cm) on the right wall and C (200 N, r = 5 cm) at the top left. Find the reaction between A and the vertical wall.
+F geo([['w',0,23,0,0],['w',0,0,18,0],['w',18,0,18,23],['c',4,4,4,'A 150 N'],['c',12,10,6,'B 400 N'],['c',5,18.49,5,'C 200 N'],['d',0,-2,18,-2,'18 cm']])
+D A and B: horizontal gap = 18 - 4 - 6 = 8, distance = 10. So cos α = 0.8, sin α = 0.6.
+D B and C: horizontal gap = 18 - 5 - 6 = 7, distance = 11. So cos β = 0.636, sin β = 0.771.
+E Cylinder C, vertical: R_{BC} sin β = 200, so R_{BC} = 259.3 N
+E Cylinder B, vertical: R_{AB} sin α = 400 + 200 = 600
+S R_{AB} = 600/0.6 = 1000 N
+E Cylinder A, horizontal: R_{wall} = R_{AB} cos α = 1000 × 0.8
+= Reaction between A and the wall = 800 N
+
+#b-roll75 | B | 1 | cyl | j21/11:14
+Q Two smooth 75 N rollers rest on a 45° incline against a vertical wall. Find the reactions at the wall (A) and at the two plane contacts (B under the lower roller, C under the upper one).
+F geo([['w',0,9,0,0],['w',0,0,9,9],['c',1.6,3.86,1.6,''],['c',3.86,6.12,1.6,''],['k',0,3.86,'A','w'],['k',2.73,2.73,'B','e'],['k',5,5,'C','e'],['g',0,0,1.6,0,45,'45°'],['l',0,0,4,0]])
+D Upper roller: weight 75, plane reaction R_C, push Q from the lower roller (along the slope).
+E Perpendicular to the plane: R_C = 75 cos 45° = 53.03 N. Along the plane: Q = 75 sin 45° = 53.03 N.
+D Lower roller: weight 75, Q down the slope, R_B from the plane, R_A from the wall (horizontal).
+E Along the plane: R_A cos 45° = 75 sin 45° + Q = 106.07
+S R_A = 106.07/0.7071 = 150 N
+E Perpendicular to the plane: R_B = 75 cos 45° + R_A sin 45°
+S R_B = 53.03 + 106.07 = 159.1 N
+= R_A = 150 N, R_B = 159.1 N, R_C = 53.03 N
+
+#b-roll50 | B | 1 | cyl | n24/12:14
+Q Two smooth 50 N rollers rest on a 30° incline against a vertical wall. Find the reactions at A (wall), B (plane, lower roller) and C (plane, upper roller).
+F geo([['w',0,8,0,0],['w',0,0,10.4,6],['c',1.6,2.77,1.6,''],['c',4.37,4.37,1.6,''],['k',0,2.77,'A','w'],['k',2.4,1.39,'B','e'],['k',5.17,2.98,'C','e'],['g',0,0,2.4,0,30,'30°'],['l',0,0,5,0]])
+D Upper roller: weight 50, R_C from the plane, Q from the lower roller (along the slope).
+E R_C = 50 cos 30° = 43.3 N and Q = 50 sin 30° = 25 N
+D Lower roller: weight 50, Q down the slope, R_A horizontal, R_B perpendicular to the plane.
+E Along the plane: R_A cos 30° = 50 sin 30° + 25 = 50
+S R_A = 50/0.866 = 57.74 N
+E Perpendicular to the plane: R_B = 50 cos 30° + R_A sin 30° = 43.3 + 28.87
+= R_A = 57.74 N, R_B = 72.17 N, R_C = 43.3 N
+
+#b-roll100 | B | 1 | cyl | mod/11:14
+Q Two smooth 100 N rollers are supported by a plane inclined at 30° with the vertical, and a vertical wall. Find the reactions at A (wall), B and C (plane).
+F geo([['w',0,9,0,0],['w',0,0,4.9,8.5],['c',1.2,4.48,1.2,''],['c',2.4,6.56,1.2,''],['k',0,4.48,'A','w'],['k',2.24,3.88,'B','e'],['k',3.44,5.96,'C','e'],['g',0,0,3,60,90,'30°']])
+D 30° with the vertical means 60° with the horizontal.
+E Upper roller: R_C = 100 cos 60° = 50 N, Q = 100 sin 60° = 86.6 N
+E Lower roller, along the plane: R_A cos 60° = 100 sin 60° + 86.6 = 173.2
+S R_A = 173.2/0.5 = 346.4 N
+E Lower roller, perpendicular to the plane: R_B = 100 cos 60° + R_A sin 60° = 50 + 300
+= R_A = 346.4 N, R_B = 350 N, R_C = 50 N
+! The syllabus figure looks like 30° with the horizontal. With that reading the answers are 115.5, 144.3 and 86.6 N. Follow the words of the question.
+
+#b-roll400 | B | 1 | cyl | d24/12:14
+Q Two identical smooth 400 N rollers rest on a 30° incline. A wall at right angles to the incline stops them at the lower end. Find the reactions at A (plane, upper roller), B (plane, lower roller) and C (wall).
+F geo([['w',-1.8,3.12,0,0],['w',0,0,9.5,5.48],['c',0.585,2.186,1.6,''],['c',3.357,3.786,1.6,''],['k',-0.8,1.386,'C','w'],['k',1.386,0.8,'B','e'],['k',4.157,2.4,'A','e'],['g',0,0,3,0,30,'30°'],['l',0,0,5,0]])
+D The wall is at right angles to the plane, so its reaction R_C acts along the slope.
+E Upper roller: R_A = 400 cos 30° = 346.4 N. Its push on the lower roller is Q = 400 sin 30° = 200 N.
+E Lower roller, along the plane: R_C = 400 sin 30° + Q = 200 + 200
+S R_C = 400 N
+E Lower roller, perpendicular to the plane: R_B = 400 cos 30° = 346.4 N (R_C and Q have no part in this direction)
+= R_A = 346.4 N, R_B = 346.4 N, R_C = 400 N
+
+#b-sq6 | B | 1 | sqr | j21/12:14
+Q ABCD is a 6 m square with A at the top left, lettered clockwise. Forces 1.5, 3, 12, 7.5, 7.5√2 and 3√2 kN act along AB, BC, CD, DA, AC and DB. Find the resultant force and the resultant moment about D.
+F geo([['p',[0,0,6,0,6,6,0,6],'body'],['a',1.5,6.5,4.5,6.5,'1.5'],['a',6.5,4.5,6.5,1.5,'3'],['a',4.5,-0.5,1.5,-0.5,'12'],['a',-0.5,1.5,-0.5,4.5,'7.5'],['a',0,6,3.6,2.4,'7.5√2'],['a',0,0,2.2,2.2,'3√2'],['l',0,0,6,6],['l',0,6,6,0],['k',0,6,'A','n'],['k',6,6,'B','n'],['k',6,0,'C','s'],['k',0,0,'D','s']])
+E Diagonal parts: 7.5√2 along AC gives 7.5 right and 7.5 down. 3√2 along DB gives 3 right and 3 up.
+E ΣF_x = 1.5 - 12 + 7.5 + 3 = 0
+E ΣF_y = -3 + 7.5 - 7.5 + 3 = 0
+S The resultant force is zero, but the forces can still turn the square.
+E Moments about D (CD, DA and DB pass through D, so they give zero): AB gives 1.5 × 6 = 9 clockwise, BC gives 3 × 6 = 18 clockwise, AC gives 7.5 × 6 = 45 clockwise
+S Total = 9 + 18 + 45 = 72 kN m clockwise
+= Resultant force = 0. The system is a couple of 72 kN m, clockwise.
+
+#b-roller300 | B | 1 | whl | l21/11:14
+Q A roller of radius 300 mm and weight 1000 N is to be pulled over a block 150 mm high. Find the horizontal force needed (i) at the centre, (ii) at the top of the vertical diameter.
+F geo([['w',-5,0,8,0],['c',0,3,3,''],['p',[2.6,0,6,0,6,1.5,2.6,1.5],'body','150 mm'],['k',0,3,'C','n'],['a',0,3,4.6,3,'P'],['a',0,6,4.6,6,'P′'],['a',0,3,0,-1.6,'1000 N'],['k',2.6,1.5,'A','n']])
+D When the roller is about to climb, the floor reaction is zero. Take moments about the corner A so that its reaction drops out.
+E Horizontal distance of the centre from A = √(300^2 - 150^2) = 259.8 mm
+E (i) P at the centre: height above A = 300 - 150 = 150 mm. P × 150 = 1000 × 259.8
+S P = 1732 N
+E (ii) P at the top: height above A = 600 - 150 = 450 mm. P × 450 = 1000 × 259.8
+S P = 577.4 N
+= (i) 1732 N at the centre, (ii) 577.4 N at the top
+T A bigger lever arm needs less force. That is why pulling at the top is three times easier.
+
+#b-hang5 | B | 1 | str | l21/12a:5
+Q A cord ABCD carries P = 5 kg at B and Q = m kg at C. AB has slope 4 down in 3 across, BC rises at 30° from B, and CD rises at 70° to the horizontal. Find the mass of Q.
+F geo([['w',-0.8,4,0.8,4],['l',0,4,3,0],['l',3,0,6.46,2],['l',6.46,2,7.9,6],['w',7.1,6,8.7,6],['a',3,0,3,-2,'5 kg'],['a',6.46,2,6.46,-0.6,'m kg'],['k',0,4,'A','n'],['k',3,0,'B','w'],['k',6.46,2,'C','e'],['k',7.9,6,'D','n']])
+E At B, horizontal: T_{AB} × 3/5 = T_{BC} cos 30°, so T_{AB} = 1.443 T_{BC}
+E At B, vertical: T_{AB} × 4/5 + T_{BC} sin 30° = 5 × 9.81 = 49.05
+S 1.655 T_{BC} = 49.05, so T_{BC} = 29.64 N
+E At C, horizontal: T_{CD} cos 70° = T_{BC} cos 30°
+S T_{CD} = 25.67/0.342 = 75.06 N
+E At C, vertical: T_{CD} sin 70° = T_{BC} sin 30° + mg (BC pulls C downwards)
+S mg = 70.53 - 14.82 = 55.71 N, so m = 5.68 kg
+= Mass of Q = 5.68 kg
+
+#b-hexorder | B | 1 | sqr | l21/12b:9
+Q Forces 10, 12, 15, 12, 16 and 10 kN act along the sides of a regular hexagon of side 2 m, taken in order. Find the resultant and its direction.
+F geo([['p',[0,0,2,0,3,1.73,2,3.46,0,3.46,-1,1.73],'body'],['a',0.3,-0.3,1.7,-0.3,'10'],['a',2.4,0.2,3.1,1.4,'12'],['a',3.1,2.1,2.4,3.3,'15'],['a',1.7,3.8,0.3,3.8,'12'],['a',-0.4,3.3,-1.1,2.1,'16'],['a',-1.1,1.4,-0.4,0.2,'10']])
+D Taken in order, the sides point at 0°, 60°, 120°, 180°, 240° and 300°.
+E ΣF_x = 10 + 12 cos 60° - 15 cos 60° - 12 - 16 cos 60° + 10 cos 60° = -6.5 kN
+E ΣF_y = (12 + 15 - 16 - 10) sin 60° = 0.866 kN
+S R = √(6.5^2 + 0.866^2) = 6.56 kN, tan θ = 0.866/6.5, θ = 7.6° above the negative x-axis
+S Position (extra): every side is √3 m from the centre, so the moment about the centre = 75 × 1.732 = 129.9 kN m, and the distance = 129.9/6.56 = 19.8 m.
+= R = 6.56 kN, acting to the left and 7.6° above the horizontal
+
+#b-bolt1300 | B | 1 | res | d21/11a:7
+Q Forces 650 N (vertical) and 850 N (at θ from the vertical) act at a point. The resultant is 1300 N. Find θ and the direction of the resultant.
+F star([['650 N',90],['850 N',29.6]],{arcs:[[29.6,90,'θ']]})
+E R^2 = P^2 + Q^2 + 2PQ cos θ
+S 1300^2 = 650^2 + 850^2 + 2 × 650 × 850 cos θ, so cos θ = 545000/1105000 = 0.4932 and θ = 60.45°
+E Direction from the 650 N force: tan α = Q sin θ/(P + Q cos θ)
+S tan α = 850 × 0.8699/(650 + 850 × 0.4932) = 739.5/1069.2, so α = 34.7°
+= θ = 60.45°. The resultant is 34.7° from the vertical (55.3° from the horizontal).
+
+#b-bolt4 | B | 1 | res | d21/11b:7
+Q Four forces act on a bolt: 150 kN up, 250 kN up-right on a slope of 3 up in 4 across, 280 kN to the right, and 310 kN at 35° below the horizontal to the right. Find the resultant.
+F star([['150 kN',90],['250 kN',36.9,'3:4'],['280 kN',0],['310 kN',-35,'35°']],{})
+E Slope 3 in 4 means cos = 0.8 and sin = 0.6.
+E ΣF_x = 250 × 0.8 + 280 + 310 cos 35° = 200 + 280 + 253.9 = 733.9 kN
+E ΣF_y = 150 + 250 × 0.6 - 310 sin 35° = 150 + 150 - 177.8 = 122.2 kN
+S R = √(733.9^2 + 122.2^2) = 744 kN, tan θ = 122.2/733.9, θ = 9.45°
+= R = 744 kN at 9.45° above the horizontal, to the right
+
+#b-two190 | B | 1 | cyl | d21/12:14
+Q Sphere 1 (75 N, radius 40 mm) sits at the bottom left of a channel 190 mm wide. Sphere 2 (250 N, radius 60 mm) rests on it and touches the right wall. Find the reactions at P (right wall), Q (between the spheres), R (left wall) and S (floor).
+F geo([['w',0,190,0,0],['w',0,0,190,0],['w',190,0,190,190],['c',40,40,40,'75 N'],['c',130,83.6,60,'250 N'],['k',0,40,'R','w'],['k',40,0,'S','s'],['k',190,83.6,'P','e'],['k',76,57.4,'Q','n'],['d',0,-30,190,-30,'190 mm']])
+D Join the centres: horizontal gap = 190 - 40 - 60 = 90, distance = 100. So cos θ = 0.9, sin θ = 0.436, θ = 25.84°.
+E Sphere 2, vertical: R_Q sin θ = 250
+S R_Q = 250/0.436 = 573.5 N
+E Sphere 2, horizontal: R_P = R_Q cos θ
+S R_P = 573.5 × 0.9 = 516.2 N
+E Sphere 1, horizontal: R_R = R_Q cos θ = 516.2 N. Vertical: R_S = 75 + R_Q sin θ = 75 + 250
+= R_P = 516.2 N, R_Q = 573.5 N, R_R = 516.2 N, R_S = 325 N
+
+#b-sq5 | B | 1 | sqr | n22/11a:7
+Q ABCD is a 5 m square (A bottom left, B bottom right). Forces: 50 N to the left at A, 100 N upwards at the middle of the top side, 50 N to the right at the top right corner, and 75 N down-right at 45° at the bottom right corner. Find the resultant and its position from A.
+F geo([['p',[0,0,5,0,5,5,0,5],'body'],['a',0,0,-2,0,'50 N'],['a',2.5,5,2.5,7.4,'100 N'],['a',5,5,7,5,'50 N'],['a',5,0,6.7,-1.7,'75 N'],['k',0,0,'A','s'],['k',5,0,'B','n'],['d',0,-2.6,5,-2.6,'5 m']])
+E ΣF_x = -50 + 50 + 75 cos 45° = 53.03 N
+E ΣF_y = 100 - 75 sin 45° = 46.97 N
+S R = √(53.03^2 + 46.97^2) = 70.84 N, tan θ = 46.97/53.03, θ = 41.5°
+E Moments about A (anticlockwise +): 100 × 2.5 - 50 × 5 - 53.03 × 5 = -265.2 N m
+S Distance of R from A = 265.2/70.84 = 3.74 m
+= R = 70.84 N at 41.5° above the horizontal, 3.74 m from A (clockwise moment)
+
+#b-sphere2r | B | 1 | str | n22/11b:7
+Q A sphere of weight W hangs by a string AC tied to a smooth wall. The length AC (to the centre) is twice the radius. Find the tension and the wall reaction.
+F geo([['w',0,8,0,-1],['l',0,5.46,2,2],['c',2,2,2,'C'],['a',2,2,2,-1.6,'W'],['k',0,5.46,'A','w'],['g',0,5.46,1.6,-90,-60,'θ']])
+D Let θ be the angle between the string and the wall. sin θ = radius/AC = r/2r = 0.5, so θ = 30°.
+E Vertical: T cos 30° = W. Horizontal: R = T sin 30°.
+S T = W/0.866 = 1.155 W and R = 1.155 W × 0.5 = 0.577 W
+= T = 1.155 W, R = 0.577 W
+
+#b-pyr50 | B | 1 | cyl | n22/12:14
+Q Two 50 N cylinders of radius 20 cm lie on a smooth floor, their centres A and B joined by a 40 cm string. A 100 N cylinder of the same radius rests on top. Find the force in the string and the floor pressures at D and E.
+F geo([['w',-4,0,8,0],['c',0,2,2,''],['c',4,2,2,''],['c',2,5.46,2,'100 N'],['l',0,2,4,2],['k',0,2,'A','n'],['k',4,2,'B','n'],['k',0,0,'D','s'],['k',4,0,'E','s']])
+D The three centres are 40 cm apart, so they form an equilateral triangle. The contact forces are at 60° to the horizontal.
+E Top cylinder, vertical: 2N sin 60° = 100
+S N = 57.74 N
+E Lower cylinder, horizontal: T = N cos 60°
+S T = 28.87 N
+E Lower cylinder, vertical: R = 50 + N sin 60° = 50 + 50
+= String force = 28.87 N. Floor pressure at D and at E = 100 N each.
+
+#b-pyr1000 | B | 1 | cyl | m24/11:14
+Q Two 1000 N cylinders of radius 15 cm lie on a smooth floor with their centres joined by a 40 cm string. A 2000 N cylinder of radius 15 cm rests on them. Find the tension in the string and the pressures at all contact points.
+F geo([['w',-4,0,8,0],['c',0,1.5,1.5,''],['c',4,1.5,1.5,''],['c',2,3.74,1.5,'2000 N'],['l',0,1.5,4,1.5],['t',0,0.7,'1000 N'],['t',4,0.7,'1000 N'],['t',2,1.05,'40 cm']])
+D Centre to centre distance = 15 + 15 = 30 cm. Half the string = 20 cm. So cos θ = 20/30 and θ = 48.19°, sin θ = 0.745.
+E Top cylinder, vertical: 2N sin θ = 2000
+S N = 1000/0.745 = 1341.6 N (pressure at each contact with the top cylinder)
+E Lower cylinder, horizontal: T = N cos θ
+S T = 1341.6 × 0.667 = 894.4 N
+E Lower cylinder, vertical: R = 1000 + N sin θ = 1000 + 1000
+= T = 894.4 N, contact pressure = 1341.6 N, floor reaction = 2000 N at each lower cylinder
+
+#b-stringE | B | 1 | str | d22/11a:9
+Q String ABCDE is fixed at A, has weights W_1 at B and W_2 at C, and passes over a smooth peg D with 1000 N at the end E. BC slopes down from B at 20° to the horizontal, angle ABC = 150° and angle BCD = 120°. Find the tensions and the two weights.
+F geo([['w',-0.8,3.6,0.8,3.6],['l',0,3.6,3,0],['l',3,0,8,-1.82],['l',8,-1.82,12,1.54],['o',12,1.3,0.25],['a',12.25,1.3,12.25,-1.4,'1000 N'],['a',3,0,3,-2.2,'W_1'],['a',8,-1.82,8,-4,'W_2'],['k',0,3.6,'A','n'],['k',3,0,'B','w'],['k',8,-1.82,'C','n'],['k',12,1.54,'D','n']])
+D Angles with the horizontal: BC = 20°, AB = 180 - 150 + 20 = 50°, CD = 180 - 120 - 20 = 40°. The peg is smooth, so T_{CD} = T_{DE} = 1000 N.
+E At C, horizontal: T_{BC} cos 20° = 1000 cos 40°
+S T_{BC} = 766/0.9397 = 815.2 N
+E At C, vertical: W_2 = T_{BC} sin 20° + 1000 sin 40°
+S W_2 = 278.8 + 642.8 = 921.6 N
+E At B, horizontal: T_{AB} cos 50° = T_{BC} cos 20° = 766
+S T_{AB} = 1191.8 N
+E At B, vertical: W_1 = T_{AB} sin 50° - T_{BC} sin 20°
+S W_1 = 912.9 - 278.8 = 634.1 N
+= T_{AB} = 1191.8 N, T_{BC} = 815.2 N, T_{CD} = T_{DE} = 1000 N, W_1 = 634.1 N, W_2 = 921.6 N
+
+#b-res200 | B | 1 | res | d22/11b:5 m25/11b:7
+Q Four forces act at a point: 200 N up-right (slope 1 up in 2 across), 120 N up-left (slope 4 up in 3 across), 50 N at 60° below the negative x-axis, and 100 N down-right at 40° from the vertical. Find the resultant.
+F star([['200 N',26.57,'1:2'],['120 N',126.87,'4:3'],['50 N',240,'60°'],['100 N',310,'50°']],{})
+D Angles from +x: 200 N at 26.57°, 120 N at 126.87°, 50 N at 240°, 100 N at 310°.
+E ΣF_x = 200 × 0.894 - 120 × 0.6 - 50 × 0.5 + 100 × 0.643 = 178.9 - 72 - 25 + 64.3 = 146.2 N
+E ΣF_y = 200 × 0.447 + 120 × 0.8 - 50 × 0.866 - 100 × 0.766 = 89.4 + 96 - 43.3 - 76.6 = 65.5 N
+S R = √(146.2^2 + 65.5^2) = 160.2 N, tan θ = 65.5/146.2, θ = 24.15°
+= R = 160.2 N at 24.15° above the +x axis
+
+#b-two90 | B | 1 | cyl | d22/12a:9
+Q Two spheres, each 1000 N and 25 cm radius, rest one over the other in a channel 90 cm wide with vertical smooth walls. Find the reactions at the contact points A (left wall), B (floor) and C (right wall).
+F geo([['w',0,95,0,0],['w',0,0,90,0],['w',90,0,90,95],['c',25,25,25,'1'],['c',65,55,25,'2'],['k',0,25,'A','w'],['k',25,0,'B','s'],['k',90,55,'C','e'],['d',0,-14,90,-14,'90 cm']])
+D Join the centres: horizontal gap = 90 - 25 - 25 = 40, distance = 50. So cos θ = 0.8, sin θ = 0.6.
+E Upper sphere, vertical: R_D sin θ = 1000
+S R_D = 1666.7 N (between the spheres)
+E Upper sphere, horizontal: R_C = R_D cos θ = 1333.3 N
+E Lower sphere: R_A = R_D cos θ = 1333.3 N and R_B = 1000 + R_D sin θ = 1000 + 1000
+= R_A = 1333.3 N, R_B = 2000 N, R_C = 1333.3 N
+
+#b-hexmom | B | 1 | sqr | d22/12b:5
+Q Forces 15, 20, 25, 35 and 45 N act at corner O of a regular hexagon towards the other corners, taken anticlockwise from the horizontal side. Find the total moment about a point A, 5 m to the left of O on the horizontal line.
+F geo([['p',[0,0,3,0,4.5,2.6,3,5.2,0,5.2,-1.5,2.6],'body'],['a',0,0,3,0,'15'],['a',0,0,4.5,2.6,'20'],['a',0,0,3,5.2,'25'],['a',0,0,0,5.2,'35'],['a',0,0,-1.5,2.6,'45'],['l',0,0,-6,0],['k',-6,0,'A','n'],['k',0,0,'O','s'],['d',-6,-1.6,0,-1.6,'5 m']])
+D The forces are at 0°, 30°, 60°, 90° and 120° to the horizontal.
+E By Varignon, the moment about A = (sum of vertical parts) × 5. The horizontal parts pass through A.
+E ΣF_y = 0 + 20 sin 30° + 25 sin 60° + 35 + 45 sin 120° = 10 + 21.65 + 35 + 38.97 = 105.6 N
+S Moment = 105.6 × 5 = 528.1 N m
+= 528.1 N m, anticlockwise
+
+#b-two100 | B | 1 | str | n23/11a:9
+Q Two people hold a 100 kg load hanging at O with ropes over smooth pulleys. The ropes at O make 30° (to P, left) and 45° (to Q, right) with the horizontal. Find the pulls P and Q.
+F star([['P',150,'30°'],['Q',45,'45°'],['981 N',270]],{})
+D At O: P along the left rope, Q along the right rope, weight 100 × 9.81 = 981 N down.
+E Lami's theorem. Angle between P and Q = 105°, between Q and the weight = 135°, between P and the weight = 120°.
+E P/sin 135° = Q/sin 120° = 981/sin 105°
+S P = 981 × 0.7071/0.9659 = 718.1 N and Q = 981 × 0.866/0.9659 = 879.5 N
+= P = 718.1 N, Q = 879.5 N
+
+#b-gl17 | B | 1 | res | n23/11b:5
+Q The greatest and least resultants of two forces are 17 N and 3 N. Find the angle between them when their resultant is √149 N.
+E F_1 + F_2 = 17 and F_1 - F_2 = 3, so F_1 = 10 N and F_2 = 7 N
+E R^2 = F_1^2 + F_2^2 + 2F_1F_2 cos θ
+S 149 = 100 + 49 + 140 cos θ, so cos θ = 0
+= θ = 90°
+! The paper prints "149 N". That is impossible, because the greatest resultant is only 17 N. It must be √149 N.
+
+#b-hook | B | 1 | res | n23/12a:5
+Q A hook at A carries 60 N pulling down-left at 20° to the vertical and 25 N pulling down-right at 35° to the vertical. Find the resultant.
+F star([['60 N',250],['25 N',305]],{arcs:[[250,270,'20°'],[270,305,'35°']]})
+E ΣF_x = 25 sin 35° - 60 sin 20° = 14.34 - 20.52 = -6.18 N
+E ΣF_y = -(25 cos 35° + 60 cos 20°) = -(20.48 + 56.38) = -76.86 N
+S R = √(6.18^2 + 76.86^2) = 77.1 N, tan θ = 6.18/76.86, θ = 4.6° from the vertical
+= R = 77.1 N, downwards, 4.6° to the left of the vertical
+
+#b-light15 | B | 1 | str | d23/11a:7
+Q A 15 N light hangs at C from two strings: BC at 45° to the wall and AC at 60° to the ceiling. Find the tensions.
+F star([['T_AC',60,'60°'],['T_BC',135,'45°'],['15 N',270]],{})
+D BC makes 45° with the horizontal, AC makes 60° with the horizontal.
+E Angle between the strings = 180 - 45 - 60 = 75°. Lami's theorem: T_{AC}/sin 135° = T_{BC}/sin 150° = 15/sin 75°
+S T_{AC} = 15 × 0.7071/0.9659 = 10.98 N and T_{BC} = 15 × 0.5/0.9659 = 7.76 N
+= T_{AC} = 10.98 N, T_{BC} = 7.76 N
+
+#b-hexv | B | 1 | res | d23/11b:7
+Q Forces 10, 15, 20, 25 and 30 N act from one corner of a regular hexagon towards the other five corners, in order. Find the size and direction of the resultant.
+F star([['10 N',0],['15 N',30],['20 N',60],['25 N',90],['30 N',120]],{})
+D From one corner of a hexagon, the other corners are at 0°, 30°, 60°, 90° and 120°.
+E ΣF_x = 10 + 15 cos 30° + 20 cos 60° + 0 - 30 cos 60° = 10 + 12.99 + 10 - 15 = 17.99 N
+E ΣF_y = 15 sin 30° + 20 sin 60° + 25 + 30 sin 60° = 7.5 + 17.32 + 25 + 25.98 = 75.8 N
+S R = √(17.99^2 + 75.8^2) = 77.9 N, tan θ = 75.8/17.99, θ = 76.6°
+= R = 77.9 N at 76.6° to the 10 N force
+
+#b-three180 | B | 1 | cyl | d23/12:14
+Q Three 100 N cylinders of 80 mm diameter lie in a channel 180 mm wide: B and C on the floor touching the walls, A on top. Find the force of A on B, B on the base and B on the wall.
+F geo([['w',0,150,0,0],['w',0,0,180,0],['w',180,0,180,150],['c',40,40,40,'B'],['c',140,40,40,'C'],['c',90,102.4,40,'A'],['d',0,-24,180,-24,'180 mm']])
+D Gap between centres B and C = 180 - 40 - 40 = 100 mm. AB = 80 mm. So cos θ = 50/80 = 0.625, θ = 51.32°, sin θ = 0.781.
+E Cylinder A, vertical: 2R sin θ = 100
+S R = 50/0.781 = 64.05 N
+E Cylinder B, vertical: N_{base} = 100 + R sin θ = 100 + 50 = 150 N
+E Cylinder B, horizontal: N_{wall} = R cos θ
+S N_{wall} = 64.05 × 0.625 = 40.03 N
+= (i) A on B = 64.05 N, (ii) B on the base = 150 N, (iii) B on the wall = 40.03 N
+
+#b-str1000 | B | 1 | str | a24/11a:7
+Q String ABCD carries 1000 N at B and 1000 N at C. AB is at 30° to the vertical, BC makes 120° with the upward vertical at B (it slopes down to the right), and CD is at 60° to the vertical. Find the tensions.
+F geo([['w',-0.8,5.2,0.8,5.2],['l',0,5.2,3,0],['l',3,0,7.33,-2.5],['l',7.33,-2.5,13,0.77],['w',12.2,0.77,13.8,0.77],['a',3,0,3,-2.4,'1000 N'],['a',7.33,-2.5,7.33,-5,'1000 N'],['k',0,5.2,'A','n'],['k',3,0,'B','w'],['k',7.33,-2.5,'C','n'],['k',13,0.77,'D','n'],['g',0,5.2,1.7,-90,-60,'30°']])
+D BC is 30° below the horizontal.
+E At B, horizontal: T_{AB} sin 30° = T_{BC} cos 30°, so T_{AB} = 1.732 T_{BC}
+E At B, vertical: T_{AB} cos 30° = 1000 + T_{BC} sin 30°
+S 1.5 T_{BC} - 0.5 T_{BC} = 1000, so T_{BC} = 1000 N and T_{AB} = 1732 N
+E At C, horizontal: T_{CD} sin 60° = T_{BC} cos 30°
+S T_{CD} = 1000 N
+S Check at C, vertical: 1000 cos 60° + 1000 sin 30° = 1000 N. Correct.
+= T_{AB} = 1732 N, T_{BC} = 1000 N, T_{CD} = 1000 N
+
+#b-p2p3p | B | 1 | sqr | a24/11b:7
+Q Forces P, 2P, 3P and 4P act along the sides of a square ABCD of side a, taken in order. Find the size, direction and position of the resultant.
+F geo([['p',[0,0,4,0,4,4,0,4],'body'],['a',1,-0.5,3,-0.5,'P'],['a',4.5,1,4.5,3,'2P'],['a',3,4.5,1,4.5,'3P'],['a',-0.5,3,-0.5,1,'4P'],['k',0,0,'A','s'],['k',4,0,'B','s'],['k',4,4,'C','n'],['k',0,4,'D','n']])
+E ΣF_x = P - 3P = -2P. ΣF_y = 2P - 4P = -2P.
+S R = √(4P^2 + 4P^2) = 2√2 P = 2.83P, tan θ = 1, θ = 45° (pointing down-left)
+E Moments about A: P and 4P pass through A. So ΣM_A = 2P × a + 3P × a = 5Pa (anticlockwise)
+S Distance from A = 5Pa/(2.83P) = 1.77a
+= R = 2.83P, at 45° below the negative x-axis, 1.77a from A
+
+#b-ch200 | B | 1 | cyl | a24/12:14
+Q Cylinder P (100 mm diameter, 200 N) and cylinder Q (180 mm diameter, 500 N) rest in a channel of base 180 mm. One side is vertical, the other is inclined at 60°. P touches the vertical side and rests on Q. Find the pressures at all four contact points.
+F geo([['w',-90,156,0,0],['w',0,0,180,0],['w',180,0,180,300],['c',51.96,90,90,'Q 500 N'],['c',130,206.2,50,'P 200 N'],['g',0,0,40,120,180,'60°'],['dl',0,0,-60,0],['d',0,-40,180,-40,'180 mm']])
+D Q touches the base and the inclined side. Its centre is 90 tan 30° = 51.96 mm from the corner.
+D P's centre is 50 mm from the vertical side. Horizontal gap of the centres = 180 - 51.96 - 50 = 78.04 mm, distance = 90 + 50 = 140 mm. So cos θ = 0.557, θ = 56.12°, sin θ = 0.830.
+E P, vertical: R_1 sin θ = 200
+S R_1 = 240.9 N (between P and Q)
+E P, horizontal: R_2 = R_1 cos θ
+S R_2 = 134.3 N (vertical wall)
+E Q, horizontal: R_3 sin 60° = R_1 cos θ = 134.3
+S R_3 = 155 N (inclined side)
+E Q, vertical: R_4 + R_3 cos 60° = 500 + R_1 sin θ = 700
+S R_4 = 700 - 77.5 = 622.5 N (base)
+= Between P and Q 240.9 N, vertical wall 134.3 N, inclined side 155 N, base 622.5 N
+
+#b-ch15 | B | 1 | cyl | m25/12:14
+Q Ball A (10 cm diameter, 15 N) touches a vertical wall at D and rests on ball B (18 cm diameter, 45 N). B touches an inclined wall (60° to the horizontal) at E and the floor at Q. The base is 18 cm wide. Find the reactions at E, Q and D.
+F geo([['w',-9,15.6,0,0],['w',0,0,18,0],['w',18,0,18,30],['c',5.2,9,9,'B 45 N'],['c',13,20.62,5,'A 15 N'],['k',18,20.62,'D','e'],['k',-2.6,4.5,'E','w'],['k',5.2,0,'Q','s'],['d',0,-4,18,-4,'18 cm']])
+D B's centre is 9 tan 30° = 5.2 cm from the corner. Horizontal gap of the centres = 18 - 5.2 - 5 = 7.8 cm, distance = 9 + 5 = 14 cm. So cos θ = 0.557, θ = 56.12°.
+E Ball A, vertical: R sin θ = 15
+S R = 18.07 N (between the balls)
+E Ball A, horizontal: R_D = R cos θ
+S R_D = 10.07 N
+E Ball B, horizontal: R_E sin 60° = R cos θ
+S R_E = 10.07/0.866 = 11.63 N
+E Ball B, vertical: R_Q + R_E cos 60° = 45 + 15 = 60
+S R_Q = 60 - 5.81 = 54.19 N
+= R_D = 10.07 N, R_E = 11.63 N, R_Q = 54.19 N
+T Same figure as January 2024 with new weights.
+
+#b-res1000 | B | 1 | res | m24/12:14
+Q Four coplanar forces act at a point: 1000 N along +x, 2000 N at 60° above +x, 5196 N at 30° above -x, and 4000 N at 60° below +x. Find the size and direction of the resultant.
+F star([['1000 N',0],['2000 N',60,'60°'],['5196 N',150,'30°'],['4000 N',300,'60°']],{})
+D Draw the x and y axes and mark each force with its angle.
+E ΣF_x = 1000 + 2000 cos 60° - 5196 cos 30° + 4000 cos 60° = 1000 + 1000 - 4499.9 + 2000 = -499.9 N
+E ΣF_y = 2000 sin 60° + 5196 sin 30° - 4000 sin 60° = 1732 + 2598 - 3464.1 = 865.9 N
+S R = √(499.9^2 + 865.9^2) = 999.9 N, tan θ = 865.9/499.9, θ = 60°
+= R = 1000 N, up and to the left at 60° above the negative x-axis (120° from +x)
+
+#b-hexeq | B | 1 | sqr | n24/11:14
+Q At corner A of a regular hexagon ABCDEF, forces 4, F_1, F_2, 9 and 8 kN act along AB, CA, AD, AE and FA. A is in equilibrium. Find F_1 and F_2.
+F star([['4 kN',0],['F_1',210],['F_2',60],['9 kN',90],['8 kN',300]],{})
+D Take AB along x. From A: AB is at 0°, AC at 30°, AD at 60°, AE at 90°, AF at 120°.
+D F_1 acts along CA, which is towards A, so it points at 210°. The 8 kN along FA points at 300°.
+E ΣF_x = 0: 4 - F_1 cos 30° + F_2 cos 60° + 8 cos 60° = 0, so 0.866F_1 - 0.5F_2 = 8
+E ΣF_y = 0: -F_1 sin 30° + F_2 sin 60° + 9 - 8 sin 60° = 0, so 0.5F_1 - 0.866F_2 = 2.072
+S From the first equation: F_1 = 9.238 + 0.577F_2. Put this in the second: 4.619 + 0.289F_2 - 0.866F_2 = 2.072
+S 0.577F_2 = 2.547, so F_2 = 4.41 kN and F_1 = 11.78 kN
+= F_1 = 11.78 kN, F_2 = 4.41 kN
+
+#b-res150 | B | 1 | res | d24/11a:6
+Q Forces at a point: 150 N at 30° above +x, 200 N at 30° above -x, 80 N at 60° below -x and 180 N at 45° below +x. Find the resultant.
+F star([['150 N',30,'30°'],['200 N',150,'30°'],['80 N',240,'60°'],['180 N',315,'45°']],{})
+E ΣF_x = 150 cos 30° - 200 cos 30° - 80 cos 60° + 180 cos 45° = 129.9 - 173.2 - 40 + 127.3 = 44 N
+E ΣF_y = 150 sin 30° + 200 sin 30° - 80 sin 60° - 180 sin 45° = 75 + 100 - 69.3 - 127.3 = -21.6 N
+S R = √(44^2 + 21.6^2) = 49 N, tan θ = 21.6/44, θ = 26.1°
+= R = 49 N at 26.1° below the +x axis
+
+#b-cab13 | B | 1 | str | d24/11b:8
+Q Cables AC (1.2 m) and BC (0.5 m) are tied to A and B, 1.3 m apart on a horizontal ceiling. A 500 N load hangs at C. Find the tensions.
+F geo([['w',-0.12,0,1.42,0],['l',0,0,1.108,-0.4615],['l',1.3,0,1.108,-0.4615],['a',1.108,-0.4615,1.108,-0.85,'500 N'],['k',0,0,'A','n'],['k',1.3,0,'B','n'],['k',1.108,-0.4615,'C','w'],['t',0.42,-0.3,'1.2 m'],['t',1.36,-0.26,'0.5 m']])
+D 1.2^2 + 0.5^2 = 1.44 + 0.25 = 1.69 = 1.3^2. So the angle at C is 90°.
+E Angle of AC with the horizontal: sin A = 0.5/1.3, cos A = 1.2/1.3. Angle of BC: sin B = 1.2/1.3, cos B = 0.5/1.3.
+E The two cables are perpendicular, so resolve the 500 N load along each cable: T_{AC} = 500 sin A, T_{BC} = 500 sin B
+S T_{AC} = 500 × 0.5/1.3 = 192.3 N and T_{BC} = 500 × 1.2/1.3 = 461.5 N
+= T_{AC} = 192.3 N, T_{BC} = 461.5 N
+
+#b-res20 | B | 1 | res | d25/11a:7
+Q Forces at a point: 20 kN along +x, 25 kN at 70° to +x, 70 kN at 110° to +x, 30 kN at 20° above -x, and 40 kN at 40° below -x. Find the resultant.
+F star([['20 kN',0],['25 kN',70,'70°'],['70 kN',110,'70°'],['30 kN',160,'20°'],['40 kN',220,'40°']],{})
+E ΣF_x = 20 + 25 cos 70° - 70 cos 70° - 30 cos 20° - 40 cos 40° = 20 + 8.55 - 23.94 - 28.19 - 30.64 = -54.2 kN
+E ΣF_y = 25 sin 70° + 70 sin 70° + 30 sin 20° - 40 sin 40° = 23.49 + 65.78 + 10.26 - 25.71 = 73.8 kN
+S R = √(54.2^2 + 73.8^2) = 91.6 kN, tan θ = 73.8/54.2, θ = 53.7°
+= R = 91.6 kN, up and to the left at 53.7° above the negative x-axis
+
+#b-ridge | B | 1 | cyl | d25/12:14
+Q Two smooth rollers are joined by a cable AB over a ridge. Roller A (50 N) is on a 60° plane and roller B (100 N) is on a 30° plane. Find the tension in the cable and the angle α it makes with the horizontal.
+F geo([['w',0,0,4,6.93],['w',4,6.93,16,0],['c',1.768,7.064,2,'A 50 N'],['c',6.268,7.93,2,'B 100 N'],['l',1.768,7.064,6.268,7.93],['g',0,0,2,0,60,'60°'],['g',16,0,3,150,180,'30°'],['l',0,0,16,0]])
+D The two planes are perpendicular to each other (60° + 30° = 90°). Let the cable make angle β with the 60° plane. Then it makes 90° - β with the 30° plane.
+E Roller A, along its plane (R_A drops out): T cos β = 50 sin 60° = 43.3
+E Roller B, along its plane: T sin β = 100 sin 30° = 50
+S T = √(43.3^2 + 50^2) = 66.1 N
+S tan β = 50/43.3, so β = 49.1°
+S Angle with the horizontal: α = 60° - 49.1° = 10.9°
+= T = 66.1 N, α = 10.9°
+
+#b-str800 | B | 1 | str | m26/11a:8
+Q String ABCD: AB is at 60° to the horizontal, BC slopes down at 30° from B to C, and CD is at 60° to the horizontal. Loads are 1000 N at B and 800 N at C. Find the tensions in AB, BC and CD.
+F geo([['w',-0.8,5.2,0.8,5.2],['l',0,5.2,3,0],['l',3,0,7.33,-2.5],['l',7.33,-2.5,10.8,3.5],['w',10,3.5,11.6,3.5],['a',3,0,3,-2.4,'1000 N'],['a',7.33,-2.5,7.33,-5,'800 N'],['k',0,5.2,'A','n'],['k',3,0,'B','w'],['k',7.33,-2.5,'C','n'],['k',10.8,3.5,'D','n'],['dl',3,0,5.4,0],['g',3,0,1.8,-30,0,'30°']])
+D FBD of B: T_{AB} up-left at 60°, T_{BC} down-right at 30°, 1000 N down.
+E At B: T_{AB} cos 60° = T_{BC} cos 30° and T_{AB} sin 60° = 1000 + T_{BC} sin 30°
+S T_{AB} = 1.732 T_{BC}. So 1.5 T_{BC} - 0.5 T_{BC} = 1000, T_{BC} = 1000 N and T_{AB} = 1732 N
+D FBD of C: T_{BC} up-left at 30°, T_{CD} up-right at 60°, load down.
+E At C, horizontal: T_{CD} cos 60° = T_{BC} cos 30°
+S T_{CD} = 866/0.5 = 1732 N
+= T_{AB} = 1732 N, T_{BC} = 1000 N, T_{CD} = 1732 N
+! The numbers on this paper do not agree with each other. With these angles the load at C must be 2000 N, not 800 N. If you use Lami's theorem at C with 800 N you get T_{CD} = 692.8 N and T_{BC} = 400 N, which does not match joint B. In the exam, solve B first, use the horizontal equation at C, and write one line saying the data is inconsistent.
+
+#b-tri100 | B | 1 | sqr | m26/11b:6
+Q ABC is an equilateral triangle of side 100 mm (A bottom left, B bottom right, C top). Forces: 500 N at A pointing down-left along CA, 150 N at B to the right along AB, and 600 N at C pointing up-left along BC. Find the resultant.
+F geo([['p',[0,0,4,0,2,3.46],'body'],['a',0,0,-1.6,-2.77,'500 N'],['a',4,0,6.6,0,'150 N'],['a',2,3.46,0.2,6.58,'600 N'],['k',0,0,'A','w'],['k',4,0,'B','s'],['k',2,3.46,'C','e']])
+E ΣF_x = -500 cos 60° + 150 - 600 cos 60° = -250 + 150 - 300 = -400 N
+E ΣF_y = -500 sin 60° + 600 sin 60° = 86.6 N
+S R = √(400^2 + 86.6^2) = 409.3 N, tan θ = 86.6/400, θ = 12.2° above the negative x-axis
+E Moments about A (500 N and 150 N pass through A): 600 × 100 sin 60° = 51962 N mm
+S Distance from A = 51962/409.3 = 127 mm
+= R = 409.3 N, to the left and 12.2° above the horizontal, 127 mm from A
+
+#b-modP | B | 1 | str | mod/12:14
+Q A string is tied to a wall at A and passes over a small pulley B at the same level, 2 m away. A weight P is tied to the string at C, 2 m from A along the string. A 200 kg body hangs from the free end. Find P that keeps AC at θ = 30° below the horizontal.
+F geo([['w',0,0.6,0,-0.6],['l',0,0,1.732,-1],['l',1.732,-1,2,0],['o',2.05,0,0.06],['a',2.11,0,2.11,-1.5,'200 kg'],['a',1.732,-1,1.732,-1.8,'P'],['dl',0,0,2,0],['g',0,0,0.6,-30,0,'30°'],['k',0,0,'A','n'],['k',2,0,'B','n'],['k',1.732,-1,'C','w']])
+D C is 2 cos 30° = 1.732 m across and 2 sin 30° = 1 m down from A. From C to B: 0.268 m across, 1 m up. So CB makes 75° with the horizontal.
+E The pulley is smooth, so T_{CB} = 200 × 9.81 = 1962 N
+E At C, horizontal: T_{AC} cos 30° = 1962 cos 75°
+S T_{AC} = 507.8/0.866 = 586.4 N
+E At C, vertical: P = 1962 sin 75° + 586.4 sin 30°
+S P = 1895.1 + 293.2 = 2188 N
+= P = 2188 N (about 223 kg)

@@ -1,0 +1,978 @@
+#a-dalem
+T This has come in 7 of the 17 papers. Write the statement, the change from F = ma to F - ma = 0, a small figure of a block with ma drawn as a dotted arrow, and one use. That is a full 3-mark answer.
+L **The idea in simple words.** Statics is easy: all forces balance. In dynamics they do not balance, because the body is accelerating. D'Alembert found a trick to make dynamics look like statics.
+L **Start from Newton's second law.** The net force on a body is F = ma. Take everything to one side: F - ma = 0. Now it looks like an equation of equilibrium.
+L **Inertia force.** The term -ma is treated as a force. It is called the inertia force. Its size is mass × acceleration, and its direction is opposite to the acceleration. It is not a real push or pull. It is only the resistance of the body to a change in its motion.
+L **Statement.** The external forces acting on a moving body, together with the inertia force, are in equilibrium. This state is called dynamic equilibrium.
+L **How to use it.** Step 1, draw the FBD with all real forces. Step 2, mark the direction of acceleration. Step 3, add ma opposite to it. Step 4, write ΣF_x = 0 and ΣF_y = 0, as in statics.
+L **Example.** A man of weight W stands in a lift that goes up with acceleration a. The inertia force ma acts down. So R - W - ma = 0, and R = W + ma. This is why you feel heavier when a lift starts to go up.
+L **For rotation.** The same idea works with a couple: ΣM - Iα = 0. This is used in Module 5.
+
+#a-we
+T Statement, proof in three lines, one use. Do not forget to say "change in kinetic energy" and not only "kinetic energy".
+L **The idea in simple words.** When you push a box over some distance, you do work on it. This work does not disappear. It goes into the speed of the box, as kinetic energy.
+L **Statement.** The work done by all the forces acting on a body, during some displacement, is equal to the change in kinetic energy of the body in that displacement.
+L **Proof, step 1.** Take a body of mass m acted on by a force F along its motion. By Newton's second law, F = ma. The acceleration can be written as a = v dv/ds.
+L **Proof, step 2.** So F = mv dv/ds, and F ds = mv dv. The left side is the small work done in the small distance ds.
+L **Proof, step 3.** Integrate from speed u to speed v, over the distance s: Fs = ½mv^2 - ½mu^2. The left side is the work done and the right side is the change in kinetic energy. Proved.
+L **Signs.** Work is positive if the force helps the motion, negative if it is against the motion (like friction), and zero if it is at right angles to it (like the normal reaction).
+L **When to use it.** When the question gives force, distance and speed, and does not ask for time or acceleration. Example: how far does a car slide after braking? µmgs = ½mu^2, so s = u^2/(2µg).
+
+#a-impulse
+T Write the statement, then F = m(v - u)/t, then Ft = mv - mu. Add the bat and ball example. For the difference from work-energy: this one has time, that one has distance.
+L **Momentum.** It is mass × velocity, mv. Unit: kg m/s. A heavy truck moving slowly and a bullet moving fast can both have a large momentum.
+L **Impulse.** It is force × time, Ft. Unit: N s. A big force for a short time and a small force for a long time can have the same impulse.
+L **Statement.** The impulse of the resultant force acting on a body during a time is equal to the change in momentum of the body in that time.
+L **Proof.** By Newton's second law F = ma. For a constant force a = (v - u)/t. So F = m(v - u)/t, and Ft = mv - mu. If the force changes with time, use ∫F dt in place of Ft.
+L **Example.** A cricketer pulls the hands back while taking a catch. The change of momentum is the same, but the time is longer. So the force on the hands is smaller.
+L **Conservation of momentum.** If there is no external force, the impulse is zero. So the total momentum does not change. This is used for collisions, and for the recoil of a gun.
+L **When to use it.** When the question gives force, time and speed, and does not ask for distance.
+
+#a-projdef
+T Draw one parabola and mark α, u, the highest point and R on it. The figure explains all three terms, and then only one line and one formula is needed for each.
+L **Projectile.** A body thrown into the air, which then moves only under gravity, is a projectile. Its path is a parabola. A thrown ball and a jet of water are examples.
+L **Angle of projection, α.** The angle between the direction in which the body is thrown and the horizontal line. The starting velocity u has two parts: u cos α (horizontal) and u sin α (vertical).
+L **Time of flight, T.** The total time for which the body is in the air. The time to go up is found from v = u sin α - gt = 0, so t = u sin α/g. The time to come down to the same level is equal. So T = 2u sin α/g.
+L **Range, R.** The horizontal distance between the point of throwing and the point where it lands on the same level. The horizontal velocity never changes. So R = u cos α × T = 2u^2 sin α cos α/g = u^2 sin 2α/g.
+L **Maximum range.** sin 2α is at most 1, when 2α = 90°. So the range is maximum at α = 45°, and R_{max} = u^2/g.
+L **Two angles, same range.** α and 90° - α give the same range. For example, 30° and 60°. The higher one stays longer in the air.
+L **One more useful term.** Maximum height h = u^2 sin^2α/2g.
+
+#a-range3
+N R = 3h. **To find:** the angle of projection α.
+E Range: R = u^2 sin 2α/g
+E Maximum height: h = u^2 sin^2α/2g
+Y Both have u^2/g in them. When we put R = 3h, the unknown speed cancels, and only the angle is left.
+E R = 3h: u^2 × 2 sin α cos α/g = 3 × u^2 sin^2α/2g
+Y sin 2α = 2 sin α cos α. This step lets one sin α cancel.
+S 2 cos α = 1.5 sin α
+S tan α = 2/1.5 = 4/3 = 1.333
+S α = 53.13°
+T Learn the short form tan α = 4h/R. Here 4/3, so 53.13°. Use it to check. In the KTU valuation, the formulas for R and h got 1 mark, the step R = 3h got 1 mark, and tan α got 1 mark.
+
+#a-range2
+N R = 2h. **To find:** the angle of projection α.
+E R = u^2 sin 2α/g and h = u^2 sin^2α/2g
+E R = 2h: u^2 × 2 sin α cos α/g = 2 × u^2 sin^2α/2g
+Y u^2/g is on both sides, so it cancels. The answer does not depend on the speed.
+S 2 cos α = sin α
+S tan α = 2
+S α = 63.43°
+T Check with tan α = 4h/R = 4/2 = 2. Higher angle, higher flight and shorter range. So the answer for R = 2h must be bigger than the answer for R = 3h (53.13°). It is.
+
+#a-curvproj
+T Make a table with three rows: path, acceleration, example. End with "every projectile motion is curvilinear, but every curvilinear motion is not a projectile motion".
+L **Curvilinear motion.** A body moves along a curved path of any shape. The direction of its velocity changes all the time. So there is always some acceleration, even if the speed is constant.
+L **Acceleration in curvilinear motion.** It has two parts. Tangential: a_t = dv/dt, which changes the speed. Normal: a_n = v^2/r, which changes the direction and points to the centre. The total is a = √(a_t^2 + a_n^2).
+L **Projectile motion.** It is one special kind of curvilinear motion. After the throw, the only force on the body is its weight. So the acceleration is always g, downwards.
+L **Path of a projectile.** It is always a parabola: y = x tan α - gx^2/(2u^2cos^2α). The horizontal velocity stays constant, and only the vertical velocity changes.
+L **Main difference.** In general curvilinear motion the size and direction of acceleration can change from point to point. In projectile motion it is the same everywhere.
+L **Examples.** Curvilinear: a car on a bend, a stone on a string, a train on a curved track. Projectile: a ball thrown by a fielder, a shell from a gun.
+
+#a-bike
+T Draw the rider leaning inwards, with W down at the body, N up and F sideways at the tyre. Write F = mv^2/r and tan θ = v^2/(rg). The figure is a big part of this answer.
+L **What happens.** A body wants to go straight. To make it turn, a force must pull it towards the centre of the curve all the time. This is the centripetal force, mv^2/r.
+L **Forces on the bike and rider.** The weight W = mg acts down at the centre of gravity. The road pushes up on the tyres with N. The road also gives friction F on the tyres, sideways, towards the centre of the curve.
+L **Who gives the centripetal force?** Friction. There is no other sideways force. So F = mv^2/r, and N = mg.
+L **Why the rider leans.** Friction acts at the tyre, far below the centre of gravity. It tries to throw the rider outwards. By leaning inwards, the weight gives a moment in the opposite sense. For balance the resultant of N and F must pass through the centre of gravity. So tan θ = F/N = v^2/(rg).
+L **Safe speed.** The greatest friction is µN = µmg. So mv^2/r must not be more than µmg. The highest safe speed is v = √(µrg). On a wet road µ is small, so the bike skids at a lower speed.
+L **With D'Alembert's idea.** Add the inertia force mv^2/r outwards at the centre of gravity. Then all forces are in equilibrium, and the same equation comes.
+L **Example.** At 10 m/s on a curve of 20 m radius: tan θ = 100/(20 × 9.81) = 0.51, so θ = 27°.
+
+#a-elastic
+T Write the two conservation equations and the meaning of e = 1. For a sum use the momentum equation and "separation = approach". It is much easier than the energy equation.
+L **What a collision is.** Two bodies hit each other for a very short time. The forces between them are large, equal and opposite.
+L **Principle 1, conservation of momentum.** The forces on the two bodies are internal. There is no external force in that short time. So the total momentum before is equal to the total momentum after: m_1u_1 + m_2u_2 = m_1v_1 + m_2v_2. This is true for every collision.
+L **Principle 2, conservation of kinetic energy.** In a perfectly elastic collision the bodies get back their full shape, and no energy is lost as heat or sound. So ½m_1u_1^2 + ½m_2u_2^2 = ½m_1v_1^2 + ½m_2v_2^2. This is true only for elastic collisions.
+L **Result of the two together.** v_2 - v_1 = u_1 - u_2. The velocity of separation is equal to the velocity of approach.
+L **Coefficient of restitution.** e = (v_2 - v_1)/(u_1 - u_2). It is 1 for perfectly elastic bodies, 0 for perfectly plastic bodies that stick together, and between 0 and 1 for real bodies.
+L **Example.** If two equal balls hit each other elastically in a line, they exchange their velocities. You can see it on a carrom board.
+
+#a-connass
+T Write the definition, and then each assumption with its result: "string does not stretch, so a is the same", "pulley is smooth, so T is the same".
+L **Rectilinear translation.** A body moves in a straight line and does not turn. Every point of the body moves through the same distance in the same time. So all points have the same velocity and acceleration, and the body can be treated as a particle. Example: a lift, or a train on a straight track.
+L **Connected bodies.** Two or more bodies are joined by a string or a bar, and they move together. Example: two weights over a pulley.
+L **Assumption 1.** The string does not stretch (inextensible). So both bodies move the same distance in the same time, and the size of their acceleration is the same.
+L **Assumption 2.** The string has no weight. So the tension is the same at every point of the string.
+L **Assumption 3.** The pulley is smooth and has no weight. So the tension on both sides of the pulley is the same.
+L **Assumption 4.** Air resistance is neglected, and the string stays tight.
+L **When an assumption is not true.** If the pulley has mass, the two tensions are different: (T_1 - T_2) r = Iα. This is a Module 5 question. If one body hangs from a movable pulley, the accelerations are a and 2a.
+
+#a-car30
+N 30 m in 10 s, 42 m in 12 s, from the same start. **To find:** the uniform acceleration a.
+E s = ut + ½at^2
+Y The acceleration is uniform, so the straight line equations can be used. There are two unknowns, u and a. Two sets of values give two equations.
+E 30 = 10u + 50a
+E 42 = 12u + 72a
+Y ½ × 10^2 = 50 and ½ × 12^2 = 72. Both distances are counted from the same starting point.
+S From the first equation: u = 3 - 5a
+S Put it in the second: 36 - 60a + 72a = 42
+S 12a = 6, so a = 0.5 m/s^2
+S u = 3 - 2.5 = 0.5 m/s
+T Do not say u = 0 unless the question says "from rest". Here the car was already moving. Check: 10 × 0.5 + 50 × 0.5 = 30. Correct.
+
+#a-x15
+N x = 15t + 3t^2 - t^3. **To find:** the acceleration at t = 0.5 s, and the time when the particle comes to rest.
+E v = dx/dt = 15 + 6t - 3t^2
+Y Velocity is the rate of change of displacement. So differentiate once for v and once more for a.
+E a = dv/dt = 6 - 6t
+S At t = 0.5 s: a = 6 - 6 × 0.5 = 3 m/s^2
+E At rest v = 0: 15 + 6t - 3t^2 = 0
+Y "Comes to rest" means velocity is zero. It does not mean acceleration is zero.
+S Divide by -3: t^2 - 2t - 5 = 0
+S t = [2 + √(4 + 20)]/2 = 1 + 2.45 = 3.45 s
+S The other root is negative, so it is not used.
+T Three key words: "at rest" means v = 0, "at the start" means t = 0, "maximum velocity" means a = 0. Translate the words first.
+
+#a-vt3
+N v = t^3 - t^2 - 2t + 2, and s = 4 m at t = 2 s. **To find:** a and s at t = 4 s.
+E a = dv/dt = 3t^2 - 2t - 2
+S At t = 4: a = 48 - 8 - 2 = 38 m/s^2
+E s = ∫v dt = t^4/4 - t^3/3 - t^2 + 2t + C
+Y From v to a we differentiate. From v to s we integrate. Every integration gives a constant C.
+S At t = 2, s = 4: 4 - 2.667 - 4 + 4 + C = 4
+Y The given value s = 4 m at t = 2 s is only for finding C.
+S C = 4 - 1.333 = 2.667
+S At t = 4: s = 64 - 21.33 - 16 + 8 + 2.667
+S s = 37.33 m
+T If the question gives one value of s at one time, there is an integration with a constant. Students who forget C lose the last mark.
+
+#a-s2t3
+N s = 2t^3 - 6t^2 - 5. **To find:** s and a when the velocity is zero.
+E v = ds/dt = 6t^2 - 12t
+E a = dv/dt = 12t - 12
+E v = 0: 6t (t - 2) = 0
+Y First find the time at which the velocity is zero. Then put this time in s and a.
+S t = 2 s (t = 0 is the start)
+S s = 2 × 8 - 6 × 4 - 5 = 16 - 24 - 5 = -13 m
+S a = 12 × 2 - 12 = 12 m/s^2
+Y The minus sign means that the particle is on the negative side of the reference point. It is not a mistake.
+T Order: differentiate twice, find t, put t back. If two times come, mention both and say which one you use.
+
+#a-s20
+N s = 20t + 5t^2 - 3t^3. **To find:** the velocity and acceleration at the start.
+E v = ds/dt = 20 + 10t - 9t^2
+E a = dv/dt = 10 - 18t
+Y Differentiate once to get velocity, and again to get acceleration.
+S At the start t = 0
+S v = 20 + 0 - 0 = 20 m/s
+S a = 10 - 0 = 10 m/s^2
+T For t = 0 only the constant terms are left. But write the full equations of v and a first. The marks are for the differentiation.
+
+#a-xt3
+N x = t^3 - 3t^2 - 9t + 12. **To find:** the time when the velocity is zero.
+E v = dx/dt = 3t^2 - 6t - 9
+Y Velocity is the rate of change of x with time. The constant 12 disappears when we differentiate.
+E v = 0: 3t^2 - 6t - 9 = 0
+S Divide by 3: t^2 - 2t - 3 = 0
+S (t - 3)(t + 1) = 0
+S t = 3 s or t = -1 s
+Y Time cannot be negative, so t = -1 is not possible.
+S t = 3 s
+T Write both roots and reject the negative one in words. This shows the examiner that you know the meaning.
+
+#a-slide50
+N m = 50 kg, slope 30°, µ = 0.4. The block slides down. **To find:** the acceleration.
+D FBD: weight mg down, N at right angles to the plane, friction µN up the plane.
+Y The block slides down, so friction acts up the plane.
+E At right angles to the plane: N = mg cos 30°
+E Along the plane: mg sin 30° - µN = ma
+Y The part of the weight along the plane pulls the block down. Friction reduces this pull. What is left gives the acceleration.
+S a = g (sin 30° - µ cos 30°)
+S a = 9.81 × (0.5 - 0.4 × 0.866) = 9.81 × 0.1536
+S a = 1.51 m/s^2
+T The mass cancels, so 50 kg is not needed. Learn a = g (sin θ - µ cos θ) for sliding down, and a = g (sin θ + µ cos θ) as the slowing down when a body goes up.
+
+#a-ret50
+N Retarding force F = 50 N, m = 20 kg, u = 15 m/s, final v = 0. **To find:** the time t.
+E F = ma, so a = F/m
+S a = 50/20 = 2.5 m/s^2, against the motion
+Y "Retarding" means the force slows the body. So the acceleration is negative in the equation of motion.
+E v = u - at = 0
+S t = u/a = 15/2.5 = 6 s
+S Check with impulse and momentum: F × t = 50 × 6 = 300 and m × u = 20 × 15 = 300. Equal.
+T When force, time and speed are in the question, use Ft = mu. It gives the answer in one line: t = 300/50 = 6 s.
+
+#a-pull25
+N m = 25 kg, µ_k = 0.3, P = 200 N at 30° above the horizontal. **To find:** the acceleration.
+D FBD: weight 245.25 N down, N up, P up-right at 30°, friction to the left.
+E ΣF_y = 0: N + 200 sin 30° = 25 × 9.81
+Y There is no motion in the vertical direction, so the vertical forces balance. The pull lifts the block a little, so N is less than the weight.
+S N = 245.25 - 100 = 145.25 N
+E Friction: F = µ_kN
+S F = 0.3 × 145.25 = 43.6 N
+E ΣF_x = ma: 200 cos 30° - 43.6 = 25a
+S a = (173.2 - 43.6)/25 = 5.19 m/s^2
+T Always find N from the vertical equation first. Writing N = mg here is the most common mistake, and it changes the answer.
+
+#a-lift500
+N W = 500 N, a = 1.225 m/s^2. **To find:** the force on the floor, (i) lift going up, (ii) lift going down.
+E m = W/g
+S m = 500/9.81 = 50.97 kg
+S Inertia force: ma = 50.97 × 1.225 = 62.4 N
+Y By D'Alembert's principle the inertia force acts opposite to the acceleration. Lift accelerates up: ma acts down. Lift accelerates down: ma acts up.
+E (i) Up: R = W + ma
+S R = 500 + 62.4 = 562.4 N
+E (ii) Down: R = W - ma
+S R = 500 - 62.4 = 437.6 N
+T Think how you feel in a lift: heavier when it starts up, lighter when it starts down. At constant speed a = 0 and R = W.
+
+#a-lift600
+N W = 600 N, a = 1 m/s^2 upwards. **To find:** the increase in the floor reaction.
+D FBD of the person: W down, R up, inertia force ma down.
+Y The lift accelerates up, so the inertia force acts down and is added to the weight.
+E R - W - ma = 0, so R - W = ma
+S m = 600/9.81 = 61.16 kg
+S Increase = 61.16 × 1 = 61.2 N
+S The reaction becomes 600 + 61.2 = 661.2 N
+T The question asks for the increase, not for the total. Give the increase as the answer and the total as an extra line.
+
+#a-pull10
+N m = 10 kg, a = 1 m/s^2 upwards. **To find:** the tension T.
+D FBD: T up, weight mg down, inertia force ma down.
+E T - mg - ma = 0
+Y The body goes up faster and faster. So the string must carry the weight and also give the acceleration.
+S T = m (g + a)
+S T = 10 × (9.81 + 1) = 108.1 N
+T Moving up with acceleration: T = m (g + a). Moving down with acceleration: T = m (g - a). Hanging at rest or at constant speed: T = mg.
+
+#a-300on500
+N Force 300 N, W = 500 N, smooth surface. **To find:** the acceleration by D'Alembert's principle.
+D FBD: 300 N in the direction of motion, inertia force ma in the opposite direction, W down, N up.
+Y The surface is smooth, so there is no friction.
+E m = 500/9.81
+S m = 50.97 kg
+E Dynamic equilibrium: 300 - ma = 0
+Y D'Alembert's principle: the real force and the inertia force balance each other.
+S a = 300/50.97 = 5.89 m/s^2
+T The question names the method. So draw ma as a dotted arrow and write the words "dynamic equilibrium". Only writing F = ma may lose a mark.
+
+#a-stop50
+N m = 50 kg, u = 10 m/s, v = 0, t = 5 s. **To find:** the force F.
+E Impulse = change in momentum: F × t = m (u - v)
+Y Force, time and speed are in the question and distance is not. So the impulse-momentum principle is the shortest way.
+S F × 5 = 50 × 10 = 500
+S F = 500/5 = 100 N
+S The force acts opposite to the motion, because it stops the body.
+T Write the direction also. A force that brings a body to rest is always against its motion.
+
+#a-tower
+N Tower 70 m. One stone is dropped, another is thrown up at 30 m/s at the same time. **To find:** when and where they cross.
+E Stone 1 falls: h_1 = ½gt^2
+E Stone 2 rises: h_2 = 30t - ½gt^2
+E When they cross: h_1 + h_2 = 70
+Y One comes down and the other goes up. The two distances together make the full height of the tower.
+S ½gt^2 + 30t - ½gt^2 = 70, so 30t = 70
+Y The g terms cancel, because gravity acts equally on both stones.
+S t = 2.33 s
+S h_1 = ½ × 9.81 × 2.333^2 = 26.7 m below the top
+S That is 70 - 26.7 = 43.3 m above the ground
+T Short form: time to meet = height/speed of the thrown stone. Say from where you measure: "below the top" or "above the ground".
+
+#b-tower
+N Tower 70 m. Stone 1 is dropped, stone 2 is thrown up at 30 m/s at the same time. **To find:** when and where they cross, and both velocities.
+D Draw the tower, stone 1 at the top with a down arrow, stone 2 at the foot with an up arrow. Let them meet after t seconds.
+E Stone 1, starting from rest: h_1 = ½gt^2
+E Stone 2, thrown up: h_2 = 30t - ½gt^2
+Y For a body going up, gravity works against the motion. So it has a minus sign.
+E h_1 + h_2 = 70
+S 30t = 70, so t = 2.333 s
+S h_1 = ½ × 9.81 × 2.333^2 = 26.7 m below the top
+S h_2 = 70 - 26.7 = 43.3 m above the ground
+E Stone 1: v_1 = gt
+S v_1 = 9.81 × 2.333 = 22.9 m/s downwards
+E Stone 2: v_2 = 30 - gt
+S v_2 = 30 - 22.9 = 7.1 m/s upwards
+Y v_2 is positive, so stone 2 is still going up when they cross.
+T For 7 marks the examiner wants four values: time, place and two velocities with direction. Underline each of them.
+
+#b-explode
+N m = 5 kg, u = 20 m/s at 60°. At the top it bursts into 1 kg and 4 kg. Both fly horizontally. The explosion doubles the kinetic energy. **To find:** the distance between the landing points.
+D At the highest point the velocity is only horizontal.
+E v = u cos α = 20 cos 60°
+S v = 10 m/s
+Y Gravity changes only the vertical velocity. At the top the vertical part is zero, and the horizontal part is still the same.
+E Kinetic energy before = ½ × 5 × 10^2
+S = 250 J. After the explosion: 2 × 250 = 500 J
+E Momentum: 1 × v_1 + 4 × v_2 = 5 × 10 = 50
+Y The explosion is an internal force. So the total horizontal momentum does not change.
+E Energy: ½ × 1 × v_1^2 + ½ × 4 × v_2^2 = 500
+S v_1^2 + 4v_2^2 = 1000
+S From momentum: v_1 = 50 - 4v_2
+S (50 - 4v_2)^2 + 4v_2^2 = 1000
+S 2500 - 400v_2 + 16v_2^2 + 4v_2^2 = 1000, so v_2^2 - 20v_2 + 75 = 0
+S v_2 = 5 m/s (or 15 m/s) and v_1 = 50 - 20 = 30 m/s
+Y The other root v_2 = 15 gives v_1 = -10 m/s. The difference between the velocities is 25 m/s in both cases. So the final answer is the same.
+E Time to fall = time to rise = u sin α/g
+S t = 20 sin 60°/9.81 = 1.766 s
+E Distance between the landing points = (v_1 - v_2) × t
+Y Both pieces fall from the same height with no vertical velocity. So they land at the same time, and only the difference in horizontal velocity separates them.
+S = (30 - 5) × 1.766 = 44.1 m
+T Three ideas in a fixed order: velocity at the top, momentum and energy, time of fall. Write each as a heading. Even if the quadratic goes wrong, the three headings with equations bring most of the marks.
+
+#b-m1500
+N M_1 = 1500 N on a 45° plane, µ = 0.2. M_2 = 1000 N on a movable pulley. **To find:** the accelerations and the tension.
+D Two parts of the string hold M_2. If M_2 moves up by x, both parts become shorter by x. So M_1 moves 2x.
+Y The length of the string is constant. So the acceleration of M_1 is twice that of M_2. Take a for M_2 and 2a for M_1.
+D Find the direction of motion. Pull of M_1 down the plane = 1500 sin 45° = 1060.7 N. To hold M_2 the string needs only 1000/2 = 500 N.
+Y 1060.7 less friction (212.1) is 848.5 N, still more than 500 N. So M_1 slides down and M_2 goes up.
+D FBD of M_1: 1500 N down, N, T up the plane, friction up the plane. FBD of M_2: 1000 N down, 2T up.
+E M_1: 1500 sin 45° - 0.2 × 1500 cos 45° - T = (1500/9.81) × 2a
+S 848.5 - T = 305.8a
+E M_2: 2T - 1000 = (1000/9.81) × a
+S 2T - 1000 = 101.9a, so T = 500 + 50.97a
+Y Force in the direction of motion minus force against it = mass × its own acceleration.
+S 848.5 - 500 - 50.97a = 305.8a
+S 348.5 = 356.8a, so a = 0.977 m/s^2
+S T = 500 + 50.97 × 0.977 = 549.8 N
+S Acceleration of M_1 = 2a = 1.954 m/s^2 down the plane
+T Movable pulley means 2T and 2a, but on different bodies. The body on the movable pulley gets 2T and a. The body on the free end gets T and 2a. Write this line first and the rest is easy.
+
+#b-m200
+N A = 200 kg on a 40° plane, µ = 0.2. B = 100 kg on the movable pulley. **To find:** the accelerations and the tension.
+D W_A = 200 × 9.81 = 1962 N, W_B = 100 × 9.81 = 981 N.
+D B hangs from two parts of the string. So if B has acceleration a, A has 2a.
+Y When B rises by 1 m, the string on both its sides becomes shorter by 1 m. So 2 m of string must be taken by A.
+D Direction: pull of A down the plane = 1962 sin 40° = 1261.2 N. Friction = 0.2 × 1962 cos 40° = 300.6 N. To hold B, T = 981/2 = 490.5 N.
+Y 1261.2 - 300.6 = 960.5 is more than 490.5. So A slides down and B rises. Friction on A acts up the plane.
+E A: 1261.2 - 300.6 - T = 200 × 2a
+S 960.5 - T = 400a
+E B: 2T - 981 = 100a
+S T = 490.5 + 50a
+S 960.5 - 490.5 = 450a
+S a = 470/450 = 1.045 m/s^2
+S T = 490.5 + 52.2 = 542.7 N
+S A: 2a = 2.09 m/s^2 down the plane. B: 1.045 m/s^2 up.
+T Check: T must be between 490.5 (B at rest) and 960.5 (A at rest). 542.7 is inside. If T is outside this range, the direction or a sign is wrong.
+
+#b-ball96
+N First bounce 9 m, second bounce 6 m. **To find:** the drop height h and the coefficient of restitution e.
+E Speed just before hitting the floor: u = √(2gh_1). Speed just after: v = √(2gh_2)
+Y A body falling from a height h_1 gets the speed √(2gh_1). To rise to h_2 it must start with √(2gh_2).
+E e = v/u = √(h_2/h_1)
+Y The floor does not move. So e is only speed after divided by speed before, and 2g cancels.
+S Second bounce: e = √(6/9) = 0.816
+E First bounce: e^2 = 9/h
+S h = 9/0.6667 = 13.5 m
+T The heights go down in a fixed ratio: 13.5, 9, 6. Each is e^2 = 2/3 of the one before. This is a quick check.
+
+#b-cars
+N A: 0.75 m/s^2 from rest. B: 1.1 m/s^2 from rest, starts 1.75 s later. **To find:** when and where B overtakes A, and both speeds.
+D Let t be the time after A starts. Then B has moved for (t - 1.75) s.
+Y The clocks are different. The one that starts later has less time. This is the key to the question.
+E Distance of A: s = ½ × 0.75t^2
+E Distance of B: s = ½ × 1.1 (t - 1.75)^2
+E B overtakes when the distances are equal: 0.75t^2 = 1.1 (t - 1.75)^2
+Y They start side by side. So when they are side by side again, both have covered the same distance.
+S Take the square root on both sides: 0.866t = 1.0488 (t - 1.75)
+Y Both sides are squares. The square root gives a simple equation in place of a quadratic.
+S 1.0488 × 1.75 = 1.8354, so 0.1828t = 1.8354
+S t = 10.04 s after A starts, or 8.29 s after B starts
+S Distance = 0.375 × 10.04^2 = 37.8 m
+E Speeds: v = at
+S v_A = 0.75 × 10.04 = 7.53 m/s
+S v_B = 1.1 × 8.29 = 9.12 m/s
+T Check: at the moment of overtaking, B must be faster than A. 9.12 is more than 7.53. Give the time from both starts, because the question does not say which one.
+
+#b-weapp
+T For 5 marks: statement, equation, and four uses with one formula each. A use without its formula is only half an answer.
+L **Principle.** The work done by the resultant force on a body during a displacement is equal to the change in its kinetic energy. Fs = ½mv^2 - ½mu^2.
+L **Short proof.** F = ma and a = v dv/ds. So F ds = mv dv. Integrate from u to v: Fs = ½m (v^2 - u^2).
+L **Use 1, stopping distance.** A car of speed u brakes and slides. Friction µmg does negative work: µmg × s = ½mu^2. So s = u^2/(2µg). If the speed is doubled, the stopping distance becomes four times.
+L **Use 2, block on a slope.** Weight and friction do work over the distance s: (mg sin θ - µmg cos θ) s = ½mv^2. This gives the speed at the bottom.
+L **Use 3, springs.** A body of speed v hits a spring of stiffness k. All its kinetic energy goes to the spring: ½mv^2 = ½kx^2. This gives the compression x.
+L **Use 4, connected bodies.** Write one equation for the full system. The tension does equal positive and negative work, so it cancels.
+L **Use 5, rotation.** Work done by a torque is Tθ, and the kinetic energy is ½Iω^2. So Tθ = ½I (ω_2^2 - ω_1^2).
+L **Advantages.** Acceleration and time are not needed. Forces at right angles to the motion do no work, so they do not appear. Energy has no direction, so there is less trouble with signs.
+L **Limit.** It does not give time or direction. If time is asked, use impulse and momentum.
+
+#b-tab100
+N Table block 100 N, µ = 0.25. Hanging block 50 N. **To find:** the acceleration and the tension.
+D FBD of the hanging block: 50 N down, T up. FBD of the table block: 100 N down, N up, T towards the pulley, friction away from it.
+Y Friction acts against the motion. The table block moves towards the pulley.
+E Table block, vertical: N = 100 N. Friction = 0.25 × 100
+S Friction = 25 N
+D Will it move? The hanging weight 50 N is more than the friction 25 N. So yes.
+E Hanging block: 50 - T = (50/9.81)a
+Y It moves down. So weight is the driving force and T is against it.
+E Table block: T - 25 = (100/9.81)a
+S Add the two: 25 = (150/9.81)a
+Y T is minus in one and plus in the other. So adding removes it.
+S a = 25 × 9.81/150 = 1.635 m/s^2
+S T = 25 + 10.194 × 1.635 = 41.67 N
+S Check: 50 - 5.097 × 1.635 = 41.67 N. The same.
+T Fast check for a: (driving force - friction)/total mass = (50 - 25)/15.29 = 1.635. The tension must be less than the hanging weight, otherwise the block cannot go down.
+
+#b-car600
+N r = 600 m. From rest to 24 kmph in 60 s, uniformly. **To find:** a_t and a_n at 30 s (and the distance).
+E 24 kmph = 24/3.6
+S v = 6.667 m/s
+Y Divide by 3.6 to change kmph to m/s. Every formula here needs m/s.
+E Tangential acceleration: a_t = (v - u)/t
+S a_t = 6.667/60 = 0.111 m/s^2
+Y The speed grows uniformly. So a_t is constant, and it is the same at 30 s.
+E Speed at 30 s: v = a_tt
+S v = 0.1111 × 30 = 3.33 m/s
+E Normal acceleration: a_n = v^2/r
+Y a_n comes from the change of direction. It depends on the speed at that moment, so we need the speed at 30 s and not the final speed.
+S a_n = 3.33^2/600 = 0.0185 m/s^2
+E Distance: s = ½a_tt^2
+S s = ½ × 0.1111 × 30^2 = 50 m
+S Total acceleration, if asked: √(0.111^2 + 0.0185^2) = 0.113 m/s^2
+T a_t changes the speed, a_n changes the direction. Use the speed at the asked moment for a_n. Using 6.667 here is the usual mistake.
+
+#b-rock
+N Height of throwing 26 m. Object 16 m high, 40 m away. The rock is thrown horizontally. **To find:** the speed u.
+D Draw the path. The rock falls 26 - 16 = 10 m while it goes 40 m horizontally.
+Y "Just clears" means that the path touches the top of the object. So the point (40 m, 10 m below the start) is on the path.
+E Vertical: 10 = ½gt^2
+Y The throw is horizontal, so there is no vertical velocity at the start. The rock falls like a dropped stone.
+S t = √(2 × 10/9.81) = √2.039 = 1.428 s
+E Horizontal: 40 = u × t
+Y No force acts horizontally. So this velocity stays constant.
+S u = 40/1.428 = 28 m/s
+T Every projectile has two separate stories: vertical with g, horizontal without g. Time is the only link. Find t from one story and use it in the other.
+
+#b-range10
+N The velocity increases by 10%. **To find:** the increase in maximum range.
+E Maximum range: R = u^2/g
+Y Range is u^2 sin 2α/g. It is maximum when sin 2α = 1, which is at 45°.
+E New velocity = 1.1u, so R_{new} = (1.1u)^2/g
+S R_{new} = 1.21 × u^2/g = 1.21R
+E Increase = (R_{new} - R)/R × 100
+S = (1.21 - 1) × 100 = 21%
+Y R depends on the square of u. So a 10% change becomes about double.
+T Keep R as a letter. No real value is needed. The same way: 20% more velocity gives 44% more range.
+
+#b-train1700
+N Train 1700 kN, level track, 0 to 54 km/h in 60 s. Resistance = 0.005 of the weight. **To find:** the tension in the coupling.
+E 54 km/h = 54/3.6
+S v = 15 m/s
+E a = (v - u)/t
+S a = 15/60 = 0.25 m/s^2
+E Resistance = 0.005 × 1700
+S = 8.5 kN
+D FBD of the train without the engine: T forward, resistance 8.5 kN backward, inertia force ma backward.
+Y The coupling is between the engine and the train. So take the train alone as the free body. The engine is not in this FBD.
+E T - 8.5 = (1700/9.81) × 0.25
+Y The coupling has two jobs: to beat the resistance and to give the acceleration.
+S T = 8.5 + 43.32 = 51.8 kN
+T Keep everything in kN. Then mass is kN/9.81 and the force comes in kN. On a slope, add one more term, W sin θ.
+
+#b-freefall
+T Write the three general equations first, then put a = g. A small table with three columns, "dropped", "thrown down" and "thrown up", gets full marks in the shortest time.
+L **Free fall.** A body falls freely when only its weight acts on it. Air resistance is neglected. Its acceleration is g = 9.81 m/s^2, downwards, and it is the same for a heavy body and a light body.
+L **General equations.** For motion in a straight line with constant acceleration: v = u + at, s = ut + ½at^2, v^2 = u^2 + 2as.
+L **Body dropped from rest.** Here u = 0, a = g and s = h. So v = gt, h = ½gt^2, v^2 = 2gh.
+L **Body thrown down with speed u.** v = u + gt, h = ut + ½gt^2, v^2 = u^2 + 2gh.
+L **Body thrown up with speed u.** Gravity is against the motion. So put -g: v = u - gt, h = ut - ½gt^2, v^2 = u^2 - 2gh.
+L **Results for a body thrown up.** At the top v = 0. So the time to reach the top is t = u/g, and the maximum height is h = u^2/2g. The total time to come back is 2u/g, and it comes back with the same speed u.
+L **Example.** A stone dropped from 45 m: t = √(2 × 45/9.81) = 3.03 s, and v = 9.81 × 3.03 = 29.7 m/s.
+
+#b-balls3
+N Masses 2, 6, 12 kg. Velocities 12, 4, 2 m/s in the same direction. Elastic. **To find:** show that the first two stop, and find the speed of the third.
+D Elastic means e = 1. So velocity of separation = velocity of approach.
+Y Every collision needs two equations, because two final velocities are unknown: momentum, and the restitution equation.
+E First hit, momentum: 2 × 12 + 6 × 4 = 2v_1 + 6v_2
+S 2v_1 + 6v_2 = 48
+E First hit, e = 1: v_2 - v_1 = 12 - 4
+S v_2 = v_1 + 8
+S 2v_1 + 6v_1 + 48 = 48, so v_1 = 0 and v_2 = 8 m/s
+S The first ball comes to rest.
+E Second hit, momentum: 6 × 8 + 12 × 2 = 6v_2 + 12v_3
+Y The second ball now moves at 8 m/s. Use this new value, not the old 4 m/s.
+S 6v_2 + 12v_3 = 72
+E Second hit, e = 1: v_3 - v_2 = 8 - 2
+S v_3 = v_2 + 6
+S 6v_2 + 12v_2 + 72 = 72, so v_2 = 0 and v_3 = 6 m/s
+S The second ball also comes to rest. The third ball moves at 6 m/s.
+S Check with energy: before ½ × 2 × 144 + ½ × 6 × 16 + ½ × 12 × 4 = 216 J. After ½ × 12 × 36 = 216 J. Correct.
+T Draw a small sketch "before" and "after" for each hit. The energy check at the end is a strong finish, because the balls are elastic.
+
+#b-bar45m
+N Upper block 20 kg, µ = 0.2. Lower block 10 kg, µ = 0.4. Light bar between them. Slope 45°. **To find:** the acceleration and the force in the bar.
+D The bar is rigid. So both blocks move with the same acceleration a.
+E Whole system: 30g sin 45° - (0.2 × 20 + 0.4 × 10) g cos 45° = 30a
+Y For the whole system the force in the bar is internal. It does not appear, so a comes from one equation.
+S 208.1 - 55.5 = 30a
+S a = 152.6/30 = 5.09 m/s^2
+D FBD of the lower block B: weight, normal, friction up the plane, force S from the bar. Take S as a push down the plane.
+Y The upper block has less friction and wants to go faster. So it pushes the lower one through the bar.
+E Block B: 10g sin 45° - 0.4 × 10g cos 45° + S = 10a
+S 69.37 - 27.75 + S = 50.87
+S S = 9.25 N
+Y S is positive, so our guess is right. The bar is in compression.
+S Check with block A: 138.7 - 27.7 - 9.25 = 101.7 and 20 × 5.09 = 101.7. Correct.
+T First the whole system for a, then one block for the inside force. This order works for all connected bodies with the same acceleration.
+
+#b-skid
+N W = 50 kN, u = 60 kmph, µ = 0.3. **To find:** the time to stop.
+E u = 60/3.6
+S u = 16.67 m/s
+D When the wheels skid, the only horizontal force is friction F = µmg.
+E Impulse-momentum: µmg × t = mu
+Y Force, time and speed are linked. So the impulse-momentum principle is the direct way. The final momentum is zero.
+S The mass cancels: t = u/(µg)
+S t = 16.67/(0.3 × 9.81) = 5.66 s
+T The weight 50 kN is not needed. Say "m cancels" in the answer. If the distance is asked, use s = u^2/(2µg) = 47.2 m.
+
+#b-blk50
+N W = 50 N, force 20 N, 25 m in 10 s from rest. **To find:** µ.
+E s = ut + ½at^2, with u = 0
+S 25 = ½ × a × 100, so a = 0.5 m/s^2
+Y Motion data (distance and time) gives the acceleration. Force data then gives µ.
+D FBD: 50 N down, N up, 20 N forward, friction µN backward.
+E ΣF_y = 0: N = 50 N
+E ΣF_x = ma: 20 - µ × 50 = (50/9.81) × 0.5
+Y 20 N has to beat friction and also give the acceleration.
+S 20 - 50µ = 2.55
+S µ = 17.45/50 = 0.349
+T Weight is in newtons, so the mass is 50/9.81 = 5.1 kg. Writing 50 as the mass is a very common mistake.
+
+#b-car250
+N r = 250 m. From rest to 18 km/h in 60 s. **To find:** a_t and a_n at 30 s.
+E 18 km/h = 18/3.6
+S v = 5 m/s
+E a_t = (v - u)/t
+S a_t = 5/60 = 0.083 m/s^2
+Y Uniform tangential acceleration means a_t is the same at every moment.
+E Speed at 30 s: v = a_tt
+S v = 0.0833 × 30 = 2.5 m/s
+Y Half of the time gives half of the speed.
+E a_n = v^2/r
+Y The direction of motion changes on the curve. This needs an acceleration to the centre, and it depends on the speed at 30 s.
+S a_n = 2.5^2/250 = 0.025 m/s^2
+S Total, if asked: a = √(0.083^2 + 0.025^2) = 0.087 m/s^2
+T Draw the curve with two arrows at the car: a_t along the path and a_n to the centre. This small sketch is worth a mark.
+
+#b-mov150
+N 50 kg on the free end. 150 kg on the movable pulley. **To find:** the accelerations and the tension.
+D Weights: 50 × 9.81 = 490.5 N and 150 × 9.81 = 1471.5 N.
+D Two string parts hold the 150 kg. If it goes down by x, the 50 kg goes up by 2x. So the accelerations are a and 2a.
+Y The string has a fixed length. x on the left side and x on the right side of the movable pulley must come from the other end.
+D Direction: to hold 150 kg, T = 1471.5/2 = 735.8 N. The 50 kg gives only 490.5 N. So the 150 kg goes down.
+E 150 kg: 1471.5 - 2T = 150a
+Y It moves down. So weight is bigger, and two parts of the string pull it up.
+E 50 kg: T - 490.5 = 50 × 2a
+Y Its acceleration is 2a, so mass × acceleration is 50 × 2a.
+S T = 490.5 + 100a
+S 1471.5 - 981 - 200a = 150a
+S 490.5 = 350a, so a = 1.40 m/s^2
+S T = 490.5 + 140.1 = 630.6 N
+S 50 kg: 2a = 2.80 m/s^2 upwards
+T Check in the first equation: 1471.5 - 2 × 630.6 = 210.3 and 150 × 1.40 = 210. Correct. This is the basic movable pulley question. Practise it first, before the ones with slopes.
+
+#b-plane
+N Plane at 70 m/s, 200 m high, directly above the gun when it fires. **To find:** the least velocity u of the shell and its angle α.
+D At the moment of firing the plane is exactly above the gun. To hit it, the shell must stay below the plane all the time.
+E Horizontal: u cos α = 70
+Y If the shell moves horizontally at the same speed as the plane, it is always directly under the plane.
+D For the least velocity, the shell should only just reach 200 m. So 200 m is its highest point.
+E Vertical: (u sin α)^2 = 2gh
+Y At the highest point the vertical velocity is zero. v^2 = u^2 - 2gh with v = 0 gives this equation.
+S (u sin α)^2 = 2 × 9.81 × 200 = 3924
+S u sin α = 62.64 m/s
+E u = √((u cos α)^2 + (u sin α)^2)
+S u = √(70^2 + 62.64^2) = 93.9 m/s
+E tan α = u sin α/(u cos α)
+S tan α = 62.64/70 = 0.895, so α = 41.8°
+S Extra: time to hit = 62.64/9.81 = 6.39 s, and the plane has moved 70 × 6.39 = 447 m.
+T Work with the two parts of the velocity and not with u and α. Each condition gives one part directly. Combine them only at the end.
+
+#b-quarter
+N Quarter circle of length 400 m. Speed from 30 to 48 km/h, uniformly. **To find:** the total acceleration at the start and at the end.
+E Length of a quarter circle = πr/2 = 400
+S r = 800/π = 254.6 m
+E Speeds: 30/3.6 and 48/3.6
+S u = 8.333 m/s, v = 13.333 m/s
+E Tangential: v^2 = u^2 + 2a_ts
+Y The distance is given and the time is not. So use the equation without time, along the path.
+S a_t = (177.8 - 69.4)/800 = 0.135 m/s^2
+Y a_t is the same everywhere, because the speed rises uniformly.
+E Start: a_n = u^2/r
+S a_n = 69.4/254.6 = 0.273 m/s^2
+E a = √(a_t^2 + a_n^2)
+Y a_t is along the path and a_n points to the centre. They are at right angles, so use Pythagoras.
+S a = √(0.135^2 + 0.273^2) = 0.304 m/s^2
+E End: a_n = v^2/r
+S a_n = 177.8/254.6 = 0.698 m/s^2
+S a = √(0.135^2 + 0.698^2) = 0.711 m/s^2
+T The normal part grows with the square of the speed. So the end value must be bigger than the start value. The length is of the arc, not of the radius. This is the trap.
+
+#b-s18
+N s = 18t + 3t^2 - 2t^3. **To find:** (i) v and a at the start, (ii) time of maximum velocity, (iii) maximum velocity.
+E v = ds/dt = 18 + 6t - 6t^2
+E a = dv/dt = 6 - 12t
+Y Differentiate once for velocity, twice for acceleration.
+S (i) At t = 0: v = 18 m/s and a = 6 m/s^2
+E (ii) Velocity is maximum when dv/dt = 0, that is a = 0
+Y At its highest value the velocity is not rising and not falling. So its rate of change is zero.
+S 6 - 12t = 0, so t = 0.5 s
+S da/dt = -12 is negative, so it is a maximum and not a minimum.
+S (iii) v = 18 + 6 × 0.5 - 6 × 0.25 = 18 + 3 - 1.5 = 19.5 m/s
+T Write the check da/dt = -12 also. It proves that the value is a maximum. Many students leave it, and it is an easy way to stand out.
+
+#b-inc12
+N 1200 N block on a 12° slope, µ = 0.2. 800 N hanging block. **To find:** T, a, and the distance in 3 s from rest.
+D The hanging block goes down and the other goes up the slope. So friction on it acts down the slope.
+Y Check: 800 N is more than 1200 sin 12° + friction = 249.5 + 234.8 = 484.3 N. So this direction is right.
+E Block on the plane: N = 1200 cos 12°
+S N = 1173.8 N, friction = 0.2 × 1173.8 = 234.8 N
+E Hanging block: 800 - T = (800/9.81)a
+E Block on the plane: T - 249.5 - 234.8 = (1200/9.81)a
+Y On the slope, T has three jobs: lift the weight part, beat friction, and give acceleration.
+S Add: 800 - 484.3 = (2000/9.81)a
+S 315.7 = 203.9a, so a = 1.549 m/s^2
+S T = 800 - 81.55 × 1.549 = 673.7 N
+E s = ½at^2
+Y It starts from rest, so u = 0.
+S s = ½ × 1.549 × 9 = 6.97 m
+T Three questions, three headings. The distance part can still bring marks even if your value of a is not exact, because the method is right.
+
+#b-1224
+N At 15° it falls 12 m short. At 45° it goes 24 m too far. The speed is the same. **To find:** the correct angle.
+D Let the target be at a distance x. Then the two ranges are x - 12 and x + 24.
+Y Short of the target means less than x. Beyond the target means more than x.
+E R = u^2 sin 2α/g
+E At 15°: x - 12 = (u^2/g) × sin 30° = 0.5u^2/g
+E At 45°: x + 24 = (u^2/g) × sin 90° = u^2/g
+Y Two equations and two unknowns, x and u^2/g. Treat u^2/g as one letter. There is no need to find u.
+S x - 12 = 0.5 (x + 24)
+S 0.5x = 24, so x = 48 m
+S u^2/g = 48 + 24 = 72 m
+E Correct angle: 48 = 72 sin 2α
+S sin 2α = 0.6667, so 2α = 41.81°
+S α = 20.9°
+S The second possible angle is 90 - 20.9 = 69.1°.
+T Check: 20.9° is between 15° (too short) and 45° (too far). So the answer makes sense. Mention the second angle in one line for a complete answer.
+
+#b-m1015
+N A = 10 kg on a 30° plane, µ = 0.2. B = 15 kg on the movable pulley. **To find:** the direction of motion and the velocities after 10 s.
+D W_A = 98.1 N, W_B = 147.15 N. B has acceleration a and A has 2a.
+D Tension needed to hold B = 147.15/2 = 73.6 N.
+D For A to move up, T must beat 98.1 sin 30° + friction = 49.05 + 17 = 66.05 N.
+Y Friction = 0.2 × 98.1 cos 30° = 17 N. If A moves up, friction acts down the plane, so it is added.
+S 73.6 is more than 66.05. So B moves down and A moves up the plane.
+Y This test must be done with friction. Without it you may choose the wrong direction.
+E B: 147.15 - 2T = 15a
+E A: T - 49.05 - 16.99 = 10 × 2a
+S T = 66.04 + 20a
+S 147.15 - 132.08 - 40a = 15a
+S 15.07 = 55a, so a = 0.274 m/s^2
+S T = 66.04 + 5.48 = 71.5 N
+E v = u + at, with u = 0
+S v_B = 0.274 × 10 = 2.74 m/s downwards
+S v_A = 2 × 2.74 = 5.48 m/s up the plane
+T The direction is a part of the question here, so show the test with numbers. A negative value of a also tells you that the assumed direction is wrong. Then change the sign of friction and solve again.
+
+#b-wall36
+N Wall 3.6 m high at 4.8 m. The ball lands 3.6 m beyond the wall. **To find:** the velocity of projection.
+D Draw the path from the ground, over the top of the wall, to the ground. Range R = 4.8 + 3.6 = 8.4 m.
+D The top of the wall (4.8, 3.6) is a point on the path, because the ball just clears it.
+E Path equation: y = x tan α (1 - x/R)
+Y This form has only tan α as the unknown when R and one point are known. It comes from y = x tan α - gx^2/(2u^2cos^2α) with R = u^2 sin 2α/g.
+S 3.6 = 4.8 tan α (1 - 4.8/8.4)
+S 3.6 = 2.057 tan α
+S tan α = 1.75, so α = 60.26°
+E Range: R = u^2 sin 2α/g
+S 8.4 = u^2 × sin 120.5°/9.81
+S u^2 = 82.4/0.8615 = 95.65
+S u = 9.78 m/s
+S The ball is thrown at 9.78 m/s, at 60.3° to the horizontal.
+S Check: at x = 4.8, time = 4.8/(9.78 cos 60.26°) = 0.989 s. Height = 8.49 × 0.989 - 4.905 × 0.989^2 = 3.6 m. Correct.
+T Two words give two facts: "just clears" gives a point on the path, and "lands" gives the range. Find these facts first, then choose the formula.
+
+#b-balls50
+N A is thrown up at 20 m/s from the top of a 50 m tower. B is thrown up at 30 m/s from the ground, at the same time. **To find:** when and where they meet, and the velocities.
+D Measure all heights from the ground, up as positive.
+Y One reference for both balls keeps the signs safe. A starts at 50 and B starts at 0.
+E Ball A: y_A = 50 + 20t - ½gt^2
+E Ball B: y_B = 30t - ½gt^2
+E They meet when y_A = y_B: 50 + 20t = 30t
+Y Both have the same gravity term, so it cancels. Seen from A, ball B comes closer at a steady 10 m/s.
+S t = 50/10 = 5 s
+E Height: y = 30t - ½gt^2
+S y = 30 × 5 - ½ × 9.81 × 25 = 150 - 122.6 = 27.4 m above the ground
+E Velocities: v = u - gt
+S v_A = 20 - 9.81 × 5 = -29.05 m/s
+S v_B = 30 - 9.81 × 5 = -19.05 m/s
+Y A minus sign means the ball is moving down. Both have passed their highest points.
+S Check with A: 50 + 20 × 5 - 122.6 = 27.4 m. The same.
+T Check that the height is positive. If it is negative, one ball has already hit the ground and they do not meet in the air.
+
+#b-m7550
+N m_1 = 75 kg on a 30° plane, µ = 0.15. m_2 = 50 kg on the movable pulley. **To find:** the accelerations and the tension.
+D W_1 = 735.75 N, W_2 = 490.5 N. m_2 has acceleration a and m_1 has 2a.
+Y m_2 hangs on two parts of the string. So m_1 moves twice the distance of m_2 in the same time.
+D Pull of m_1 down the plane = 735.75 sin 30° = 367.9 N. Friction = 0.15 × 735.75 cos 30° = 95.6 N. Tension to hold m_2 = 490.5/2 = 245.3 N.
+S 367.9 - 95.6 = 272.3 N is more than 245.3 N. So m_1 slides down and m_2 rises.
+D FBD of m_1: weight, N, T up the plane, friction up the plane. FBD of m_2: 490.5 N down, 2T up.
+E m_1: 367.9 - 95.6 - T = 75 × 2a
+S 272.3 - T = 150a
+E m_2: 2T - 490.5 = 50a
+S T = 245.25 + 25a
+S 272.3 - 245.25 = 175a
+S a = 27.05/175 = 0.155 m/s^2
+S T = 245.25 + 25 × 0.155 = 249.1 N
+S m_1: 2a = 0.309 m/s^2 down the plane
+T Here the difference 272.3 - 245.3 is small, so the acceleration is small. Keep at least one decimal in the forces, or the answer changes a lot.
+
+#b-blk10
+N A = 250 N, µ = 0.3, lower. B = 500 N, µ = 0.2, upper. Gap 10 m, slope 20°. Released together. **To find:** the time and the distances before they touch.
+D FBD of each block: weight, normal, friction up the plane.
+E At right angles to the plane: N = W cos 20°
+E Along the plane: W sin 20° - µW cos 20° = (W/g)a
+S W cancels: a = g (sin 20° - µ cos 20°)
+Y The weight is on both sides. So the acceleration depends only on the slope and on µ. The block with less friction is faster.
+S a_A = 9.81 × (0.342 - 0.3 × 0.9397) = 0.590 m/s^2
+S a_B = 9.81 × (0.342 - 0.2 × 0.9397) = 1.512 m/s^2
+D B is behind A and faster. So B catches A when B has moved 10 m more than A.
+E s_B = s_A + 10: ½a_Bt^2 = ½a_At^2 + 10
+Y Both start from rest at the same time, so t is the same for both.
+S ½ × (1.512 - 0.590) × t^2 = 10
+S t^2 = 10/0.461 = 21.7, so t = 4.66 s
+S s_A = ½ × 0.590 × 4.66^2 = 6.4 m
+S s_B = 6.4 + 10 = 16.4 m
+T Relative motion makes it short: gap = ½ (a_B - a_A) t^2. Write it as a check. The weights 250 N and 500 N are given only to test if you know that they cancel.
+
+#b-wall6
+N u = 30 m/s. Wall 6 m high at 15 m. **To find:** the angle of projection so that the stone just clears the wall.
+D The point (15, 6) is on the path.
+E Path equation: y = x tan α - gx^2/(2u^2cos^2α)
+Y x, y and u are known and only α is unknown. This equation joins exactly these four.
+E Use 1/cos^2α = 1 + tan^2α
+Y This changes the equation into a quadratic in tan α. Without it there are two different functions of α.
+S 6 = 15 tan α - (9.81 × 225/1800)(1 + tan^2α)
+S 6 = 15 tan α - 1.226 (1 + tan^2α)
+S 1.226 tan^2α - 15 tan α + 7.226 = 0
+E tan α = [15 ± √(15^2 - 4 × 1.226 × 7.226)]/(2 × 1.226)
+S tan α = [15 ± √(225 - 35.44)]/2.4525
+S tan α = 0.502 or 11.73
+S α = 26.7° or 85.1°
+Y Both are right. The stone can clear the wall on its way up with a flat path, or on its way down with a very high path.
+T Give both angles. The straight line to the top of the wall is at tan^{-1}(6/15) = 21.8°. So the answer must be more than 21.8°. It is.
+
+#b-m750
+N B = 750 N on a 30° plane, µ = 0.45, tied to the movable pulley. A = 500 N on the free end. **To find:** the accelerations and the tension.
+D Two parts of the string pull B, so the pull on B is 2T. If B moves up by x, A goes down by 2x. So a_B = a and a_A = 2a.
+Y Here the movable pulley is with the block on the plane. So that block gets 2T and the small acceleration.
+D Direction: to move B up, 2T must beat 750 sin 30° + 0.45 × 750 cos 30° = 375 + 292.3 = 667.3 N. A at rest gives 2 × 500 = 1000 N. So B moves up.
+D FBD of A: 500 N down, T up. FBD of B: 750 N down, N, 2T up the plane, friction down the plane.
+E A: 500 - T = (500/9.81) × 2a
+S T = 500 - 101.9a
+E B: 2T - 375 - 292.3 = (750/9.81)a
+S 2T - 667.3 = 76.45a
+S 1000 - 203.9a - 667.3 = 76.45a
+S a = 332.7/280.3 = 1.187 m/s^2
+S T = 500 - 101.9 × 1.187 = 379 N
+S a_B = 1.19 m/s^2 up the plane, a_A = 2.37 m/s^2 down
+Y T is less than 500 N, as it must be for A to go down.
+T First ask "which body has two strings on it?" That body has 2T and a. The other body has T and 2a. One wrong choice here spoils all the equations.
+
+#b-bld30
+N Height 30 m, u = 30 m/s at 40° above the horizontal. **To find:** range, maximum height, time of flight and impact velocity.
+D Split the velocity: u_x = 30 cos 40° = 22.98 m/s, u_y = 30 sin 40° = 19.28 m/s.
+Y Horizontal and vertical motions are independent. We solve them separately and join them with time.
+E Vertical, up positive: -30 = 19.28t - ½ × 9.81t^2
+Y The ball lands 30 m below the starting point, so the displacement is -30. The formula T = 2u sin α/g is not valid here, because it lands at a different level.
+S 4.905t^2 - 19.28t - 30 = 0
+S t = [19.28 + √(19.28^2 + 4 × 4.905 × 30)]/9.81 = 5.12 s
+E Range = u_x × t
+S R = 22.98 × 5.125 = 117.8 m
+E Height above the point of throwing = u_y^2/2g
+S = 19.28^2/19.62 = 18.95 m
+S Maximum height above the ground = 30 + 18.95 = 48.95 m
+E Impact: v_x = u_x, v_y = u_y - gt
+S v_x = 22.98 m/s, v_y = 19.28 - 9.81 × 5.125 = -30.99 m/s
+S v = √(22.98^2 + 30.99^2) = 38.6 m/s
+S tan θ = 30.99/22.98 = 1.349, so θ = 53.4° below the horizontal
+S Check with energy: v^2 = 30^2 + 2 × 9.81 × 30 = 1488.6, so v = 38.6 m/s. Correct.
+T Four answers, four headings. The energy check v = √(u^2 + 2gh) gives the impact speed in one line and does not need the angle.
+
+#b-m3020
+N 10 kg on a smooth 30° plane, 5 kg on a smooth 20° plane, joined over a pulley at the top. **To find:** the acceleration and the tension.
+D Weights: 98.1 N and 49.05 N. Smooth planes, so no friction.
+D Pull down each plane: 98.1 sin 30° = 49.05 N and 49.05 sin 20° = 16.78 N.
+Y Only the part of the weight along the plane pulls the string. The bigger pull decides the direction. So the 10 kg body goes down.
+D FBD of each body: weight, normal at right angles to its own plane, T up its own plane.
+E 10 kg: 49.05 - T = 10a
+E 5 kg: T - 16.78 = 5a
+Y Same string and smooth pulley: same T and same a for both.
+S Add: 49.05 - 16.78 = 15a
+S a = 32.27/15 = 2.15 m/s^2
+S T = 16.78 + 5 × 2.15 = 27.5 N
+S Check: 49.05 - 10 × 2.15 = 27.5 N. The same.
+T T must be between 16.78 and 49.05. If the planes are rough, subtract friction on both sides. The method does not change.
+
+#b-car200
+N v = 36 kmph (constant), r = 200 m, starts along x. **To find:** the x and y parts of velocity and acceleration after 15 s.
+E v = 36/3.6
+S v = 10 m/s
+E Distance along the curve: s = vt
+S s = 10 × 15 = 150 m
+E Angle turned: θ = s/r
+Y Arc length = radius × angle. The angle comes in radians.
+S θ = 150/200 = 0.75 rad
+S In degrees: 0.75 × 57.3 = 42.97°
+D Draw the curve. After 15 s the velocity is along the tangent, at θ to the x-axis. The acceleration points to the centre.
+E v_x = v cos θ, v_y = v sin θ
+S v_x = 10 cos 42.97° = 7.32 m/s
+S v_y = 10 sin 42.97° = 6.82 m/s
+E a_t = 0 and a_n = v^2/r
+Y The speed is constant, so there is no tangential acceleration. But the direction changes, so there is a normal acceleration.
+S a_n = 100/200 = 0.5 m/s^2
+E a_x = -a_n sin θ, a_y = a_n cos θ
+Y The direction to the centre is at right angles to the tangent. So sin and cos change places, and the x part points backwards.
+S a_x = -0.5 × 0.6816 = -0.341 m/s^2
+S a_y = 0.5 × 0.7317 = 0.366 m/s^2
+T Check: √(7.32^2 + 6.82^2) = 10 and √(0.341^2 + 0.366^2) = 0.5. The parts must always give back the full value.
+
+#b-m345
+N B = 750 N on a 3-4-5 slope, µ = 0.2, on the movable pulley. A = 500 N on the free end. **To find:** the accelerations and the tension.
+D For the 3-4-5 slope: sin θ = 3/5 = 0.6 and cos θ = 4/5 = 0.8. The angle itself is not needed.
+D Two parts of the string pull B: force 2T, acceleration a. A has force T and acceleration 2a.
+D Direction: to move B up, the needed pull = 750 × 0.6 + 0.2 × 750 × 0.8 = 450 + 120 = 570 N. A can give 2 × 500 = 1000 N. So B moves up and A goes down.
+Y B moves up, so friction acts down the slope and is added to the weight part.
+E A: 500 - T = (500/9.81) × 2a
+S T = 500 - 101.9a
+E B: 2T - 450 - 120 = (750/9.81)a
+S 2T - 570 = 76.45a
+S 1000 - 203.9a - 570 = 76.45a
+S a = 430/280.3 = 1.534 m/s^2
+S T = 500 - 101.9 × 1.534 = 343.6 N
+S a_B = 1.53 m/s^2 up the slope, a_A = 3.07 m/s^2 down
+S Check in B: 2 × 343.6 - 570 = 117.2 and 76.45 × 1.534 = 117.3. Correct.
+T Use 0.6 and 0.8 directly. It saves time and rounding. This is the same question as the 30° one, only with other numbers. KTU repeats this type nearly every year.
+
+#b-car06
+N From rest, r = 250 m, a_t = 0.6 m/s^2. **To find:** the distance and time when the total acceleration is 0.75 m/s^2.
+E a^2 = a_t^2 + a_n^2
+Y The two parts are at right angles. The total and one part are known, so the other part can be found.
+S a_n = √(0.75^2 - 0.6^2) = √0.2025 = 0.45 m/s^2
+E a_n = v^2/r, so v = √(a_n × r)
+Y As the car speeds up, a_n grows. We want the speed at which it becomes 0.45.
+S v = √(0.45 × 250) = √112.5 = 10.61 m/s
+E Time: v = a_tt
+S t = 10.61/0.6 = 17.7 s
+E Distance: v^2 = 2a_ts
+S s = 112.5/1.2 = 93.75 m
+Y a_t is constant, so the ordinary straight line equations are valid along the curve.
+T Path of the solution: a gives a_n, a_n gives v, v gives t and s. 0.45, 0.6, 0.75 is again a 3-4-5 triangle.
+
+#b-proj100
+N u = 100 m/s, α = 30°. **To find:** range, maximum height and time of flight.
+E Range: R = u^2 sin 2α/g
+S R = 100^2 × sin 60°/9.81 = 882.8 m
+E Maximum height: h = u^2 sin^2α/2g
+Y Only the vertical part u sin α = 50 m/s lifts the body. h = 50^2/19.62 gives the same value.
+S h = 10000 × 0.25/19.62 = 127.4 m
+E Time of flight: T = 2u sin α/g
+Y Time to go up is u sin α/g. Time to come down is the same, so it is doubled.
+S T = 2 × 100 × 0.5/9.81 = 10.19 s
+S Check: horizontal velocity × time = 86.6 × 10.19 = 882.8 m. It is equal to R.
+T Write each formula, then the values, then the answer with its unit. In direct questions like this, the formulas themselves carry marks.
+
+#b-m5338
+N P = 53.38 N hanging, Q = 26.69 N on a table, µ = 1/3. **To find:** a, T, and the velocity of Q after 2 s from rest.
+D FBD of P: 53.38 N down, T up. FBD of Q: weight down, N up, T towards the pulley, friction against the motion.
+E Friction on Q = µN = 26.69/3
+S = 8.90 N
+Y The table is level and T is horizontal. So N is equal to the weight of Q.
+E P: 53.38 - T = (53.38/9.81)a
+S 53.38 - T = 5.441a
+E Q: T - 8.90 = (26.69/9.81)a
+S T - 8.90 = 2.721a
+S Add: 44.48 = 8.162a
+S a = 5.45 m/s^2
+S T = 53.38 - 5.441 × 5.45 = 23.7 N
+E v = u + at, with u = 0
+S v = 5.45 × 2 = 10.9 m/s
+T The strange numbers come from old units (12 lbf and 6 lbf). P is exactly twice Q. So a = g (2 - 1/3)/3 = 5.45, a nice check.
+
+#b-truck
+N Truck from rest, 2 m/s^2. A car passes the same point 5 s later at a steady 20 m/s. **To find:** when the car reaches the truck.
+D Let t be the time after the truck starts. The car has moved for (t - 5) s.
+E Truck: s = ½ × 2 × t^2 = t^2
+E Car: s = 20 (t - 5)
+Y The truck accelerates, so use ½at^2. The car has constant speed, so use speed × time.
+E Same place: t^2 = 20 (t - 5)
+S t^2 - 20t + 100 = 0
+S (t - 10)^2 = 0, so t = 10 s
+Y There is only one root. So the car touches the truck at one moment only and does not pass it.
+S Distance = 10^2 = 100 m
+S At t = 10 s the truck moves at 2 × 10 = 20 m/s, the same as the car.
+S The car reaches the truck 5 s after it passed the point.
+T One double root means "just catches". Two roots mean the car passes the truck and then the truck passes the car. No real root means they never meet.
+
+#b-back
+N 15 kg on a 30° plane, 5 kg on a 15° plane, µ = 0.3 on both, joined over a pulley. **To find:** the acceleration and the tension.
+D Weights: 147.15 N and 49.05 N.
+D Pull of the 15 kg down its plane = 147.15 sin 30° = 73.58 N. Pull of the 5 kg = 49.05 sin 15° = 12.70 N. So the 15 kg goes down.
+D Friction acts against the motion: up the plane on the 15 kg, and down the plane on the 5 kg.
+Y The 5 kg moves up its plane. So both its weight part and its friction act against it.
+E 15 kg: friction = 0.3 × 147.15 cos 30°
+S = 38.23 N
+E 5 kg: friction = 0.3 × 49.05 cos 15°
+S = 14.21 N
+D Will it move? 73.58 - 38.23 = 35.35 N against 12.70 + 14.21 = 26.91 N. So yes.
+E 15 kg: 73.58 - 38.23 - T = 15a
+S 35.35 - T = 15a
+E 5 kg: T - 12.70 - 14.21 = 5a
+S T - 26.91 = 5a
+S Add: 35.35 - 26.91 = 20a
+S a = 8.44/20 = 0.42 m/s^2
+S T = 26.91 + 5 × 0.422 = 29 N
+S Check: 35.35 - 15 × 0.422 = 29 N. The same.
+T This came in the latest paper. Draw the two planes back to back with an FBD beside each one. By the KTU pattern, two FBDs and two equations can bring up to 8 marks before the calculation starts.
+
+#b-fall80
+N Free fall from rest. 80 m in the last second. **To find:** the total time and the height.
+D Let the total time be t. The distance in the last second = distance in t s - distance in (t - 1) s.
+Y No formula gives the last second directly. So take the difference of two falls from the top.
+E ½gt^2 - ½g(t - 1)^2 = 80
+S t^2 - (t - 1)^2 = 2t - 1, so ½g (2t - 1) = 80
+S 2t - 1 = 160/9.81 = 16.31
+S t = 8.65 s
+E h = ½gt^2
+S h = ½ × 9.81 × 8.655^2 = 367.4 m
+S Check: in 7.655 s it falls ½ × 9.81 × 7.655^2 = 287.4 m, and 367.4 - 287.4 = 80 m. Correct.
+T "In the last second" always means t and t - 1. The same method works for "in the last two seconds" with t - 2.
+
+#b-cricket
+N Thrown from 2 m at 20 m/s, 30° above the horizontal. Hits the wicket at 0.5 m. **To find:** the horizontal distance x.
+D Split the velocity: u_x = 20 cos 30° = 17.32 m/s, u_y = 20 sin 30° = 10 m/s.
+D The ball ends 2 - 0.5 = 1.5 m below the point of throwing.
+Y Up is positive, so the vertical displacement is -1.5 m. The two heights are measured from the ground, but the equation needs the change of height.
+E Vertical: -1.5 = 10t - ½ × 9.81t^2
+S 4.905t^2 - 10t - 1.5 = 0
+E t = [10 + √(100 + 4 × 4.905 × 1.5)]/(2 × 4.905)
+S t = [10 + √129.43]/9.81 = 2.18 s
+Y The other root is negative. It has no meaning here.
+E Horizontal: x = u_x × t
+Y Horizontal velocity stays constant, because gravity acts only down.
+S x = 17.32 × 2.179 = 37.7 m
+S Extra: the ball rises to 2 + 10^2/19.62 = 7.1 m on the way.
+T Do not use R = u^2 sin 2α/g here. That formula is only for landing at the same level. If the start and end levels are different, use the vertical equation.
+
+#b-engine
+N Engine 500 kN, train 1500 kN, slope 1 in 100, resistance 5 N per kN. From rest to 36 kmph in 1 km. **To find:** the coupling tension and the tractive force.
+E 36 kmph = 36/3.6
+S v = 10 m/s, distance s = 1000 m
+E v^2 = u^2 + 2as
+Y Speed and distance are given and time is not. So use this equation.
+S a = 100/2000 = 0.05 m/s^2
+D For a slope of 1 in 100, sin θ = 1/100.
+D FBD of the train alone: T up the slope. Against it: weight part, resistance, inertia force.
+Y The coupling joins the engine to the train. If we cut it, the tension appears as an outside force on the train.
+E Weight part = 1500/100
+S = 15 kN
+E Resistance = 1500 × 5 N
+S = 7.5 kN
+E Inertia force = (1500/9.81) × 0.05
+S = 7.65 kN
+S T = 15 + 7.5 + 7.65 = 30.15 kN
+D FBD of the engine and train together, total 2000 kN. Now the coupling is internal, and only the tractive force F pulls.
+E F = 2000/100 + 2000 × 5/1000 + (2000/9.81) × 0.05
+S F = 20 + 10 + 10.19 = 40.19 kN
+S Check: F/T = 40.19/30.15 = 1.333 = 2000/1500. Correct.
+T Every train question is the sum of three forces: slope, resistance, acceleration. On a level track the first is zero. At constant speed the third is zero.

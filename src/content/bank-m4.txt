@@ -1,0 +1,592 @@
+#a-dalem | A | 4 | dal | d21/7:3 n22/8:3 d22/8:3 n23/7:3 n24/8:3 d24/8:3 mod/1:3
+Q State and explain D'Alembert's principle.
+F geo([['w',-5,0,6,0],['p',[-2,0,2,0,2,2.4,-2,2.4],'body','m'],['a',2,1.2,5.4,1.2,'F'],['a',-2,1.2,-5.4,1.2,'ma'],['a',-0.6,3.4,1.6,3.4,'a'],['a',0,0,0,-2.4,'mg'],['a',0.8,-2.4,0.8,-0.05,'N']])
+S **Statement:** a moving body can be treated as if it is in equilibrium, if we add an imaginary force called the inertia force. The inertia force is equal to ma and acts opposite to the acceleration.
+S **Explain:** Newton's second law says F = ma. Write it as F - ma = 0. Here -ma is the inertia force. So the forces on the body, together with the inertia force, balance each other (dynamic equilibrium).
+S **Use:** it changes a dynamics problem into a statics problem. We can then use ΣF_x = 0 and ΣF_y = 0. It is very handy for connected bodies and lifts.
+
+#a-we | A | 4 | theo | n23/8:3 d25/8:3 m26/8:3
+Q State and explain the work-energy principle.
+S **Statement:** the work done by all the forces acting on a body during a displacement is equal to the change in its kinetic energy.
+S **Proof:** F = ma and a = v dv/ds. So F ds = mv dv.
+S Integrate from u to v over a distance s: Fs = ½mv^2 - ½mu^2
+S **Use:** it connects force, distance and speed directly. We do not need the acceleration or the time.
+
+#a-impulse | A | 4 | theo | m24/8:3
+Q State and explain the impulse-momentum principle.
+S **Statement:** the impulse of the resultant force on a body is equal to the change in its momentum.
+S **Proof:** F = ma = m(v - u)/t. So Ft = mv - mu.
+S Here Ft is the impulse (N s) and mv is the momentum (kg m/s).
+S **Use:** it connects force, time and speed. It is best for sudden forces, like a bat hitting a ball, and for collisions.
+
+#a-projdef | A | 4 | proj | m24/7:3
+Q Define angle of projection, time of flight and range of a projectile.
+F geo([['cv',0,0,8,2.6],['a',0,0,1.8,2.2,'u'],['w',-0.6,0,9,0],['g',0,0,0.8,0,50,'α'],['d',0,-0.8,8,-0.8,'R'],['dl',4,0,4,2.6],['t',4.5,1.3,'h']])
+S **Angle of projection (α):** the angle between the direction of projection and the horizontal.
+S **Time of flight (T):** the total time the projectile stays in the air. T = 2u sin α/g.
+S **Range (R):** the horizontal distance between the point of projection and the point where it lands on the same level. R = u^2 sin 2α/g. It is maximum at α = 45°.
+
+#a-range3 | A | 4 | proj | d19/7:3 d20/8:3 m25/8:3
+Q The horizontal range of a projectile is three times its maximum height. Find the angle of projection.
+E R = u^2 sin 2α/g and h = u^2 sin^2α/2g
+E R = 3h: 2 sin α cos α = 3 sin^2α/2
+S 4 cos α = 3 sin α, so tan α = 4/3
+= α = 53.13°
+T Shortcut: tan α = 4h/R for any projectile. Learn it for MCQs and checking.
+
+#a-range2 | A | 4 | proj | d23/8:3
+Q The horizontal range of a projectile is twice its maximum height. Find the angle of projection.
+E R = 2h: u^2 × 2 sin α cos α/g = 2 × u^2 sin^2α/2g
+S 2 cos α = sin α, so tan α = 2
+= α = 63.43°
+
+#a-curvproj | A | 4 | proj | d20/10:3
+Q Differentiate between curvilinear motion and projectile motion.
+S **Curvilinear motion:** a body moves along any curved path. The acceleration can have two parts: tangential a_t = dv/dt and normal a_n = v^2/r. Example: a car on a bend.
+S **Projectile motion:** a special case of curvilinear motion where the only force is gravity. The path is a parabola. The acceleration is constant, g downwards, and the horizontal velocity does not change. Example: a thrown ball.
+
+#a-bike | A | 4 | theo | mod/6:3
+Q You turn a corner on your bike along a circular arc. Show the forces that keep you on the circular path.
+F geo([['w',-5,0,5,0],['l',0,0,-1.6,5],['a',-0.9,2.8,-0.9,-1.6,'W'],['a',0,-2.8,0,-0.05,'N'],['a',0,0.15,-3,0.15,'F'],['a',-0.7,3.6,2.6,3.6,'inertia force'],['g',0,0,2.6,90,107.7,'θ']])
+D Forces: weight W down at the centre of gravity, normal reaction N up at the tyre, and friction F at the tyre pointing to the centre of the curve.
+S Friction gives the centripetal force: F = mv^2/r.
+S The rider leans inwards by an angle θ so that the moments of these forces balance. tan θ = v^2/(rg).
+S If the speed is too high, the friction needed is more than µN and the bike skids outwards.
+
+#a-elastic | A | 4 | theo | mod/10:3
+Q Which principles are used in the elastic collision of two bodies?
+S (1) **Conservation of momentum:** m_1u_1 + m_2u_2 = m_1v_1 + m_2v_2, because there is no external force during the hit.
+S (2) **Conservation of kinetic energy:** ½m_1u_1^2 + ½m_2u_2^2 = ½m_1v_1^2 + ½m_2v_2^2.
+S (3) Together they give **coefficient of restitution** e = 1: the speed of separation equals the speed of approach, v_2 - v_1 = u_1 - u_2.
+
+#a-connass | A | 4 | theo | n24/7:3
+Q Define rectilinear translation. State the assumptions made in the analysis of connected bodies.
+S **Rectilinear translation:** a body moves in a straight line without rotating. Every point has the same velocity and acceleration.
+S **Assumptions for connected bodies:** (1) The string cannot stretch, so both bodies have the same size of acceleration.
+S (2) The string is light, so the tension is the same all along it. (3) The pulley is smooth and light, so it does not change the tension. (4) Air resistance is neglected.
+
+#a-car30 | A | 4 | kin | m26/7:3
+Q A car takes 10 s to cover 30 m and 12 s to cover 42 m from the same start. Find its uniform acceleration.
+E s = ut + ½at^2
+E 30 = 10u + 50a and 42 = 12u + 72a
+S From the first: u = 3 - 5a. Put in the second: 36 - 60a + 72a = 42, so 12a = 6
+= a = 0.5 m/s^2 (and u = 0.5 m/s)
+
+#a-x15 | A | 4 | kin | d25/7:3
+Q A particle moves as x = 15t + 3t² - t³. Find its acceleration at 0.5 s and the time when it comes to rest.
+E v = dx/dt = 15 + 6t - 3t^2, a = dv/dt = 6 - 6t
+S At t = 0.5 s: a = 6 - 3 = 3 m/s^2
+E At rest v = 0: 3t^2 - 6t - 15 = 0, so t^2 - 2t - 5 = 0
+S t = 1 + √6 = 3.45 s
+= a = 3 m/s^2, comes to rest at t = 3.45 s
+
+#a-vt3 | A | 4 | kin | m25/7:3
+Q The velocity of a particle is v = t³ - t² - 2t + 2 m/s and s = 4 m at t = 2 s. Find the acceleration and displacement at t = 4 s.
+E a = dv/dt = 3t^2 - 2t - 2
+S At t = 4: a = 48 - 8 - 2 = 38 m/s^2
+E s = ∫v dt = t^4/4 - t^3/3 - t^2 + 2t + C
+S At t = 2: 4 - 2.667 - 4 + 4 + C = 4, so C = 2.667
+S At t = 4: s = 64 - 21.33 - 16 + 8 + 2.667 = 37.33 m
+= a = 38 m/s^2, s = 37.33 m
+
+#a-s2t3 | A | 4 | kin | a24/8:3
+Q A particle moves as s = 2t³ - 6t² - 5. Find s and a when its velocity is zero.
+E v = 6t^2 - 12t = 6t(t - 2) = 0, so t = 2 s (or t = 0, the start)
+S s = 2 × 8 - 6 × 4 - 5 = -13 m
+S a = 12t - 12 = 12 m/s^2
+= At t = 2 s: s = -13 m, a = 12 m/s^2
+
+#a-s20 | A | 4 | kin | n22/7:3
+Q A particle moves as s = 20t + 5t² - 3t³. Find the velocity and acceleration at the start.
+E v = 20 + 10t - 9t^2, a = 10 - 18t
+S Put t = 0
+= v = 20 m/s, a = 10 m/s^2
+
+#a-xt3 | A | 4 | kin | d19/8:3
+Q A particle moves as x = t³ - 3t² - 9t + 12. Find the time when its velocity is zero.
+E v = 3t^2 - 6t - 9 = 0, so t^2 - 2t - 3 = 0
+S (t - 3)(t + 1) = 0
+= t = 3 s
+
+#a-slide50 | A | 4 | conn | d24/7:3
+Q A 50 kg block slides down a 30° plane with µ = 0.4. Find its acceleration.
+E Along the plane: mg sin 30° - µmg cos 30° = ma
+S a = 9.81(0.5 - 0.4 × 0.866) = 9.81 × 0.1536
+= a = 1.51 m/s^2 (the mass cancels)
+
+#a-ret50 | A | 4 | conn | a24/7:3
+Q A 50 N retarding force acts on a 20 kg body moving at 15 m/s. How long does it take to stop?
+E a = F/m = 50/20 = 2.5 m/s^2
+E v = u - at = 0
+S t = 15/2.5
+= t = 6 s
+
+#a-pull25 | A | 4 | conn | d23/7:3
+Q A 25 kg block is pulled on a floor (µ_k = 0.3) by a 200 N force at 30° above the horizontal. Find its acceleration.
+E N = 25 × 9.81 - 200 sin 30° = 245.25 - 100 = 145.25 N
+E 200 cos 30° - 0.3 × 145.25 = 25a
+S a = (173.2 - 43.6)/25
+= a = 5.19 m/s^2
+
+#a-lift500 | A | 4 | dal | d22/7:3
+Q A 500 N man stands in a lift with acceleration 1.225 m/s². Find the force on the floor when the lift moves (i) up, (ii) down.
+E m = 500/9.81 = 50.97 kg, ma = 62.4 N
+E (i) Up: R = W + ma. (ii) Down: R = W - ma.
+= (i) 562.4 N, (ii) 437.6 N
+
+#a-lift600 | A | 4 | dal | l21/8:3
+Q A person of weight 600 N stands in a lift that starts upwards at 1 m/s². Find the increase in the floor reaction.
+E Increase = ma = (600/9.81) × 1
+= 61.2 N (the reaction becomes 661.2 N)
+
+#a-pull10 | A | 4 | dal | l21/7:3
+Q A 10 kg body is pulled up by a string with acceleration 1 m/s². Find the tension.
+E T - mg = ma, so T = m(g + a) = 10(9.81 + 1)
+= T = 108.1 N
+
+#a-300on500 | A | 4 | dal | j21/8:3
+Q A 300 N force acts on a body of weight 500 N on a smooth surface. Find its acceleration using D'Alembert's principle.
+E Add the inertia force ma opposite to the motion: 300 - (500/9.81)a = 0
+S a = 300/50.97
+= a = 5.89 m/s^2
+
+#a-stop50 | A | 4 | theo | d20/7:3
+Q A 50 kg body moving at 10 m/s is brought to rest in 5 s. Find the force.
+E Impulse = change in momentum: F × 5 = 50 × 10
+= F = 100 N (opposite to the motion)
+
+#a-tower | A | 4 | kin | d21/8:3
+Q A stone is dropped from a 70 m tower. At the same time another is thrown up from the ground at 30 m/s. When and where do they cross?
+E Let them meet after t s. The falling stone covers h = ½gt^2. The other rises 30t - ½gt^2.
+E The sum is 70: ½gt^2 + 30t - ½gt^2 = 70
+S t = 70/30 = 2.33 s
+S h = ½ × 9.81 × 2.333^2 = 26.7 m
+= After 2.33 s, 26.7 m below the top (43.3 m above the ground)
+
+#b-tower | B | 4 | kin | m25/18b:7
+Q A stone is dropped from the top of a 70 m tower. At the same instant another is thrown up from the foot at 30 m/s. When and where do they cross, and what are their velocities?
+F geo([['w',0,7,0,0],['w',0,0,6,0],['a',1.6,7,1.6,4.6,'drop'],['a',3.2,0,3.2,3,'30 m/s'],['d',-1.4,0,-1.4,7,'70 m']])
+D Take the meeting time as t.
+E Stone 1 (falling): h_1 = ½gt^2
+E Stone 2 (rising): h_2 = 30t - ½gt^2
+E h_1 + h_2 = 70, so 30t = 70
+S t = 2.333 s
+S h_1 = ½ × 9.81 × 2.333^2 = 26.7 m below the top, h_2 = 43.3 m above the ground
+S Stone 1: v = gt = 22.9 m/s down. Stone 2: v = 30 - 22.9 = 7.1 m/s up.
+= They cross after 2.33 s, 43.3 m above the ground
+
+#b-explode | B | 4 | proj | d19/17:14
+Q A 5 kg shell is fired at 20 m/s at 60°. At its highest point it bursts into 1 kg and 4 kg pieces that fly horizontally. The explosion doubles the kinetic energy. How far apart do they land?
+F geo([['cv',0,0,8,3.6],['w',-0.6,0,12,0],['a',0,0,1.2,2,'20 m/s'],['a',4,3.6,7,3.6,'1 kg'],['a',4,3.6,5.2,3.6,'4 kg'],['k',4,3.6,'','n'],['g',0,0,0.9,0,60,'60°']])
+D At the top, the velocity is only horizontal: 20 cos 60° = 10 m/s.
+E Kinetic energy before = ½ × 5 × 10^2 = 250 J. After = 500 J.
+E Momentum: 1 × v_1 + 4 × v_2 = 5 × 10 = 50
+E Energy: ½ × 1 × v_1^2 + ½ × 4 × v_2^2 = 500, so v_1^2 + 4v_2^2 = 1000
+S Put v_1 = 50 - 4v_2: 2500 - 400v_2 + 16v_2^2 + 4v_2^2 = 1000, so v_2^2 - 20v_2 + 75 = 0
+S v_2 = 5 m/s and v_1 = 30 m/s
+E Time to fall = time to rise = 20 sin 60°/9.81
+S t = 1.766 s
+S Separation = (30 - 5) × 1.766 = 44.1 m
+= The pieces land 44.1 m apart
+
+#b-m1500 | B | 4 | mpul | d19/18:14
+Q M_1 (1500 N) rests on a 45° plane (µ = 0.2). Its string passes over a fixed pulley, then under a movable pulley carrying M_2 (1000 N), and is tied to the ceiling. Find the accelerations and the tension.
+F geo([['w',0,0,7,7],['p',[2.6,2.6,4.2,4.2,3.1,5.3,1.5,3.7],'body','1500 N'],['l',3.65,4.75,6.6,7.7],['o',7,7.4,0.5],['l',7.5,7.4,7.5,3.2],['o',8,3.2,0.5],['l',8.5,3.2,8.5,8.6],['w',7.6,8.6,9.6,8.6],['p',[7.3,0.6,8.7,0.6,8.7,2,7.3,2],'body2','1000 N'],['l',8,2.7,8,2],['g',0,0,1.8,0,45,'45°'],['l',0,0,3.5,0]])
+D Two string parts hold M_2, so if M_2 moves with a, M_1 moves with 2a.
+D Direction: pull down the plane = 1500 sin 45° = 1060.7 N. The string needs only 500 N to hold M_2. So M_1 slides down and M_2 goes up.
+E M_1: 1060.7 - 0.2 × 1500 cos 45° - T = (1500/9.81) × 2a
+S 848.5 - T = 305.8a
+E M_2: 2T - 1000 = (1000/9.81)a = 101.9a, so T = 500 + 50.97a
+S 848.5 - 500 = 356.8a, so a = 0.977 m/s^2
+S T = 500 + 50.97 × 0.977 = 549.8 N
+= M_2 rises at 0.977 m/s^2, M_1 slides down at 1.954 m/s^2, T = 549.8 N
+
+#b-m200 | B | 4 | mpul | d20/17:14
+Q Block A (200 kg) rests on a 40° plane (µ = 0.2). Its string goes over a fixed pulley P and under a movable pulley Q carrying block B (100 kg), and is tied to the ceiling. Find the accelerations and tension.
+F geo([['w',10,0,4,5.03],['p',[7.6,2.01,6.1,3.27,7.1,4.45,8.6,3.2],'body','A'],['l',6.6,3.9,4.5,5.7],['o',4,5.4,0.5],['l',3.5,5.4,3.5,1.8],['o',3,1.8,0.5],['l',2.5,1.8,2.5,6.8],['w',1.6,6.8,3.6,6.8],['p',[2.4,-0.8,3.6,-0.8,3.6,0.5,2.4,0.5],'body2','B'],['l',3,1.3,3,0.5],['g',10,0,1.8,140,180,'40°'],['l',4,0,10,0]])
+D If B moves with a, then A moves with 2a. Pull of A down the plane = 1962 sin 40° = 1261.2 N. The string needs 490.5 N to hold B. So A slides down and B rises.
+E A: 1261.2 - 0.2 × 1962 cos 40° - T = 200 × 2a
+S 960.5 - T = 400a
+E B: 2T - 981 = 100a, so T = 490.5 + 50a
+S 470 = 450a, so a = 1.045 m/s^2
+S T = 490.5 + 52.2 = 542.7 N
+= A slides down at 2.09 m/s^2, B rises at 1.045 m/s^2, T = 542.7 N
+
+#b-ball96 | B | 4 | theo | d20/18a:5
+Q A glass ball dropped on a floor bounces to 9 m, and on the second bounce to 6 m. Find the drop height and the coefficient of restitution.
+E The speed before hitting is √(2gh_1) and after is √(2gh_2), so e = √(h_2/h_1)
+E From the second bounce: e = √(6/9)
+S e = 0.816
+E First bounce: e^2 = 9/h
+S h = 9/0.6667 = 13.5 m
+= e = 0.816, dropped from 13.5 m
+
+#b-cars | B | 4 | kin | d20/18b:9
+Q Two cars are stopped side by side at a signal. Car A starts at 0.75 m/s². Car B starts 1.75 s later at 1.1 m/s². When and where does B overtake A, and at what speeds?
+D Let t be the time from when A starts. B has been moving for (t - 1.75) s.
+E Same distance: ½ × 0.75t^2 = ½ × 1.1(t - 1.75)^2
+S Take the square root: 0.866t = 1.0488(t - 1.75)
+S 0.1828t = 1.8354, so t = 10.04 s
+S Distance = 0.375 × 10.04^2 = 37.8 m
+S v_A = 0.75 × 10.04 = 7.53 m/s, v_B = 1.1 × 8.29 = 9.12 m/s
+= B overtakes A 10.04 s after A starts (8.29 s after B starts), 37.8 m away. v_A = 7.53 m/s, v_B = 9.12 m/s.
+
+#b-weapp | B | 4 | theo | j21/17a:5
+Q Explain the work-energy principle and its applications.
+S **Principle:** the work done by the resultant force = change in kinetic energy. Fs = ½mv^2 - ½mu^2.
+S **Where it is used:** (1) stopping distance of a car: µmg × s = ½mv^2. (2) Speed of a block after sliding down a rough plane.
+S (3) Compression of a spring hit by a moving body: ½mv^2 = ½kx^2. (4) Connected bodies, when distance is given and speed is asked.
+S **Advantage:** no need to find acceleration or time. Forces that do no work, such as the normal reaction, drop out.
+
+#b-tab100 | B | 4 | conn | j21/17b:9
+Q A 100 N block on a table (µ = 0.25) is joined by a string over a smooth pulley at the edge to a hanging 50 N block. Find the acceleration and tension.
+F geo([['w',0,0,8,0],['w',8,0,8,-5],['p',[2,0,4.6,0,4.6,1.8,2,1.8],'body','100 N'],['l',4.6,0.9,8.2,0.9],['o',8.2,0.4,0.5],['l',8.7,0.4,8.7,-2],['p',[8,-3.6,9.4,-3.6,9.4,-2,8,-2],'body2','50 N']])
+E Hanging block: 50 - T = (50/9.81)a
+E Table block: T - 0.25 × 100 = (100/9.81)a
+S Add: 25 = (150/9.81)a, so a = 1.635 m/s^2
+S T = 25 + 10.194 × 1.635 = 41.67 N
+= a = 1.635 m/s^2, T = 41.67 N
+
+#b-car600 | B | 4 | curv | j21/18a:5 d25/18b:7
+Q A car starts from rest on a curve of 600 m radius and gains speed uniformly to 24 kmph in 60 s. Find its tangential and normal accelerations 30 s after the start (and the distance covered).
+E 24 kmph = 6.667 m/s. a_t = 6.667/60
+S a_t = 0.111 m/s^2 (constant)
+E Speed at 30 s: v = 0.111 × 30 = 3.33 m/s
+E a_n = v^2/r = 3.33^2/600
+S a_n = 0.0185 m/s^2
+E Distance = ½a_tt^2 = ½ × 0.111 × 30^2
+= a_t = 0.111 m/s^2, a_n = 0.0185 m/s^2, distance in 30 s = 50 m
+
+#b-rock | B | 4 | proj | j21/18b:9
+Q A rock is thrown horizontally from a height of 26 m and just clears an object 16 m high that is 40 m away. Find the speed of throwing.
+F geo([['w',0,5.2,0,0],['w',0,0,9,0],['a',0,5.2,2.4,5.2,'u'],['cd',0,5.2,8,3.2],['l',8,0,8,3.2],['d',0,-0.9,8,-0.9,'40 m'],['d',-1,0,-1,5.2,'26 m'],['d',9,0,9,3.2,'16 m']])
+E Vertical drop = 26 - 16 = 10 m, and it starts with no vertical velocity: 10 = ½gt^2
+S t = √(20/9.81) = 1.428 s
+E Horizontal: 40 = u × t
+S u = 40/1.428
+= u = 28 m/s
+
+#b-range10 | B | 4 | proj | l21/17a:5
+Q By what percentage does the maximum range of a projectile increase if its velocity is increased by 10%?
+E Maximum range (at 45°) R = u^2/g, so R is proportional to u^2
+S New range = (1.1)^2 R = 1.21R
+= The range increases by 21%
+
+#b-train1700 | B | 4 | conn | l21/17b:9
+Q An engine pulls a train of weight 1700 kN on a level track. It gains a speed of 54 km/h in 60 s from rest. Track resistance is 0.005 of the weight. Find the tension in the coupling.
+E 54 km/h = 15 m/s, a = 15/60 = 0.25 m/s^2
+E Resistance = 0.005 × 1700 = 8.5 kN
+E T - 8.5 = (1700/9.81) × 0.25
+S T = 43.32 + 8.5
+= T = 51.8 kN
+
+#b-freefall | B | 4 | kin | l21/18a:4
+Q Write the equations of motion for a freely falling body.
+S Use the straight line equations with a = g. For a body falling from rest (u = 0):
+E v = gt, h = ½gt^2, v^2 = 2gh
+S For a body thrown down with u: v = u + gt, h = ut + ½gt^2, v^2 = u^2 + 2gh.
+S For a body thrown up, replace g with -g. Maximum height = u^2/2g, time to the top = u/g.
+
+#b-balls3 | B | 4 | theo | l21/18b:10
+Q Three elastic balls of 2, 6 and 12 kg move in the same line and direction at 12, 4 and 2 m/s. The first hits the second, then the second hits the third. Show that the first two come to rest, and find the final speed of the third.
+F geo([['c',0,0,0.8,'2'],['a',0.8,0,2.6,0,'12'],['c',4.6,0,1.1,'6'],['a',5.7,0,7,0,'4'],['c',9.6,0,1.4,'12'],['a',11,0,12.2,0,'2 m/s']])
+D Elastic: e = 1, so velocity of separation = velocity of approach. Momentum is conserved.
+E First hit: 2 × 12 + 6 × 4 = 2v_1 + 6v_2 = 48 and v_2 - v_1 = 12 - 4 = 8
+S 2v_1 + 6(v_1 + 8) = 48, so v_1 = 0 and v_2 = 8 m/s
+E Second hit: 6 × 8 + 12 × 2 = 6v_2 + 12v_3 = 72 and v_3 - v_2 = 8 - 2 = 6
+S 6v_2 + 12(v_2 + 6) = 72, so v_2 = 0 and v_3 = 6 m/s
+= The first and second balls come to rest. The third moves at 6 m/s.
+
+#b-bar45m | B | 4 | conn | d21/17a:10
+Q Blocks M_A = 20 kg (µ = 0.2, upper) and M_B = 10 kg (µ = 0.4, lower) are joined by a light bar and slide down a 45° plane. Find the acceleration and the force in the bar.
+F geo([['w',0,0,9,9],['p',[5.4,5.4,7,7,5.8,8.2,4.2,6.6],'body2','A'],['p',[2,2,3.3,3.3,2.2,4.4,0.9,3.1],'body','B'],['l',2.75,3.85,4.8,6],['g',0,0,1.8,0,45,'45°'],['l',0,0,3.5,0]])
+D Both move together with the same acceleration.
+E Whole system: 30g sin 45° - (0.2 × 20 + 0.4 × 10)g cos 45° = 30a
+S 208.1 - 55.5 = 30a, so a = 5.09 m/s^2
+E Block B alone: 10g sin 45° - 0.4 × 10g cos 45° + S = 10a (S is the push from the bar)
+S 69.37 - 27.75 + S = 50.87, so S = 9.25 N
+= a = 5.09 m/s^2, force in the bar = 9.25 N (compression)
+
+#b-skid | B | 4 | theo | d21/17b:4
+Q A car weighing 50 kN moving at 60 kmph brakes and skids. µ = 0.3. Find the time to stop.
+E Impulse-momentum: µmg × t = mv, so t = v/(µg)
+S v = 60/3.6 = 16.67 m/s, t = 16.67/(0.3 × 9.81)
+= t = 5.66 s (the weight cancels)
+
+#b-blk50 | B | 4 | conn | d21/18a:7
+Q A 50 N block on a rough floor starts from rest and moves 25 m in 10 s under a horizontal force of 20 N. Find µ.
+E s = ½at^2: 25 = ½ × a × 100
+S a = 0.5 m/s^2
+E 20 - µ × 50 = (50/9.81) × 0.5 = 2.55
+S µ = 17.45/50
+= µ = 0.349
+
+#b-car250 | B | 4 | curv | d21/18b:7
+Q A car on a curve of 250 m radius goes from rest to 18 km/h in 60 s with uniform tangential acceleration. Find its tangential and normal accelerations at 30 s.
+E 18 km/h = 5 m/s. a_t = 5/60
+S a_t = 0.083 m/s^2
+E v at 30 s = 0.0833 × 30 = 2.5 m/s, a_n = 2.5^2/250
+S a_n = 0.025 m/s^2
+= a_t = 0.083 m/s^2, a_n = 0.025 m/s^2
+
+#b-mov150 | B | 4 | mpul | n22/17:14
+Q A string passes over a fixed pulley. One end carries 50 kg. The other side goes under a movable pulley carrying 150 kg and is fixed to the ceiling. Find the accelerations and the tension.
+F geo([['w',0,8,8,8],['o',2,6.6,0.6],['l',2,7.2,2,8],['l',1.4,6.6,1.4,3],['p',[0.7,1.4,2.1,1.4,2.1,3,0.7,3],'body','50 kg'],['l',2.6,6.6,4,3.4],['o',4.6,3.4,0.6],['l',5.2,3.4,5.2,8],['l',4.6,2.8,4.6,2.2],['p',[3.6,0.2,5.6,0.2,5.6,2.2,3.6,2.2],'body2','150 kg']])
+D If the 150 kg goes down by x, the 50 kg goes up by 2x. So the accelerations are a and 2a.
+D To hold 150 kg, 2T = 1471.5, so T = 735.8 N, which is more than 490.5 N. So the 150 kg goes down.
+E 150 kg: 1471.5 - 2T = 150a
+E 50 kg: T - 490.5 = 50 × 2a, so T = 490.5 + 100a
+S 1471.5 - 981 - 200a = 150a, so a = 490.5/350 = 1.40 m/s^2
+S T = 490.5 + 140.1 = 630.6 N
+= 150 kg moves down at 1.40 m/s^2, 50 kg moves up at 2.80 m/s^2, T = 630.6 N
+
+#b-plane | B | 4 | proj | n22/18:14
+Q An aeroplane flies horizontally at 70 m/s, 200 m above the ground. When it is directly above a gun, the gun fires. Find the least velocity of the shell and the angle so that it hits the plane.
+F geo([['w',-0.6,0,9,0],['a',0,4.6,3,4.6,'70 m/s'],['ch',0,0,6.4,4.6],['a',0,0,1.5,1.34,'u'],['dl',0,0,0,4.6],['d',-1,0,-1,4.6,'200 m'],['g',0,0,0.9,0,42,'α']])
+D To hit the plane, the shell must always stay below it. So its horizontal velocity must also be 70 m/s.
+E u cos α = 70
+D For the least velocity, the shell just reaches 200 m at its highest point.
+E (u sin α)^2 = 2gh = 2 × 9.81 × 200
+S u sin α = 62.64 m/s
+S u = √(70^2 + 62.64^2) = 93.9 m/s, tan α = 62.64/70
+= u = 93.9 m/s at α = 41.8°
+
+#b-quarter | B | 4 | curv | d22/17a:8
+Q A car goes round a quarter circle of length 400 m while its speed rises uniformly from 30 to 48 km/h. Find the total acceleration at the beginning and at the end.
+E Length = πr/2 = 400, so r = 254.6 m
+E u = 8.333 m/s, v = 13.333 m/s. v^2 = u^2 + 2a_ts
+S a_t = (177.8 - 69.4)/800 = 0.135 m/s^2
+E Start: a_n = 8.333^2/254.6 = 0.273. a = √(0.135^2 + 0.273^2)
+S a = 0.304 m/s^2
+E End: a_n = 13.333^2/254.6 = 0.698. a = √(0.135^2 + 0.698^2)
+S a = 0.711 m/s^2
+= 0.304 m/s^2 at the start, 0.711 m/s^2 at the end
+
+#b-s18 | B | 4 | kin | d22/17b:6
+Q A particle moves as s = 18t + 3t² - 2t³. Find (i) v and a at the start, (ii) the time of maximum velocity, (iii) the maximum velocity.
+E v = 18 + 6t - 6t^2, a = 6 - 12t
+S (i) At t = 0: v = 18 m/s, a = 6 m/s^2
+E (ii) v is maximum when a = 0: 6 - 12t = 0
+S t = 0.5 s
+S (iii) v = 18 + 3 - 1.5 = 19.5 m/s
+= (i) 18 m/s and 6 m/s^2, (ii) 0.5 s, (iii) 19.5 m/s
+
+#b-inc12 | B | 4 | conn | d22/18a:9
+Q A 1200 N block on a 12° incline (µ = 0.2) is joined by a string over a smooth pulley to an 800 N hanging block. Find the tension, the acceleration and the distance moved in 3 s from rest.
+F geo([['w',0,0,10,2.13],['p',[4,0.85,6.6,1.4,6.2,3.3,3.6,2.75],'body','1200 N'],['l',6.4,2.35,10,3.1],['o',10.2,2.6,0.5],['l',10.7,2.6,10.7,0.2],['p',[9.9,-1.6,11.5,-1.6,11.5,0.2,9.9,0.2],'body2','800 N'],['g',0,0,3,0,12,'12°'],['l',0,0,5,0]])
+E Hanging block: 800 - T = (800/9.81)a
+E Block on the plane: T - 1200 sin 12° - 0.2 × 1200 cos 12° = (1200/9.81)a
+S T - 249.5 - 234.8 = 122.3a
+S Add: 800 - 484.3 = (2000/9.81)a, so a = 1.549 m/s^2
+S T = 800 - 81.55 × 1.549 = 673.7 N
+E s = ½at^2 = ½ × 1.549 × 9
+= T = 673.7 N, a = 1.549 m/s^2, s = 6.97 m
+
+#b-1224 | B | 4 | proj | d22/18b:5 m25/18a:7
+Q A projectile falls 12 m short of the target when fired at 15° and 24 m beyond it when fired at 45°. The speed is the same. Find the correct angle.
+F geo([['w',-0.6,0,10,0],['cv',0,0,4.5,0.7],['cv',0,0,9,2.6],['cv',0,0,6,1.1],['k',6,0,'target','s'],['a',0,0,1.4,1.4,'u']])
+E Let the target be at distance x. R = u^2 sin 2α/g
+E At 15°: x - 12 = (u^2/g) sin 30° = 0.5u^2/g
+E At 45°: x + 24 = u^2/g
+S Put the second in the first: x - 12 = 0.5(x + 24), so x = 48 m and u^2/g = 72
+E Correct angle: 48 = 72 sin 2α
+S sin 2α = 0.6667, so 2α = 41.81°
+= α = 20.9°
+
+#b-m1015 | B | 4 | mpul | d23/17:14
+Q Block A (10 kg) is on a 30° plane (µ = 0.2). Its string goes over a fixed pulley and under a movable pulley carrying B (15 kg), then to the ceiling. Find the direction of motion and the velocities after 10 s.
+F geo([['w',0,0,8,4.62],['p',[3,1.73,5,2.89,4.1,4.45,2.1,3.3],'body','A'],['l',4.55,3.65,7.8,5.55],['o',8.1,5.1,0.5],['l',8.6,5.1,8.6,2.4],['o',9.1,2.4,0.5],['l',9.6,2.4,9.6,6.6],['w',8.6,6.6,10.6,6.6],['l',9.1,1.9,9.1,1.3],['p',[8.4,-0.2,9.8,-0.2,9.8,1.3,8.4,1.3],'body2','B'],['g',0,0,2,0,30,'30°'],['l',0,0,4,0]])
+D Tension needed to hold B: 147.15/2 = 73.6 N. Pull of A down the plane: 98.1 sin 30° = 49.05 N, friction: 0.2 × 98.1 cos 30° = 17 N.
+S 73.6 is more than 49.05 + 17 = 66.05. So B moves down and A moves up the plane.
+E B: 147.15 - 2T = 15a
+E A: T - 49.05 - 16.99 = 10 × 2a, so T = 66.04 + 20a
+S 147.15 - 132.08 - 40a = 15a, so a = 15.07/55 = 0.274 m/s^2
+S T = 66.04 + 5.48 = 71.5 N
+E v = at: B = 0.274 × 10, A = 0.548 × 10
+= B moves down. After 10 s: v_B = 2.74 m/s, v_A = 5.48 m/s. T = 71.5 N.
+
+#b-wall36 | B | 4 | proj | d23/18:14 m26/18b:8
+Q A ball is thrown from the ground so that it just clears a wall 3.6 m high at a distance of 4.8 m, and lands 3.6 m beyond the wall. Find the least velocity of projection.
+F geo([['w',-0.6,0,9.4,0],['cv',0,0,8.4,3.67],['l',4.8,0,4.8,3.6],['a',0,0,1.1,1.92,'u'],['d',0,-0.9,4.8,-0.9,'4.8 m'],['d',4.8,-0.9,8.4,-0.9,'3.6 m'],['t',5.6,1.7,'3.6 m'],['g',0,0,0.8,0,60,'α']])
+D Range R = 4.8 + 3.6 = 8.4 m. The point (4.8, 3.6) lies on the path.
+E Path equation: y = x tan α (1 - x/R)
+E 3.6 = 4.8 tan α (1 - 4.8/8.4) = 2.057 tan α
+S tan α = 1.75, so α = 60.26°
+E R = u^2 sin 2α/g: 8.4 = u^2 × sin 120.5°/9.81
+S u^2 = 82.4/0.8615 = 95.65
+= u = 9.78 m/s at 60.3°
+T The form y = x tan α (1 - x/R) saves a full page of algebra.
+
+#b-balls50 | B | 4 | kin | n23/17:14
+Q Ball A is thrown up at 20 m/s from the top of a 50 m tower. At the same time ball B is thrown up from the ground at 30 m/s. When and where do they meet, and what are their velocities?
+F geo([['p',[0,0,1.6,0,1.6,5,0,5],'body',''],['w',-1,0,6,0],['a',0.8,5,0.8,7,'20 m/s'],['a',3.4,0,3.4,3,'30 m/s'],['d',-1.2,0,-1.2,5,'50 m']])
+E Heights from the ground: y_A = 50 + 20t - ½gt^2, y_B = 30t - ½gt^2
+E They meet when y_A = y_B: 50 + 20t = 30t
+S t = 5 s
+S y = 30 × 5 - ½ × 9.81 × 25 = 150 - 122.6 = 27.4 m above the ground
+E Velocities: v_A = 20 - 9.81 × 5, v_B = 30 - 9.81 × 5
+S v_A = -29.05 m/s and v_B = -19.05 m/s (the minus sign means downwards)
+= They meet after 5 s, 27.4 m above the ground, moving down at 29.05 m/s and 19.05 m/s
+
+#b-m7550 | B | 4 | mpul | n23/18:14
+Q m_1 = 75 kg is on a 30° plane (µ = 0.15). Its string goes over a fixed pulley and under a movable pulley carrying m_2 = 50 kg, then to the ceiling. Find the accelerations and tension.
+F geo([['w',0,0,8,4.62],['p',[3,1.73,5,2.89,4.1,4.45,2.1,3.3],'body','75 kg'],['l',4.55,3.65,7.8,5.55],['o',8.1,5.1,0.5],['l',8.6,5.1,8.6,2.4],['o',9.1,2.4,0.5],['l',9.6,2.4,9.6,6.6],['w',8.6,6.6,10.6,6.6],['l',9.1,1.9,9.1,1.3],['p',[8.3,-0.2,9.9,-0.2,9.9,1.3,8.3,1.3],'body2','50 kg'],['g',0,0,2,0,30,'30°'],['l',0,0,4,0]])
+D m_1 pull down the plane = 735.75 sin 30° = 367.9 N, friction = 0.15 × 735.75 cos 30° = 95.6 N. Tension to hold m_2 = 490.5/2 = 245.3 N.
+S 367.9 - 95.6 = 272.3 is more than 245.3. So m_1 slides down and m_2 rises.
+E m_1: 367.9 - 95.6 - T = 75 × 2a
+E m_2: 2T - 490.5 = 50a, so T = 245.25 + 25a
+S 272.3 - 245.25 = 175a, so a = 0.155 m/s^2
+S T = 245.25 + 25 × 0.155 = 249.1 N
+= m_2 rises at 0.155 m/s^2, m_1 slides down at 0.309 m/s^2, T = 249.1 N
+
+#b-blk10 | B | 4 | conn | a24/17:14 m25/17:14
+Q Block A (250 N, µ = 0.3) and block B (500 N, µ = 0.2) are held 10 m apart on a 20° incline, with A below B. They are released together. Find the time and the distances moved before they touch.
+F geo([['w',0,0,12,4.37],['p',[2.4,0.87,4,1.46,3.5,2.8,1.9,2.2],'body','A'],['p',[8,2.91,9.9,3.6,9.3,5.2,7.4,4.5],'body2','B'],['d',3.8,2.1,7.7,3.5,'10 m'],['g',0,0,2.2,0,20,'20°'],['l',0,0,4,0]])
+D B has less friction, so it moves faster and catches A.
+E For each block: a = g(sin 20° - µ cos 20°) (the weight cancels)
+S a_A = 9.81(0.342 - 0.3 × 0.9397) = 0.590 m/s^2
+S a_B = 9.81(0.342 - 0.2 × 0.9397) = 1.512 m/s^2
+E B covers 10 m more than A: ½a_Bt^2 = ½a_At^2 + 10
+S ½ × 0.922t^2 = 10, so t = 4.66 s
+S s_A = ½ × 0.590 × 4.66^2 = 6.4 m and s_B = 16.4 m
+= t = 4.66 s, A moves 6.4 m, B moves 16.4 m
+
+#b-wall6 | B | 4 | proj | a24/18:14
+Q A stone is thrown from the ground at 30 m/s to just clear a wall 6 m high and 15 m away. Find the angle of projection.
+F geo([['w',-0.6,0,9.4,0],['cv',0,0,9,2.5],['l',3,0,3,2.22],['a',0,0,1.4,1.55,'30 m/s'],['d',0,-0.9,3,-0.9,'15 m'],['t',3.7,1,'6 m'],['g',0,0,0.9,0,48,'α']])
+E Path equation: y = x tan α - gx^2/(2u^2cos^2α), and 1/cos^2α = 1 + tan^2α
+E 6 = 15 tan α - (9.81 × 225/1800)(1 + tan^2α) = 15 tan α - 1.226(1 + tan^2α)
+S 1.226 tan^2α - 15 tan α + 7.226 = 0
+S tan α = [15 ± √(225 - 35.44)]/2.4525 = 0.502 or 11.73
+= α = 26.7° (or 85.1° for the high path)
+
+#b-m750 | B | 4 | mpul | m24/17:14
+Q Block B (750 N) is on a 30° plane (µ = 0.45) and is tied to a movable pulley, so two string parts (2T) pull it up. Block A (500 N) hangs from the free end. Find the accelerations and tension.
+F geo([['w',0,0,8,4.62],['p',[2.4,1.39,4.6,2.66,3.7,4.2,1.5,2.95],'body','750 N'],['o',5.2,4.4,0.45],['l',4.15,3.4,4.85,4.05],['l',5.4,4,8,5.4],['l',5,4.85,7.9,6.2],['o',8.2,5.7,0.55],['l',8.75,5.7,8.75,2.6],['p',[7.9,0.8,9.6,0.8,9.6,2.6,7.9,2.6],'body2','500 N'],['g',0,0,2,0,30,'30°'],['l',0,0,4,0]])
+D If B moves up by x, A goes down by 2x. So a_B = a and a_A = 2a.
+E A: 500 - T = (500/9.81) × 2a, so T = 500 - 101.9a
+E B: 2T - 750 sin 30° - 0.45 × 750 cos 30° = (750/9.81)a
+S 2T - 375 - 292.3 = 76.45a
+S 1000 - 203.9a - 667.3 = 76.45a, so a = 332.7/280.3 = 1.187 m/s^2
+S T = 500 - 101.9 × 1.187 = 379 N
+= a_B = 1.19 m/s^2 up the plane, a_A = 2.37 m/s^2 down, T = 379 N
+
+#b-bld30 | B | 4 | proj | m24/18:14
+Q A ball is thrown from the top of a 30 m building at 30 m/s, 40° above the horizontal. Find the range, maximum height, time of flight and impact velocity.
+F geo([['p',[-1.6,0,0,0,0,3,-1.6,3],'body','30 m'],['w',-1.6,0,12.4,0],['cx',0,3,11.8,1.93],['a',0,3,1.5,4.26,'30 m/s'],['g',0,3,0.9,0,40,'40°'],['dl',0,3,3,3],['d',0,-0.9,11.8,-0.9,'R']])
+D u_x = 30 cos 40° = 22.98 m/s, u_y = 30 sin 40° = 19.28 m/s.
+E Vertical, down to the ground: -30 = 19.28t - 4.905t^2
+S t = [19.28 + √(19.28^2 + 4 × 4.905 × 30)]/9.81 = 5.12 s
+E Range = 22.98 × 5.125
+S R = 117.8 m
+E Maximum height above the ground = 30 + 19.28^2/(2 × 9.81)
+S h = 30 + 18.95 = 48.95 m
+E Impact: v_x = 22.98, v_y = 19.28 - 9.81 × 5.125 = -30.99 m/s
+S v = √(22.98^2 + 30.99^2) = 38.6 m/s, tan θ = 30.99/22.98
+= t = 5.12 s, R = 117.8 m, h = 48.95 m from the ground, v = 38.6 m/s at 53.4° below the horizontal
+
+#b-m3020 | B | 4 | conn | n24/17:14 d25/18a:7
+Q Two bodies, 10 kg on a smooth 30° plane and 5 kg on a smooth 20° plane, are joined by a string over a smooth pulley at the top. Find the acceleration and the tension.
+F geo([['w',0,0,7,4.04],['w',7,4.04,18.1,0],['p',[2.6,1.5,4.6,2.66,3.8,4,1.8,2.9],'body2','10 kg'],['p',[10.4,2.8,12.2,2.15,12.7,3.5,10.9,4.15],'body','5 kg'],['l',4.2,3.35,6.8,4.85],['l',7.4,4.85,10.65,3.5],['o',7.05,4.5,0.42],['g',0,0,2,0,30,'30°'],['g',18.1,0,3.4,160,180,'20°'],['l',0,0,18.1,0]])
+D Pull down each plane: 98.1 sin 30° = 49.05 N and 49.05 sin 20° = 16.78 N. So the 10 kg body goes down.
+E 10 kg: 49.05 - T = 10a
+E 5 kg: T - 16.78 = 5a
+S Add: 32.27 = 15a, so a = 2.15 m/s^2
+S T = 16.78 + 5 × 2.15 = 27.5 N
+= a = 2.15 m/s^2, T = 27.5 N
+
+#b-car200 | B | 4 | curv | n24/18:14
+Q A car moves at a constant 36 kmph on a curve of 200 m radius, starting along the x direction. Find the x and y components of its velocity and acceleration after 15 s.
+F geo([['ar',0,8,8,270,340],['a',0,0,2.4,0,'v at start'],['dl',0,8,0,0],['dl',0,8,5.45,2.14],['a',5.45,2.14,7.65,4.19,'v'],['a',5.45,2.14,4.1,3.6,'a_n'],['g',0,8,2,270,313,'θ'],['k',0,8,'O','n']])
+D v = 36/3.6 = 10 m/s. Distance in 15 s = 150 m, so the angle turned is θ = 150/200 = 0.75 rad = 42.97°.
+E v_x = v cos θ, v_y = v sin θ
+S v_x = 7.32 m/s, v_y = 6.82 m/s
+E The speed is constant, so a_t = 0 and a = a_n = v^2/r = 100/200 = 0.5 m/s^2, pointing to the centre
+E a_x = -a_n sin θ, a_y = a_n cos θ
+S a_x = -0.341 m/s^2, a_y = 0.366 m/s^2
+= v = (7.32, 6.82) m/s, a = (-0.341, 0.366) m/s^2 for a left-hand curve
+
+#b-m345 | B | 4 | mpul | d24/17:14
+Q Block B (750 N) is on a 3-4-5 slope (µ = 0.2), tied to a movable pulley so that 2T pulls it up. Block A (500 N) hangs from the free end. Find the accelerations and tension.
+F geo([['w',0,0,8,6],['p',[2.4,1.8,4.2,3.15,3.1,4.6,1.3,3.25],'body','750 N'],['o',5,5.05,0.45],['l',3.7,3.9,4.7,4.7],['l',5.25,4.65,7.9,6.6],['l',4.75,5.45,7.65,7.5],['o',8.05,7.05,0.55],['l',8.6,7.05,8.6,3.6],['p',[7.8,1.8,9.5,1.8,9.5,3.6,7.8,3.6],'body2','500 N'],['t',4.6,-0.7,'4'],['t',8.7,1,'3'],['l',0,0,8,0]])
+D sin θ = 0.6, cos θ = 0.8. If B moves up at a, A goes down at 2a.
+E A: 500 - T = (500/9.81) × 2a, so T = 500 - 101.9a
+E B: 2T - 750 × 0.6 - 0.2 × 750 × 0.8 = (750/9.81)a
+S 2T - 450 - 120 = 76.45a
+S 1000 - 203.9a - 570 = 76.45a, so a = 430/280.3 = 1.534 m/s^2
+S T = 500 - 101.9 × 1.534 = 343.6 N
+= a_B = 1.53 m/s^2 up the slope, a_A = 3.07 m/s^2 down, T = 343.6 N
+
+#b-car06 | B | 4 | curv | d24/18a:8
+Q A car starts from rest on a curve of 250 m radius with constant tangential acceleration 0.6 m/s². Find the distance and time when its total acceleration becomes 0.75 m/s².
+E a^2 = a_t^2 + a_n^2, so a_n = √(0.75^2 - 0.6^2)
+S a_n = 0.45 m/s^2
+E a_n = v^2/r: v = √(0.45 × 250)
+S v = 10.61 m/s
+E t = v/a_t = 10.61/0.6 and s = v^2/2a_t = 112.5/1.2
+= t = 17.7 s, s = 93.75 m
+
+#b-proj100 | B | 4 | proj | d24/18b:6
+Q A projectile is fired at 100 m/s at 30° to the horizontal. Find the range, maximum height and time of flight.
+E R = u^2 sin 2α/g = 100^2 × sin 60°/9.81
+E h = u^2 sin^2α/2g = 100^2 × 0.25/19.62
+E T = 2u sin α/g = 2 × 100 × 0.5/9.81
+= R = 882.8 m, h = 127.4 m, T = 10.19 s
+
+#b-m5338 | B | 4 | conn | d25/17a:9
+Q P (53.38 N) hangs from a string that passes over a smooth pulley to Q (26.69 N) on a table with µ = 1/3. Find the acceleration, the tension and the velocity of Q after 2 s from rest.
+F geo([['w',0,0,8,0],['w',8,0,8,-5],['p',[2,0,4,0,4,1.6,2,1.6],'body','Q'],['l',4,0.9,8.2,0.9],['o',8.2,0.4,0.5],['l',8.7,0.4,8.7,-2],['p',[7.9,-3.8,9.6,-3.8,9.6,-2,7.9,-2],'body2','P']])
+E P: 53.38 - T = (53.38/9.81)a
+E Q: T - 26.69/3 = (26.69/9.81)a
+S Add: 53.38 - 8.90 = (80.07/9.81)a, so a = 5.45 m/s^2
+S T = 53.38 - 5.441 × 5.45 = 23.7 N
+E v = at = 5.45 × 2
+= a = 5.45 m/s^2, T = 23.7 N, v = 10.9 m/s
+
+#b-truck | B | 4 | kin | d25/17b:5
+Q A truck starts from rest at 2 m/s². Five seconds later a car passes the same point at a steady 20 m/s. When does the car reach the truck?
+E Let t be the time after the truck starts: ½ × 2 × t^2 = 20(t - 5)
+S t^2 - 20t + 100 = 0, so (t - 10)^2 = 0
+S t = 10 s, distance = 10^2 = 100 m
+= 10 s after the truck starts (5 s after the car passes), 100 m away
+S At that moment the truck is also moving at 20 m/s, so the car only just catches it.
+
+#b-back | B | 4 | conn | m26/17:14
+Q Two rough planes stand back to back at 30° and 15° to the horizontal. 15 kg on the 30° plane and 5 kg on the 15° plane are joined by a string over a smooth pulley. µ = 0.3. Find the acceleration and the tension.
+F geo([['w',0,0,7,4.04],['w',7,4.04,22,0],['p',[2.4,1.39,4.6,2.66,3.7,4.2,1.5,2.95],'body2','15 kg'],['p',[11.4,2.86,13.3,2.35,13.7,3.8,11.8,4.3],'body','5 kg'],['l',4.15,3.4,6.8,4.85],['l',7.3,4.85,11.6,3.6],['o',7.05,4.5,0.42],['g',0,0,2,0,30,'30°'],['g',22,0,4,165,180,'15°'],['l',0,0,22,0]])
+D FBD of each block: weight, normal reaction, tension and friction. The 15 kg block pulls harder, so it goes down. Friction acts up the plane on it, and down the plane on the 5 kg block.
+E 15 kg: 147.15 sin 30° - 0.3 × 147.15 cos 30° - T = 15a
+S 73.58 - 38.23 - T = 15a
+E 5 kg: T - 49.05 sin 15° - 0.3 × 49.05 cos 15° = 5a
+S T - 12.70 - 14.21 = 5a
+S Add: 35.35 - 26.91 = 20a, so a = 0.42 m/s^2
+S T = 26.91 + 5 × 0.422 = 29 N
+= a = 0.42 m/s^2, T = 29 N
+
+#b-fall80 | B | 4 | kin | m26/18a:6
+Q A body falling freely from rest covers 80 m in its last second. Find the height and the total time of fall.
+E Let the total time be t: ½gt^2 - ½g(t - 1)^2 = 80
+S ½g(2t - 1) = 80, so 2t - 1 = 16.31
+S t = 8.65 s
+E h = ½gt^2 = ½ × 9.81 × 8.655^2
+= t = 8.65 s, h = 367.4 m
+
+#b-cricket | B | 4 | proj | mod/17:14
+Q A cricket ball is thrown from a height of 2 m at 20 m/s, 30° above the horizontal. It hits the wicket at a height of 0.5 m. How far was the fielder from the wicket?
+F geo([['w',-0.6,0,10,0],['l',0,0,0,2],['cx',0,2,9,1.4,0.8],['a',0,2,1.7,2.98,'20 m/s'],['l',9,0,9,0.8],['g',0,2,1,0,30,'30°'],['dl',0,2,2.6,2],['d',0,-0.9,9,-0.9,'x'],['d',-0.9,0,-0.9,2,'2 m']])
+D u_x = 20 cos 30° = 17.32 m/s, u_y = 20 sin 30° = 10 m/s. The ball ends 2 - 0.5 = 1.5 m below the start.
+E -1.5 = 10t - ½ × 9.81t^2, so 4.905t^2 - 10t - 1.5 = 0
+S t = [10 + √(100 + 29.43)]/9.81 = 2.18 s
+E x = 17.32 × 2.179
+= x = 37.7 m
+
+#b-engine | B | 4 | conn | mod/18:14
+Q An engine of 500 kN pulls a train of 1500 kN up a slope of 1 in 100. Track resistance is 5 N per kN. It reaches 36 kmph in 1 km from rest. Find the tension in the coupling and the tractive force of the engine.
+F geo([['w',0,0,14,1.4],['p',[2,0.2,7.4,0.74,7.2,3,1.8,2.46],'body2','1500 kN'],['p',[8.6,0.86,11.6,1.16,11.4,3.6,8.4,3.3],'body','500 kN'],['l',7.3,1.6,8.5,1.72],['a',11.6,2.4,14,2.64,'F']])
+E v = 10 m/s, s = 1000 m: a = v^2/2s = 100/2000
+S a = 0.05 m/s^2
+E Train only: slope part = 1500/100 = 15 kN, resistance = 1500 × 5 N = 7.5 kN, inertia = (1500/9.81) × 0.05 = 7.65 kN
+S T = 15 + 7.5 + 7.65 = 30.15 kN
+E Engine + train: slope 20 kN, resistance 10 kN, inertia (2000/9.81) × 0.05 = 10.19 kN
+S F = 20 + 10 + 10.19 = 40.19 kN
+= Coupling tension = 30.15 kN, tractive force = 40.19 kN

@@ -1,0 +1,295 @@
+#k-2
+N P = 80 N, Q = 50 N, angle between them θ = 60°. **To find:** the size and direction of the resultant.
+D Draw both forces tail to tail with 60° between them, and complete the parallelogram. The diagonal is R.
+E R = √(P^2 + Q^2 + 2PQ cos θ)
+Y Only two forces meet at a point and the angle between them is given. This is the exact case for the parallelogram law.
+S R = √(80^2 + 50^2 + 2 × 80 × 50 × 0.5) = √12900 = 113.6 N
+E tan α = Q sin θ/(P + Q cos θ), with α measured from P
+Y Q pulls the resultant away from P. The side Q sin θ is across P, and P + Q cos θ is along P.
+S tan α = 43.3/105 = 0.412, so α = 22.4°
+T R must be between 80 - 50 = 30 N and 80 + 50 = 130 N. And α must be less than 30°, because R is closer to the bigger force.
+
+#k-4
+N Span = 8 m. Loads: 12 kN at 2 m and 20 kN at 5 m from A. **To find:** R_A and R_B.
+D FBD: R_A up at A, R_B up at B, two loads down.
+E ΣM_A = 0: R_B × 8 = 12 × 2 + 20 × 5
+Y R_A passes through A, so it has no moment about A. Only R_B is unknown.
+S R_B = 124/8 = 15.5 kN
+E ΣF_y = 0: R_A + R_B = 12 + 20
+S R_A = 32 - 15.5 = 16.5 kN
+T Check about B: 16.5 × 8 = 132 and 12 × 6 + 20 × 3 = 132. Equal, so both answers are right.
+
+#k-6
+N F = 3i + 5j - 4k (N) acts at A(2, -1, 3) m. **To find:** the moment about B(1, 1, -1) m.
+E r = A - B
+Y The moment is about B, so r goes from B to the point where the force acts.
+S r = (2 - 1)i + (-1 - 1)j + (3 + 1)k = i - 2j + 4k
+E M = r × F = | i j k ; 1 -2 4 ; 3 5 -4 |
+Y The second row is r and the third row is F. This order must not change.
+S i part: (-2)(-4) - (4)(5) = 8 - 20 = -12
+S j part: -[(1)(-4) - (4)(3)] = -[-16] = 16
+S k part: (1)(5) - (-2)(3) = 5 + 6 = 11
+S M = -12i + 16j + 11k N m
+S Size = √(144 + 256 + 121) = √521 = 22.8 N m
+T Check with a dot product: M · F = -36 + 80 - 44 = 0. The moment is always at right angles to the force.
+
+#k-8
+N R = 4√3 h. **To find:** the angle of projection α.
+E R = u^2 sin 2α/g = u^2 × 2 sin α cos α/g
+E h = u^2 sin^2α/2g
+Y Divide R by h. The speed u and g cancel, and only the angle is left.
+E R/h = 4 cos α/sin α
+S 4 cos α/sin α = 4√3
+S tan α = 1/√3 = 0.577
+S α = 30°
+T Short form: tan α = 4h/R = 4/(4√3) = 1/√3. A long range with a small height means a flat throw, so a small angle is right.
+
+#k-11a
+N String ABCD. 600 N at B, W at C. AB at 50°, BC slopes down at 20° from B to C, CD at 40°. **To find:** T_{AB}, T_{BC}, T_{CD} and W.
+D Start with joint B, because its load is known. Joint C has the unknown W.
+Y Each joint gives two equations. At B there are two unknowns, so it can be solved. At C there are three until T_{BC} is known.
+D FBD of B: T_{AB} pulls up-left at 50°, T_{BC} pulls down-right at 20°, 600 N down.
+E ΣF_x = 0: T_{AB} cos 50° = T_{BC} cos 20°
+S T_{AB} = 0.9397/0.6428 × T_{BC} = 1.462T_{BC}
+E ΣF_y = 0: T_{AB} sin 50° = 600 + T_{BC} sin 20°
+Y BC goes down from B. So its pull has a downward part, which is added to the load.
+S (1.120 - 0.342)T_{BC} = 600
+S T_{BC} = 771.3 N and T_{AB} = 1127.6 N
+D FBD of C: T_{BC} pulls up-left at 20°, T_{CD} pulls up-right at 40°, W down.
+Y The same string BC pulls B downwards and C upwards. A string always pulls away from the joint.
+E ΣF_x = 0: T_{CD} cos 40° = T_{BC} cos 20°
+S T_{CD} = 771.3 × 0.9397/0.766 = 946.2 N
+E ΣF_y = 0: W = T_{BC} sin 20° + T_{CD} sin 40°
+S W = 263.8 + 608.2 = 872 N
+T Check: the horizontal part of the tension is the same in every part of the string. 1127.6 cos 50° = 724.8, 771.3 cos 20° = 724.8, 946.2 cos 40° = 724.8.
+
+#k-11b
+N 100 N at 30° above +x, 150 N at 60° above -x, 80 N along -x, 200 N at 45° below +x. **To find:** the resultant.
+D Draw the four forces from one point with their angles to the x-axis.
+G Force | x part (N) | y part (N) ;; 100 N | 86.6 | 50 ;; 150 N | -75 | 129.9 ;; 80 N | -80 | 0 ;; 200 N | 141.4 | -141.4 ;; Total | 73 | 38.5
+Y Right and up are positive. Left and down are negative. cos goes with the axis from which the angle is measured.
+E R = √((ΣF_x)^2 + (ΣF_y)^2)
+S R = √(73.0^2 + 38.5^2) = 82.5 N
+E tan θ = ΣF_y/ΣF_x
+S tan θ = 38.5/73.0 = 0.527, so θ = 27.8°
+Y Both sums are positive. So the resultant points up and to the right.
+T Most of the work is in the table. Fill the signs first, then the numbers.
+
+#k-12
+N Channel 300 mm wide. P (bottom): 300 N, r = 100 mm. Q (top): 200 N, r = 80 mm. **To find:** the reactions at all contact points.
+D Triangle of centres: PQ = 100 + 80 = 180 mm. Horizontal gap = 300 - 100 - 80 = 120 mm.
+Y The push between two smooth cylinders is along the line of centres. So this triangle gives its angle.
+S cos θ = 120/180 = 0.667, so θ = 48.19° and sin θ = 0.745
+D FBD of Q: 200 N down, R_C from the right wall (to the left), R_{PQ} from P (up and to the right).
+Y Start with the top cylinder. It has only two unknowns.
+E Cylinder Q, ΣF_y = 0: R_{PQ} sin θ = 200
+S R_{PQ} = 200/0.7454 = 268.3 N
+E Cylinder Q, ΣF_x = 0: R_C = R_{PQ} cos θ
+S R_C = 268.3 × 0.6667 = 178.9 N
+D FBD of P: 300 N down, R_{PQ} reversed (down and to the left), R_A from the left wall (to the right), R_B from the floor (up).
+Y Q pushes P with the same force in the opposite direction. This is Newton's third law.
+E Cylinder P, ΣF_x = 0: R_A = R_{PQ} cos θ
+S R_A = 178.9 N
+E Cylinder P, ΣF_y = 0: R_B = 300 + R_{PQ} sin θ
+S R_B = 300 + 200 = 500 N
+T Two checks: floor = total weight = 500 N, and left wall = right wall = 178.9 N. By the KTU pattern, the sketch part can bring 4 marks before any calculation. So draw two clean FBDs.
+
+#k-13
+N Span = 6 m, hinge at A, roller at B on a 30° plane. 4 kN down at 1 m. 6 kN at 3 m, down to the left at 60° to the beam. 3 kN down at 5 m. **To find:** the reactions at A and B.
+D FBD: H_A and V_A at the hinge. R_B at right angles to the plane, so at 30° to the vertical and leaning to the left.
+Y A roller can push only at right angles to its base. The plane is tilted by 30°, so the reaction is also tilted by 30°.
+D Split the 6 kN: 6 sin 60° = 5.196 kN down, 6 cos 60° = 3 kN left. Split R_B: R_B cos 30° up, R_B sin 30° left.
+E ΣM_A = 0: R_B cos 30° × 6 = 4 × 1 + 5.196 × 3 + 3 × 5
+Y H_A, V_A and all the horizontal parts pass through A. So R_B is the only unknown.
+S R_B cos 30° = 34.59/6 = 5.765
+S R_B = 5.765/0.866 = 6.66 kN
+E ΣF_y = 0: V_A = 4 + 5.196 + 3 - 5.765
+S V_A = 6.43 kN
+E ΣF_x = 0: H_A = 3 + R_B sin 30°
+Y The load and the roller both push the beam to the left. So the hinge must push to the right with their sum.
+S H_A = 3 + 3.33 = 6.33 kN
+S R_A = √(6.33^2 + 6.43^2) = 9.02 kN
+S tan θ = 6.43/6.33 = 1.016, so θ = 45.5° to the horizontal
+T Fixed order: split, moments about the hinge, ΣF_y, ΣF_x, then size and angle at A. The part R_B sin 30° in ΣF_x is what most students forget.
+
+#k-14a
+N Ladder 5 m, 200 N, at 60° to the floor. µ = 0.4 at the floor, 0.2 at the wall. Man 700 N. **To find:** how far he can climb.
+D FBD. Floor: N_f up, 0.4N_f towards the wall. Wall: N_w away from the wall, 0.2N_w up. 200 N at 2.5 m, 700 N at x m along the ladder.
+Y He can climb until the ladder is just about to slip. So friction has its greatest value at both ends.
+E ΣF_x = 0: N_w = 0.4N_f
+E ΣF_y = 0: N_f + 0.2N_w = 200 + 700 = 900
+S N_f (1 + 0.08) = 900
+S N_f = 833.3 N and N_w = 333.3 N
+E ΣM about the foot = 0: N_w × 5 sin 60° + 0.2N_w × 5 cos 60° = 200 × 2.5 cos 60° + 700 × x cos 60°
+Y Both floor reactions pass through the foot, so x is the only unknown. Heights take sin 60°, horizontal distances take cos 60°.
+S 1443.4 + 166.7 = 250 + 350x
+S x = 1360/350 = 3.89 m along the ladder
+T Show the FBD, the three equations and the working as separate parts. If x comes out more than 5 m, the man can reach the top safely.
+
+#k-14b
+N 20 N up at A, 50 N down at 0.3 m, 30 N up at 0.8 m, 40 N down at 1.2 m. **To find:** the resultant and its position.
+E R = ΣF, up is positive
+S R = 20 - 50 + 30 - 40 = -40 N, so 40 N downwards
+E Moments about A, clockwise positive: ΣM = 50 × 0.3 - 30 × 0.8 + 40 × 1.2
+Y A downward force to the right of A turns clockwise, and an upward force turns anticlockwise. The force at A has no moment about A.
+S ΣM = 15 - 24 + 48 = 39 N m
+E Varignon's theorem: R × x = ΣM
+S x = 39/40 = 0.975 m from A
+T Check the side: 40 N down to the right of A turns clockwise, and ΣM is also clockwise. So x is to the right.
+
+#k-15
+N Rectangle 100 × 120 mm, triangle on top (base 100, height 60), hole of 40 mm diameter on the centre line, 50 mm above the base. **To find:** I about the horizontal centroidal axis.
+D Shape = rectangle + triangle - hole. Take the base as the reference line. The figure is symmetric about the vertical line, so only ȳ is needed.
+D Centres: rectangle 60, triangle 120 + 60/3 = 140, hole 50 mm.
+Y The centroid of a triangle is one third of its height from the base.
+G Part | a (mm²) | y (mm) | ay ;; Rectangle | 12000 | 60 | 720000 ;; Triangle | 3000 | 140 | 420000 ;; Hole | -1256.6 | 50 | -62832 ;; Total | 13743.4 |  | 1077168
+E ȳ = Σay/Σa
+S ȳ = 1077168/13743.4 = 78.38 mm from the base
+D Distances h from this axis: rectangle 18.38, triangle 61.62, hole 28.38 mm.
+E Parallel axis theorem for each part: I = I_{own} + a h^2
+Y Each part has a simple formula only about its own centroid. This theorem brings all of them to one common line.
+S Rectangle: 100 × 120^3/12 + 12000 × 18.38^2 = (14.40 + 4.05) × 10^6 = 18.45 × 10^6
+S Triangle: 100 × 60^3/36 + 3000 × 61.62^2 = (0.60 + 11.39) × 10^6 = 11.99 × 10^6
+S Hole: π × 40^4/64 + 1256.6 × 28.38^2 = (0.126 + 1.012) × 10^6 = 1.138 × 10^6
+E I_{XX} = rectangle + triangle - hole
+S I_{XX} = (18.45 + 11.99 - 1.14) × 10^6 = 29.3 × 10^6 mm^4
+T Table for ȳ, table for h, own value and a h^2. Even if one number is wrong, the other rows bring marks. The unit is mm^4.
+
+#k-16
+N Top D(0, 8, 0). Feet A(4, 0, 3), B(-5, 0, 2), C(0, 0, -6), in metres. 10 kN down at D. **To find:** the force in each leg.
+D The load presses down inside the base. So all three legs are pushed, and each leg pushes D away from its foot.
+D Vectors from the feet to D: AD = -4i + 8j - 3k, BD = 5i + 8j - 2k, CD = 8j + 6k.
+E Lengths: AD = √(16 + 64 + 9) = 9.434 m, BD = √(25 + 64 + 4) = 9.644 m, CD = √(64 + 36) = 10 m
+E Let p = F_A/9.434, q = F_B/9.644, r = F_C/10
+Y Force = (size/length) × vector. With p, q and r the equations have only whole numbers.
+E ΣF_x = 0: -4p + 5q = 0
+S q = 0.8p
+Y Joint D is at rest, so the forces add up to zero in each of the three directions. C has no x part, so this equation is the easiest.
+E ΣF_z = 0: -3p - 2q + 6r = 0
+S r = (3p + 1.6p)/6 = 0.7667p
+E ΣF_y = 0: 8p + 8q + 8r = 10
+S 8p (1 + 0.8 + 0.7667) = 10
+S p = 10/20.533 = 0.487, q = 0.3896, r = 0.3734
+E Force = value × length
+S F_A = 0.487 × 9.434 = 4.59 kN
+S F_B = 0.3896 × 9.644 = 3.76 kN
+S F_C = 0.3734 × 10 = 3.73 kN
+S All three are pushes, so all the legs are in compression.
+T Check with the vertical parts: 8 × (0.487 + 0.3896 + 0.3734) = 10 kN. Always end with the word compression or tension for each leg.
+
+#k-17
+N A = 100 kg on a 30° plane, µ = 0.25. B = 40 kg on the movable pulley. **To find:** both accelerations and the tension.
+D B hangs from two parts of the string. If B moves up by x, A moves 2x down the plane. So the accelerations are a for B and 2a for A.
+Y The string has a fixed length. x on each side of the movable pulley must be taken in by A.
+D Direction: pull of A down the plane = 981 sin 30° = 490.5 N. Friction = 0.25 × 981 cos 30° = 212.4 N. To hold B, T = 392.4/2 = 196.2 N.
+S 490.5 - 212.4 = 278.1 N is more than 196.2 N. So A slides down and B goes up.
+D FBD of A: weight, N, T up the plane, friction up the plane. FBD of B: 392.4 N down, 2T up.
+E A: 490.5 - 212.4 - T = 100 × 2a
+S 278.1 - T = 200a
+Y A moves down, so its weight part is the driving force. Friction and T are against it. Its acceleration is 2a.
+E B: 2T - 392.4 = 40a
+S T = 196.2 + 20a
+S 278.1 - 196.2 = 220a
+S a = 81.9/220 = 0.372 m/s^2
+S T = 196.2 + 20 × 0.372 = 203.6 N
+S A: 2a = 0.745 m/s^2 down the plane. B: 0.372 m/s^2 up.
+T Write "movable pulley body: 2T and a, free end body: T and 2a" as your first line. T must be between 196.2 and 278.1 N. It is.
+
+#k-18a
+N Wall 4 m high at 6 m. The ball lands 3 m beyond the wall. **To find:** the velocity and angle of projection.
+D Range R = 6 + 3 = 9 m. The top of the wall (6, 4) is a point on the path.
+Y "Just clears" gives a point on the path. "Lands" gives the range.
+E Path equation: y = x tan α (1 - x/R)
+Y R and one point are known, so tan α is the only unknown. This form is much shorter than the one with u.
+S 4 = 6 tan α (1 - 6/9) = 2 tan α
+S tan α = 2, so α = 63.43°
+E Range: R = u^2 sin 2α/g
+S sin 2α = sin 126.87° = 0.8
+S 9 = u^2 × 0.8/9.81, so u^2 = 110.4
+S u = 10.5 m/s
+T The line from the start to the top of the wall is at tan^{-1}(4/6) = 33.7°. The angle of throwing must be bigger than this. 63.4° is.
+
+#k-18b
+N r = 300 m. From rest to 36 km/h in 50 s. **To find:** the total acceleration at 20 s.
+E 36 km/h = 36/3.6
+S v = 10 m/s
+E a_t = v/t
+S a_t = 10/50 = 0.2 m/s^2
+Y The speed rises uniformly, so a_t is the same at every moment.
+E Speed at 20 s = a_t × 20
+S v = 0.2 × 20 = 4 m/s
+E a_n = v^2/r
+Y The direction changes on the curve. This part depends on the speed at 20 s and not on the final speed.
+S a_n = 16/300 = 0.0533 m/s^2
+E a = √(a_t^2 + a_n^2)
+S a = √(0.2^2 + 0.0533^2) = 0.207 m/s^2
+T Use 4 m/s and not 10 m/s in a_n. Draw a_t along the path and a_n to the centre in a small sketch.
+
+#k-19a
+N Rest to 1200 rpm in 6 s, steady for 10 s, stopped in 4 s. **To find:** the total revolutions and α in the first part.
+D Draw the ω-t graph: up for 6 s, flat for 10 s, down for 4 s. The area under it is the angle turned.
+E 1200 rpm = 1200/60
+S = 20 rev/s
+Y The answer is wanted in revolutions, so work in rev/s. There is no need for radians in this part.
+E Speeding up: average speed × time
+S = ½ × 20 × 6 = 60 rev
+E Steady: speed × time
+S = 20 × 10 = 200 rev
+E Stopping: average speed × time
+S = ½ × 20 × 4 = 40 rev
+S Total = 60 + 200 + 40 = 300 rev
+E ω in radians: 2π × 1200/60
+S ω = 125.66 rad/s
+E α = ω/t
+Y α is asked in rad/s^2, so here radians are needed.
+S α = 125.66/6 = 20.9 rad/s^2
+T Check with the trapezium: ½ × (10 + 20) × 20 = 300. One line, same answer.
+
+#k-19b
+N Masses 12 kg and 20 kg. Pulley: 10 kg, diameter 400 mm, k = 150 mm. **To find:** the acceleration and the tensions.
+D r = 0.2 m. The pulley has mass, so the tensions are different: T_2 on the 20 kg side, T_1 on the 12 kg side.
+E I = mk^2
+S I = 10 × 0.15^2 = 0.225 kg m^2
+E 20 kg, down: 196.2 - T_2 = 20a
+E 12 kg, up: T_1 - 117.72 = 12a
+E Pulley: (T_2 - T_1) × r = Iα, with α = a/r
+Y The difference of the tensions turns the pulley. The rope does not slip, so a = rα.
+S T_2 - T_1 = 0.225a/0.2^2 = 5.625a
+S Add all three: 196.2 - 117.72 = (20 + 12 + 5.625)a
+S a = 78.48/37.625 = 2.086 m/s^2
+S T_1 = 117.72 + 12 × 2.086 = 142.8 N
+S T_2 = 196.2 - 20 × 2.086 = 154.5 N
+T Check: T_2 - T_1 = 11.7 and 5.625 × 2.086 = 11.7. The tension on the heavier side is always bigger.
+
+#k-20a
+N v = 6 m/s at x = 1 m, v = 3 m/s at x = 2 m. **To find:** A, T, v_{max} and a_{max}.
+E v^2 = ω^2 (A^2 - x^2)
+Y It joins speed and position without time. Each given pair makes one equation, and there are two unknowns.
+E 36 = ω^2 (A^2 - 1)
+E 9 = ω^2 (A^2 - 4)
+S Subtract: 27 = 3ω^2, so ω = 3 rad/s
+S A^2 = 1 + 36/9 = 5, so A = 2.236 m
+E T = 2π/ω
+S T = 2π/3 = 2.094 s
+E v_{max} = Aω, at the mean position
+S v_{max} = 2.236 × 3 = 6.71 m/s
+E a_{max} = Aω^2, at the extreme positions
+S a_{max} = 2.236 × 9 = 20.1 m/s^2
+T A must be bigger than 2 m, and v_{max} must be bigger than 6 m/s. Both are true. Write all four answers with units.
+
+#k-20b
+N 3 kN/m and 1.5 kN/m in series, the pair in parallel with 3.5 kN/m. m = 18 kg, A = 40 mm. **To find:** f, v_{max} and a_{max}.
+E Series pair: k_1 = 3 × 1.5/(3 + 1.5)
+S k_1 = 1 kN/m
+Y In series the stretches add, so the pair is softer than the softest spring.
+E Parallel: k = k_1 + 3.5
+S k = 1 + 3.5 = 4.5 kN/m = 4500 N/m
+E ω = √(k/m)
+S ω = √(4500/18) = 15.81 rad/s
+E f = ω/2π
+S f = 15.81/6.283 = 2.52 Hz
+E v_{max} = Aω and a_{max} = Aω^2
+Y The block is released from rest at 40 mm. So this distance is the amplitude.
+S v_{max} = 0.04 × 15.81 = 0.632 m/s
+S a_{max} = 0.04 × 250 = 10 m/s^2
+T Change to N/m and metres before you use ω = √(k/m). Inner group of springs first, then the rest.

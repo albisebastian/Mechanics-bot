@@ -1,0 +1,992 @@
+#a-ic
+T Asked in 8 of the 17 papers, more than any other question. Practise it as a drawing: a tilted bar AB, two velocity arrows, two dotted perpendicular lines, and the point I where they meet. Under it write v_A/IA = v_B/IB = ω.
+L **The idea in simple words.** A wheel on the road moves forward and also turns. This looks difficult. But at any one moment we can find one point which is not moving at all. At that moment the whole wheel is only turning about this point.
+L **Definition.** The instantaneous centre of rotation is the point, in the body or outside it, about which the body seems to be only rotating at a given instant. The velocity of this point at that instant is zero.
+L **Why "instantaneous"?** Because the point is valid only for that instant. A moment later another point becomes the centre. The path made by all these points is called the centrode.
+L **How to locate it, case 1.** The directions of v_A and v_B are known and are not parallel. Draw a line through A at right angles to v_A, and a line through B at right angles to v_B. They meet at I. The reason: in rotation the velocity of every point is at right angles to the line that joins it to the centre.
+L **Case 2.** v_A and v_B are parallel but not equal, and both are at right angles to AB. Join the tips of the two arrows. This line meets the line AB at I.
+L **Case 3.** v_A and v_B are equal and parallel. The perpendiculars never meet, so I is at infinity. The body has only translation and ω = 0.
+L **Significance.** It changes a mixed motion into pure rotation. So the velocity of any point P is v_P = ω × IP. If one velocity is known, all others can be found: ω = v_A/IA = v_B/IB.
+L **Example 1, rolling wheel.** The point touching the ground does not slip, so its velocity is zero. This point is I. The centre moves with v = ωr and the top moves with 2ωr = 2v.
+L **Example 2, sliding ladder.** The foot moves along the floor and the top moves down the wall. Draw a vertical line at the foot and a horizontal line at the top. They meet at I.
+
+#a-damp
+T Draw two graphs of displacement against time: one wave with constant height, and one with falling height. Write three differences: resistance, amplitude, energy. Put them in two columns, so each difference is easy to mark.
+L **Vibration.** When a body is moved from its rest position and released, it goes to and fro about that position. This is vibration.
+L **Undamped free vibration.** After the start no resistance acts on the body. There is no friction, no air drag and no loss of energy. So every swing has the same amplitude, and the motion never stops. The equation is m d^2x/dt^2 + kx = 0.
+L **Damped free vibration.** Some resistance acts against the motion, like air, oil or friction. In every cycle a little energy is lost as heat. So the amplitude becomes smaller and smaller, and the body stops in the end. The equation is m d^2x/dt^2 + c dx/dt + kx = 0, where c is the damping coefficient.
+L **Frequency.** The frequency of a damped vibration is a little lower than that of the undamped one, because the resistance slows the body.
+L **What is real.** All real vibrations are damped. Undamped vibration is only an ideal case that makes the calculation simple.
+L **Examples.** Nearly undamped: a heavy pendulum in a vacuum. Damped: the shock absorber of a bike, or a door closer.
+L **Why we want damping.** Without it, a bike would continue to jump long after a bump on the road.
+
+#a-freeforced
+T Three rows are enough: who drives the motion, at what frequency, and one example. End with one line about resonance. It is the point that lifts the answer.
+L **Free vibration.** The body is disturbed only once, by a push or a pull, and is then left alone. After that no outside force acts. It vibrates because of its own elastic force, like the pull of a spring.
+L **Frequency of free vibration.** It vibrates at its natural frequency, f = (1/2π) √(k/m). This depends only on the stiffness and the mass, not on how hard you pushed.
+L **Forced vibration.** An outside periodic force acts on the body all the time. The body must vibrate at the frequency of this force, and not at its own frequency.
+L **How long it goes on.** A real free vibration dies out because of damping. A forced vibration goes on as long as the force acts.
+L **Examples.** Free: a plucked guitar string, a pendulum after one push. Forced: a washing machine that shakes, a floor shaken by an engine.
+L **Resonance.** If the frequency of the outside force becomes equal to the natural frequency, the amplitude becomes very large. It can break machines and bridges. This is why soldiers do not march in step on a bridge.
+
+#a-freedof
+T Three definitions with one example each. For degrees of freedom, draw one block on a spring (1) and two blocks on two springs (2). The small figure explains it better than words.
+L **Free vibration.** A body is disturbed once and left alone. It then vibrates under its own elastic force, with no outside force. It vibrates at its natural frequency. Example: a plucked string.
+L **Damped vibration.** A resisting force like friction, air or oil takes energy from the body in every cycle. So the amplitude becomes smaller and the motion stops after some time. Example: a shock absorber.
+L **Degrees of freedom.** The number of independent coordinates that are needed to tell the position of a system completely at any moment.
+L **Examples of one degree of freedom.** A block on a spring that moves only up and down needs one number, x. A simple pendulum needs one number, the angle θ.
+L **Examples with more.** Two blocks on two springs need two numbers, x_1 and x_2. So it has two degrees of freedom. A free body in a plane has three: x, y and rotation. A free body in space has six.
+L **In our syllabus.** Only systems with one degree of freedom are used for calculations.
+
+#a-shmdef
+T The word "opposite" or "towards the mean position" must be there. The minus sign in a = -ω^2x shows this. Without it the definition is not complete.
+L **The idea in simple words.** Pull a mass on a spring and release it. The more you pull, the stronger the spring pulls back, and it always pulls back to the middle. The motion that comes is simple harmonic motion.
+L **Definition.** Simple harmonic motion is a to-and-fro motion in a straight line, in which the acceleration of the body is proportional to its distance from a fixed point (the mean position) and is always directed towards that point.
+L **Equation.** a = -ω^2x. The minus sign tells that the acceleration is opposite to the displacement.
+L **Condition 1.** The acceleration must be proportional to the displacement from the mean position.
+L **Condition 2.** The acceleration must always be directed towards the mean position. The motion then repeats itself about this fixed point.
+L **Speed and acceleration.** At the mean position the speed is the greatest, Aω, and the acceleration is zero. At the ends the speed is zero and the acceleration is the greatest, Aω^2.
+L **A way to see it.** A point moves on a circle at a constant speed. Its shadow on a diameter goes to and fro. The shadow has simple harmonic motion.
+L **Examples.** A mass on a spring, a pendulum with small swings, the prongs of a tuning fork.
+
+#a-shmper
+T Finish with one strong line: "Every SHM is periodic, but every periodic motion is not SHM." Give one example that is periodic but not SHM.
+L **Periodic motion.** A motion that repeats itself in the same way after equal intervals of time. The time for one repetition is the period. The path can have any shape: a circle, an ellipse or a line.
+L **Examples of periodic motion.** The hands of a clock, the Earth going round the Sun, a ceiling fan at steady speed, a heart beat.
+L **Simple harmonic motion.** A special periodic motion. It is to and fro about a mean position, and the acceleration is proportional to the displacement and directed to the mean position: a = -ω^2x.
+L **Difference in path.** Periodic motion can go round and round. SHM must go to and fro.
+L **Difference in force.** In periodic motion the force can be of any type. In SHM there must be a restoring force proportional to the displacement, like the force of a spring.
+L **Difference in equation.** SHM can always be written as x = A sin ωt or x = A cos ωt. A general periodic motion cannot be written with one sine or cosine.
+
+#a-atf
+T For each term write the meaning, the symbol and formula, and the unit. A sine wave with A and T marked on it answers two of the three parts.
+L **Start with a picture.** A mass hangs on a spring and moves up and down about its rest position. The rest position is the mean position.
+L **Amplitude, A.** The greatest distance of the body from its mean position, on one side. Unit: metre. The full distance from one end to the other is 2A. It is called the stroke.
+L **Time period, T.** The time taken for one full oscillation: from one end to the other end and back. T = 2π/ω. Unit: second.
+L **Frequency, f.** The number of full oscillations in one second. f = 1/T = ω/2π. Unit: hertz (Hz).
+L **The link between them.** If f = 4 Hz, the body makes 4 oscillations in one second, so T = 1/4 = 0.25 s. The angular frequency is ω = 2πf = 25.1 rad/s.
+L **For a mass on a spring.** T = 2π √(m/k). A heavier mass is slower and a stiffer spring is faster. The amplitude has no effect on the period.
+
+#a-gpm
+T Definition, the equation v_B = v_A + v_{B/A}, and two examples with a small figure of a rolling wheel. This is a full 3-mark answer.
+L **Three kinds of plane motion.** Translation: the body moves without turning, like a lift. Rotation: the body turns about a fixed axis, like a fan. General plane motion: both happen together.
+L **Definition.** General plane motion is a motion in which a rigid body translates and rotates at the same time, and every point of it moves in a plane parallel to one fixed plane.
+L **How to study it.** Choose any point A of the body. The motion is the translation of the full body with A, plus the rotation of the body about A.
+L **Equation.** v_B = v_A + v_{B/A}. Here v_{B/A} = ω × AB, and it is at right angles to AB. The value of ω is the same for whichever point you choose.
+L **Example 1, a rolling wheel.** The centre moves forward with v and the wheel turns with ω = v/r. The lowest point has v - ωr = 0. The top point has v + ωr = 2v.
+L **Example 2, a connecting rod.** One end moves on the circle of the crank, and the other end moves in a straight line with the piston.
+L **Example 3, a sliding ladder.** The top slides down the wall and the foot slides away on the floor.
+L **Easier method.** At any instant the same motion can be seen as pure rotation about the instantaneous centre.
+
+#a-rotmom
+T The proof is only "small piece, force, moment, add". Say "∫r^2 dm is the mass moment of inertia I". This is the line that finishes it.
+L **What is asked.** We want the rotation form of F = ma. A rigid body is fixed on an axis. A constant moment M acts on it, and it gets an angular acceleration α.
+L **Take one small piece.** A small mass dm is at a distance r from the axis. When the body turns, this piece moves on a circle of radius r. Its tangential acceleration is a = rα.
+L **Force on the piece.** By Newton's second law, dF = dm × a = dm × rα.
+L **Moment of this force about the axis.** dM = dF × r = r^2α dm.
+L **Add for the whole body.** M = ∫r^2α dm. The body is rigid, so α is the same for every piece and can be taken outside: M = α ∫r^2 dm.
+L **Name the integral.** ∫r^2 dm is the mass moment of inertia I of the body about the axis. So M = Iα.
+L **Meaning.** Moment is like force, I is like mass, and α is like acceleration. A body with a bigger I is harder to start and harder to stop. This is why a flywheel is heavy at its rim.
+L **D'Alembert form.** M - Iα = 0. Here Iα is called the inertia couple, and it acts opposite to the rotation.
+
+#a-theta
+N θ = 2t^3 - 5t^2 + 8t + 3. **To find:** ω and α at t = 0.
+E ω = dθ/dt = 6t^2 - 10t + 8
+E α = dω/dt = 12t - 10
+Y It is the same as in straight line motion. Angle takes the place of distance, ω the place of velocity, and α the place of acceleration.
+S At t = 0: ω = 0 - 0 + 8 = 8 rad/s
+S At t = 0: α = 0 - 10 = -10 rad/s^2
+S The minus sign means the body is slowing down at that moment.
+T Units: θ in rad, ω in rad/s, α in rad/s^2. The meaning of the minus sign in one line completes the answer.
+
+#a-900
+N 900 rpm to rest in 360 revolutions. **To find:** the retardation α and the time t.
+E ω_0 = 2πN/60
+S ω_0 = 2π × 900/60 = 94.25 rad/s
+E θ = 360 × 2π
+S θ = 2262 rad
+Y All rotation formulas need radians. One revolution is 2π radians.
+E ω^2 = ω_0^2 - 2αθ, with ω = 0
+Y Speed and angle are given and time is not. So choose the equation without time.
+S α = 94.25^2/(2 × 2262) = 1.96 rad/s^2
+E ω = ω_0 - αt = 0
+S t = 94.25/1.963 = 48 s
+T Check with the average speed: 900 rpm to 0 is 450 rpm on average, or 7.5 revolutions a second. 360/7.5 = 48 s. Correct.
+
+#a-wh20
+N ω_0 = 20 rpm, t = 70 s, 50 revolutions. **To find:** the final angular velocity.
+E ω_0 = 2π × 20/60
+S ω_0 = 2.094 rad/s
+E θ = 50 × 2π
+S θ = 314.2 rad
+E θ = ½ (ω_0 + ω) t
+Y The speed rises uniformly, so angle = average speed × time. This gives ω without finding α.
+S 314.2 = 35 (2.094 + ω)
+S 2.094 + ω = 8.977
+S ω = 6.88 rad/s, which is 65.7 rpm
+T Rough check: 50 revolutions in 70 s is 42.9 rpm on average. If it starts at 20, it must end at about 2 × 42.9 - 20 = 65.7 rpm. Correct.
+
+#a-alpha5t
+N α = 5t, starts from rest. **To find:** the angular velocity.
+E α = dω/dt, so ω = ∫α dt
+Y α changes with time. So ω = ω_0 + αt cannot be used. That formula is only for constant α.
+E ω = ∫5t dt = 5t^2/2 + C
+S At t = 0, ω = 0 (from rest), so C = 0
+S ω = 2.5t^2 rad/s
+S For example, at t = 2 s: ω = 2.5 × 4 = 10 rad/s
+T First look at α. If it is a number, use the three formulas. If it has t in it, integrate. The question gives no time, so leave the answer in t.
+
+#a-carwheel
+N 40 to 50 kmph in 300 m. Wheel diameter 1 m. **To find:** the angular acceleration of the wheels.
+E u = 40/3.6 and v = 50/3.6
+S u = 11.11 m/s, v = 13.89 m/s
+E v^2 = u^2 + 2as
+Y Speeds and distance are given and time is not. So this is the right equation.
+S a = (192.9 - 123.5)/600 = 0.1157 m/s^2
+E a = rα, so α = a/r
+Y The wheels roll without slipping. So the straight line motion of the car and the rotation of the wheels are joined by r.
+S r = 1/2 = 0.5 m
+S α = 0.1157/0.5 = 0.23 rad/s^2
+T The question gives the diameter. Halve it at once and write r = 0.5 m. Using 1 m is the usual slip.
+
+#a-fly500
+N W = 500 N, k = 0.4 m, 300 rpm to 180 rpm in 1 minute. **To find:** the retarding torque.
+E I = mk^2
+S I = (500/9.81) × 0.4^2 = 50.97 × 0.16 = 8.155 kg m^2
+Y The weight is in newtons. Divide by g to get the mass.
+E α = (ω_1 - ω_2)/t
+S α = (2π/60) × (300 - 180)/60 = 0.209 rad/s^2
+Y The wheel slows down, so this is a retardation. Time is 1 minute = 60 s.
+E M = Iα
+S M = 8.155 × 0.2094 = 1.71 N m
+T Three lines for every torque question: I, α, M = Iα. Radius of gyration given: I = mk^2. Solid disc given: I = ½mr^2. Ring given: I = mr^2.
+
+#a-fly5t
+N m = 5 tonne = 5000 kg, k = 0.5 m, rest to 150 rpm in 3 minutes. **To find:** the torque.
+E I = mk^2
+S I = 5000 × 0.5^2 = 1250 kg m^2
+Y Tonne is a unit of mass. So do not divide by 9.81 here.
+E ω = 2πN/60
+S ω = 2π × 150/60 = 15.71 rad/s
+E α = ω/t
+S α = 15.71/180 = 0.0873 rad/s^2
+E M = Iα
+Y M = Iα is for rotation what F = ma is for straight motion.
+S M = 1250 × 0.0873 = 109.1 N m
+T Look at the unit of the "weight": kg and tonne are mass, N and kN are weight. This question and the one with 500 N test only this point.
+
+#a-disc10
+N m = 10 kg, r = 0.3 m, α = 10 rad/s^2. **To find:** the torque.
+E I = ½mr^2
+Y A disc turning about its own axis has ½mr^2. A ring would have mr^2.
+S I = ½ × 10 × 0.3^2 = 0.45 kg m^2
+E M = Iα
+S M = 0.45 × 10 = 4.5 N m
+T Write "for a solid disc, I = ½mr^2" as a full line, so the examiner can mark it.
+
+#a-spr80
+N W = 80 N, f = 4 oscillations per second. **To find:** the stiffness k.
+E f = (1/2π) √(k/m)
+Y Square both sides to bring k outside: k = m (2πf)^2 = mω^2.
+S m = 80/9.81 = 8.155 kg
+S ω = 2π × 4 = 25.13 rad/s
+E k = mω^2
+S k = 8.155 × 631.7 = 5151 N/m
+S In other units: 5.15 N/mm
+T The weight is in newtons, so divide by 9.81 first. With k in N/m and m in kg the answer is always right. Do not use N/cm or N/mm inside the formula.
+
+#a-series
+N k_1 = 4 kN/m, k_2 = 6 kN/m, in series. **To find:** the equivalent stiffness.
+D Series: one spring hangs from the other. Both carry the same load, and the stretches add up.
+E 1/k = 1/k_1 + 1/k_2
+Y Total stretch = W/k_1 + W/k_2 = W/k. The load W cancels and this formula comes.
+S 1/k = 1/4 + 1/6 = 5/12
+S k = 12/5 = 2.4 kN/m
+T Series is softer than the softest spring: 2.4 is less than 4. Parallel is stiffer than the stiffest: 4 + 6 = 10. It is opposite to resistors in electricity.
+
+#a-shm75
+N A = 0.75 m, T = 1.2 s. **To find:** maximum velocity and maximum acceleration.
+E ω = 2π/T
+S ω = 2π/1.2 = 5.236 rad/s
+E v_{max} = Aω
+Y The body is fastest at the mean position. Put x = 0 in v = ω √(A^2 - x^2).
+S v_{max} = 0.75 × 5.236 = 3.93 m/s
+E a_{max} = Aω^2
+Y The pull is strongest at the ends. Put x = A in a = ω^2x.
+S a_{max} = 0.75 × 27.42 = 20.56 m/s^2
+T Say where: v_{max} at the mean position, a_{max} at the extreme positions. Check: a_{max}/v_{max} = ω = 5.236.
+
+#a-shm4
+N x = 4 cos 3t. **To find:** the position at 1.25 s, the amplitude and the frequency.
+E Compare with x = A cos ωt
+Y The number in front of cos is the amplitude. The number with t is ω.
+S A = 4 m, ω = 3 rad/s
+S At t = 1.25 s: ωt = 3 × 1.25 = 3.75 rad
+S x = 4 cos (3.75 rad) = 4 × (-0.8206) = -3.28 m
+Y The minus sign means the body is on the other side of the mean position.
+E f = ω/2π
+S f = 3/6.283 = 0.477 Hz
+T 3t is in radians. Put the calculator in RAD mode, or change it: 3.75 × 57.3 = 214.9°. In DEG mode with 3.75 you get 3.99, which is wrong.
+
+#a-shm94
+N v = 9 m/s at x = 2 m, v = 4 m/s at x = 3 m. **To find:** the amplitude and the period.
+E v^2 = ω^2 (A^2 - x^2)
+Y This formula joins speed and position without time. There are two unknowns, A and ω, and two pairs of values.
+E 81 = ω^2 (A^2 - 4)
+E 16 = ω^2 (A^2 - 9)
+S Subtract: 65 = 5ω^2
+Y ω^2A^2 is in both equations. Subtracting removes A and leaves only ω.
+S ω^2 = 13, so ω = 3.606 rad/s
+S A^2 = 4 + 81/13 = 10.23, so A = 3.2 m
+E T = 2π/ω
+S T = 2π/3.606 = 1.74 s
+T The amplitude must be bigger than the biggest given distance (3 m). 3.2 m is right. Also, nearer to the centre means faster, so 9 m/s goes with 2 m.
+
+#a-shm1
+N A = 1 m, T = 2 s. **To find:** v and a, 0.4 s after passing the mean position.
+E ω = 2π/T
+S ω = 2π/2 = 3.142 rad/s
+E From the mean position: x = A sin ωt, v = Aω cos ωt
+Y At the mean position x = 0. sin 0 = 0, so use sin for x.
+S Angle ωt = 3.142 × 0.4 = 1.257 rad, which is 72°
+S v = 1 × 3.142 × cos 72° = 0.971 m/s
+E a = ω^2x = Aω^2 sin ωt
+S a = 9.87 × sin 72° = 9.39 m/s^2, towards the centre
+T Time counted from the mean position: x = A sin ωt. Time counted from the end: x = A cos ωt. Read this word before you start.
+
+#a-shm205
+N A = 1 m, T = 2.05 s, t = 4 s after the mean position. **To find:** v and a.
+E ω = 2π/T
+S ω = 2π/2.05 = 3.065 rad/s
+E Angle: ωt = 3.065 × 4
+S = 12.26 rad
+Y This is more than 2π, because 4 s is nearly two full periods. The formula works for any time. No change is needed.
+E v = Aω cos ωt
+S v = 3.065 × 0.953 = 2.92 m/s
+E x = A sin ωt
+S x = -0.302 m
+E a = ω^2x in size
+S a = 9.394 × 0.302 = 2.83 m/s^2, towards the centre
+T Use RAD mode. Quick check: 4 s is 0.1 s less than 2 periods (4.1 s). So the body is just before the mean position. It must be fast and near the centre. 2.92 is close to v_{max} = 3.065. Correct.
+
+#a-shmpq
+N PQ = 20 cm, same velocity at P and Q. P to Q takes 4 s. It returns to Q after 2 s more. **To find:** T and A.
+D In SHM the speed is the same only at equal distances from the centre. So the centre O is at the middle of PQ, and OP = OQ = 10 cm.
+S O to Q takes 4/2 = 2 s
+S Q to the end and back to Q takes 2 s, so Q to the end takes 1 s
+Y Going out and coming back between the same two points take equal time.
+E Centre to end is a quarter of the period: T/4 = 2 + 1 = 3 s
+S T = 12 s
+E ω = 2π/T
+S ω = 2π/12 = 0.5236 rad/s, which is 30° per second
+E x = A sin ωt, from the centre
+S 10 = A sin (30° × 2) = A sin 60°
+S A = 10/0.866 = 11.55 cm
+T Draw a line with P, O, Q and the end point, and write the times 2, 2, 1, 1 on it. The answer comes from the picture, and A must be a little bigger than 10 cm.
+
+#b-rot1800
+N From rest to 1800 rpm in 5 s. Then it slows uniformly to rest. Total time 12.5 s. **To find:** the revolutions in each phase and the deceleration.
+D Draw the ω-t graph: a line rising from 0 to 1800 rpm at 5 s, then a line falling to 0 at 12.5 s.
+Y The area under the ω-t graph is the angle turned. Here the areas are two triangles.
+E ω = 2πN/60
+S ω = 2π × 1800/60 = 188.5 rad/s
+E Phase 1 (5 s): θ_1 = ½ (0 + ω) t_1
+Y The speed changes uniformly. So angle = average speed × time.
+S θ_1 = ½ × 188.5 × 5 = 471.2 rad
+S In revolutions: 471.2/2π = 75 rev
+E Phase 2: t_2 = 12.5 - 5 = 7.5 s
+S θ_2 = ½ × 188.5 × 7.5 = 706.9 rad
+S In revolutions: 706.9/2π = 112.5 rev
+E Deceleration: α_2 = (ω - 0)/t_2
+S α_2 = 188.5/7.5 = 25.13 rad/s^2
+S Extra: acceleration in phase 1 = 188.5/5 = 37.7 rad/s^2
+S Total = 75 + 112.5 = 187.5 rev
+T Fast check in revolutions: 1800 rpm = 30 rev/s, so the average is 15 rev/s. Then 15 × 5 = 75 and 15 × 7.5 = 112.5. Do this check first, it takes ten seconds.
+
+#b-spr3hz
+N 1.75 kg stretches the spring by 0.015 m. **To find:** the mass that vibrates at 3 Hz on this spring.
+E Stiffness: k = load/stretch = mg/δ
+Y The stretch data is given only to find k. Load must be a force, so multiply the mass by 9.81.
+S k = 1.75 × 9.81/0.015 = 1144.5 N/m
+E ω = 2πf
+S ω = 2π × 3 = 18.85 rad/s
+E ω^2 = k/m, so m = k/ω^2
+Y This comes from the spring equation: ma = -kx, and in SHM a = -ω^2x.
+S m = 1144.5/355.3 = 3.22 kg
+S Check: f = (1/2π) √(1144.5/3.22) = 3 Hz
+T Two steps in every spring question: k from the static data, then ω^2 = k/m for the motion. Stretch must be in metres.
+
+#b-shm84
+N v = 8 m/s at x = 1 m, v = 4 m/s at x = 2 m. **To find:** A, T, v_{max}, a_{max}.
+E v^2 = ω^2 (A^2 - x^2)
+Y It comes from x = A sin ωt and v = Aω cos ωt, using sin^2 + cos^2 = 1. It joins speed and position without time.
+E First point: 64 = ω^2 (A^2 - 1)
+E Second point: 16 = ω^2 (A^2 - 4)
+S Subtract: 48 = 3ω^2
+Y ω^2A^2 is common to both, so it disappears.
+S ω^2 = 16, so ω = 4 rad/s
+S A^2 = 1 + 64/16 = 5, so A = 2.236 m
+E T = 2π/ω
+S T = 2π/4 = 1.571 s
+E v_{max} = Aω, at the mean position
+S v_{max} = 2.236 × 4 = 8.94 m/s
+E a_{max} = Aω^2, at the extreme positions
+S a_{max} = 2.236 × 16 = 35.8 m/s^2
+S Check in the second equation: 16 × (5 - 4) = 16. Correct.
+T This type has come in 6 papers. Write the formula, two equations, subtract, and then four results with four formulas. Say also where the maximum values happen.
+
+#b-disc145
+N Solid disc: W = 145 N, r = 0.3 m. A 45 N weight hangs from a cord on the rim. It falls 3 m from rest. **To find:** the time and the velocity.
+D FBD 1, weight: 45 N down, T up, moving down with a. FBD 2, disc: T at the rim, turning with α.
+Y The cord does not slip. So the cord and the rim move together: a = rα.
+E Weight: 45 - T = (45/9.81)a
+E Disc: T × r = Iα
+Y The weight has straight motion, so use F = ma. The disc rotates, so use M = Iα.
+E I = ½mr^2 and α = a/r
+S T × r = ½ (145/9.81) r^2 × a/r
+S r cancels: T = (72.5/9.81)a
+Y Only half of the mass of the disc counts. So the disc behaves like an extra 72.5 N of weight that must be moved.
+S Put in the first equation: 45 = (45 + 72.5)/9.81 × a
+S a = 45 × 9.81/117.5 = 3.757 m/s^2
+S T = 72.5 × 3.757/9.81 = 27.8 N
+E s = ut + ½at^2, with u = 0
+S 3 = ½ × 3.757 × t^2, so t = 1.26 s
+E v = u + at
+S v = 3.757 × 1.264 = 4.75 m/s
+S Check: v = √(2as) = √(2 × 3.757 × 3) = 4.75 m/s. Correct.
+T The radius was not needed for a. If the body on the axis is a solid disc, r always cancels. The tension must be less than 45 N, because the weight is falling faster and faster.
+
+#b-per50
+N W = 50 N, k = 8 N/cm. **To find:** the period of vibration.
+E k = 8 N/cm = 8 × 100
+S k = 800 N/m
+Y There are 100 cm in a metre. A spring that needs 8 N for one cm needs 800 N for one metre.
+E m = W/g
+S m = 50/9.81 = 5.097 kg
+E T = 2π √(m/k)
+Y For a spring ω^2 = k/m, and T = 2π/ω.
+S m/k = 5.097/800 = 0.00637
+S T = 2π × 0.0798 = 0.50 s
+S Extra: frequency = 1/0.50 = 2 Hz
+T Change units first: N/cm × 100 = N/m, N/mm × 1000 = N/m. Another way: static stretch δ = 50/800 = 0.0625 m and T = 2π √(δ/g) = 0.50 s. The same answer.
+
+#b-shm12
+N v = 1.2 m/s at 10 cm, v = 0.8 m/s at 20 cm. **To find:** A, T, v_{max}, a_{max}.
+D Change to metres: x_1 = 0.1 m, x_2 = 0.2 m.
+Y The velocities are in m/s. So the distances must also be in metres.
+E v^2 = ω^2 (A^2 - x^2)
+E 1.44 = ω^2 (A^2 - 0.01)
+E 0.64 = ω^2 (A^2 - 0.04)
+S Subtract: 0.8 = 0.03ω^2
+S ω^2 = 26.67, so ω = 5.164 rad/s
+S A^2 = 0.01 + 1.44/26.67 = 0.064
+S A = 0.253 m = 25.3 cm
+E T = 2π/ω
+S T = 2π/5.164 = 1.22 s
+E v_{max} = Aω
+S v_{max} = 0.253 × 5.164 = 1.31 m/s, at the mean position
+E a_{max} = Aω^2
+S a_{max} = 0.253 × 26.67 = 6.75 m/s^2, at the extreme positions
+T Check two things: A must be bigger than 20 cm, and v_{max} must be bigger than 1.2 m/s. Both are true.
+
+#b-fly300
+N Uniform retardation. 300 revolutions in the first 10 s. ω = 40π rad/s at 7.5 s. **To find:** the initial speed, the retardation, the time to stop, the total revolutions.
+D Two unknowns: ω_0 and α. Two pieces of information, so two equations.
+E First 10 s: θ = ω_0t - ½αt^2
+S 300 × 2π = 10ω_0 - 50α
+Y Change revolutions to radians. The minus sign is there because the wheel slows down.
+E At 7.5 s: ω = ω_0 - αt
+S 40π = ω_0 - 7.5α, so ω_0 = 40π + 7.5α
+S Put in the first: 600π = 400π + 75α - 50α
+Y Keep π as it is. It will cancel later, and the numbers stay clean.
+S 25α = 200π, so α = 8π = 25.13 rad/s^2
+S ω_0 = 40π + 60π = 100π = 314.2 rad/s
+S In rpm: 100π × 60/2π = 3000 rpm
+E Time to stop: 0 = ω_0 - αt
+S t = 100π/8π = 12.5 s
+E Total angle: θ = ½ω_0t
+S θ = ½ × 100π × 12.5 = 625π rad
+S Revolutions = 625π/2π = 312.5
+S Check: 300 revolutions in the first 10 s and only 12.5 in the last 2.5 s. It is right, because the wheel is nearly stopped.
+T "First 10 s" is a distance type equation and "at 7.5 s" is a speed type equation. If you see this difference, the sum is only two simple equations.
+
+#b-pul10
+N Masses 10 kg and 25 kg. Pulley: 7.5 kg, diameter 500 mm, k = 200 mm. **To find:** the acceleration and the tensions.
+D r = 0.25 m. The pulley has mass, so it needs a turning moment to speed up. So the two tensions are different. Let T_2 be on the 25 kg side and T_1 on the 10 kg side.
+Y In Module 4 the pulley was light, so T was the same on both sides. Here (T_2 - T_1) r turns the pulley.
+E I = mk^2
+S I = 7.5 × 0.2^2 = 0.3 kg m^2
+E 25 kg, moving down: 25 × 9.81 - T_2 = 25a
+S 245.25 - T_2 = 25a
+E 10 kg, moving up: T_1 - 10 × 9.81 = 10a
+S T_1 - 98.1 = 10a
+E Pulley: (T_2 - T_1) × r = Iα, with α = a/r
+Y The rope does not slip on the pulley. So the rope and the rim have the same speed.
+S T_2 - T_1 = 0.3a/0.25^2 = 4.8a
+S Add all three equations: 245.25 - 98.1 = (25 + 10 + 4.8)a
+Y Adding removes both tensions. The pulley works like an extra mass of 4.8 kg.
+S a = 147.15/39.8 = 3.70 m/s^2
+S T_1 = 98.1 + 36.97 = 135.1 N
+S T_2 = 245.25 - 92.43 = 152.8 N
+S Check: T_2 - T_1 = 17.7 and 4.8 × 3.70 = 17.7. Correct.
+T Three bodies, three FBDs, three equations, then add. The short form is a = (m_1 - m_2) g/(m_1 + m_2 + I/r^2). The tension on the heavier side is always bigger.
+
+#b-vm6
+N v_{max} = 6 m/s, a_{max} = 12 m/s^2. **To find:** ω, A, and v and a at half the amplitude.
+E v_{max} = Aω = 6
+E a_{max} = Aω^2 = 12
+S Divide: ω = 12/6 = 2 rad/s
+Y A is in both equations. Dividing removes it.
+S A = 6/2 = 3 m
+E Half the amplitude: x = 3/2 = 1.5 m
+E v = ω √(A^2 - x^2)
+S v = 2 √(9 - 2.25) = 2 × 2.598 = 5.2 m/s
+E a = ω^2x
+S a = 4 × 1.5 = 6 m/s^2, towards the mean position
+Y Acceleration goes with x directly, so at half the distance it is half of 12. Velocity does not. It is still 87% of the maximum.
+S Extra: T = 2π/2 = 3.14 s
+T Remember "a_{max} divided by v_{max} is ω". It solves this type in one line.
+
+#b-pul20
+N Masses 20 kg and 30 kg. Pulley 10 kg, k = 0.3 m. **To find:** the acceleration and the tensions.
+D The radius of the pulley is not given. Assume that the rope runs at r = k = 0.3 m, and write this assumption.
+E I = mk^2
+S I = 10 × 0.3^2 = 0.9 kg m^2
+E 30 kg, down: 294.3 - T_2 = 30a
+E 20 kg, up: T_1 - 196.2 = 20a
+E Pulley: (T_2 - T_1) × 0.3 = 0.9 × a/0.3
+Y Resultant moment = Iα, and α = a/r because the rope does not slip.
+S T_2 - T_1 = 10a
+S Add all three: 294.3 - 196.2 = (30 + 20 + 10)a
+S a = 98.1/60 = 1.635 m/s^2
+S T_1 = 196.2 + 20 × 1.635 = 228.9 N
+S T_2 = 294.3 - 30 × 1.635 = 245.25 N
+S Check: 245.25 - 228.9 = 16.35 and 10 × 1.635 = 16.35. Correct.
+T If some value is missing in a question, do not leave it. State a clear assumption and go on. The examiner gives marks for the method.
+
+#b-shm157
+N A = 1.57 m, T = 5 s. **To find:** (i) v and a at x = 0.53 m, (ii) the maximum values and their places, (iii) the time between 1.35 m and 0.53 m on the same side.
+E ω = 2π/T
+S ω = 2π/5 = 1.257 rad/s, ω^2 = 1.579
+E (i) v = ω √(A^2 - x^2)
+S v = 1.257 × √(2.465 - 0.281) = 1.257 × 1.478 = 1.86 m/s
+E a = ω^2x
+S a = 1.579 × 0.53 = 0.837 m/s^2, towards the mean position
+E (ii) v_{max} = Aω, at the mean position
+S v_{max} = 1.57 × 1.257 = 1.97 m/s
+E a_{max} = Aω^2, at the extreme positions
+S a_{max} = 1.57 × 1.579 = 2.48 m/s^2
+E (iii) x = A sin ωt, with t from the mean position
+Y Time is not proportional to distance, because the speed changes. So find the time of each point from the centre and subtract.
+S At 1.35 m: sin ωt = 1.35/1.57 = 0.860, so ωt = 1.035 rad
+S At 0.53 m: sin ωt = 0.53/1.57 = 0.338, so ωt = 0.344 rad
+S t = (1.035 - 0.344)/1.257 = 0.55 s
+T For the time between two points: same side, subtract the times. Opposite sides, add the times. Calculator in RAD mode for sin^{-1}.
+
+#b-spr50
+N W = 50 N, A = 7.5 cm, f = 1 per second. **To find:** k, the maximum force in the spring, and v_{max}.
+E ω = 2πf
+S ω = 6.283 rad/s
+E m = W/g
+S m = 50/9.81 = 5.097 kg
+E k = mω^2
+Y From ω^2 = k/m.
+S k = 5.097 × 39.48 = 201.2 N/m
+D The spring force is the greatest at the lowest point, where the spring is stretched most.
+E Greatest force = W + kA
+Y At rest the spring already carries the weight, 50 N. At the lowest point it is stretched 7.5 cm more, which adds kA.
+S = 50 + 201.2 × 0.075 = 50 + 15.1 = 65.1 N
+E v_{max} = Aω
+S v_{max} = 0.075 × 6.283 = 0.471 m/s
+S Extra: the least force, at the top, is 50 - 15.1 = 34.9 N
+T Many students write only kA = 15.1 N for the maximum force. The weight must be added. This is the trap in this question.
+
+#b-pul4
+N Weight 4 N on a rope. Pulley 48 N, r = 0.25 m. g = 9.80 m/s^2. **To find:** a and T.
+D FBD 1: 4 N down and T up on the weight. FBD 2: T at the rim of the pulley.
+D The shape is not given, so take the pulley as a solid disc, I = ½mr^2.
+E Weight: 4 - T = (4/9.8)a
+E Pulley: T × r = Iα = ½ (48/9.8) r^2 × a/r
+Y a = rα, because the rope does not slip on the pulley.
+S r cancels: T = (24/9.8)a
+S Add: 4 = (4 + 24)/9.8 × a
+S a = 4 × 9.8/28 = 1.4 m/s^2
+S T = 24 × 1.4/9.8 = 3.43 N
+S Check: 4 - 3.43 = 0.57 and (4/9.8) × 1.4 = 0.57. Correct.
+T The question gives g = 9.80. Use the value that is given in the question, and the numbers come out neat. The tension is close to 4 N, because the pulley is heavy and the weight falls slowly.
+
+#b-wh30
+N ω_0 = 30 rpm, 50 s, 40 revolutions. **To find:** ω at the end, and the time to reach 80 rpm.
+E ω_0 = 2π × 30/60
+S ω_0 = 3.142 rad/s
+E θ = 40 × 2π
+S θ = 251.3 rad
+E θ = ω_0t + ½αt^2
+Y θ, ω_0 and t are known. So this equation gives α, which is needed for both answers.
+S 251.3 = 3.142 × 50 + ½ × α × 2500
+S 251.3 = 157.1 + 1250α
+S α = 94.2/1250 = 0.0754 rad/s^2
+E ω = ω_0 + αt
+S ω = 3.142 + 0.0754 × 50 = 6.91 rad/s, which is 66 rpm
+E 80 rpm = 2π × 80/60
+S = 8.378 rad/s
+E t = (ω - ω_0)/α
+S t = (8.378 - 3.142)/0.0754 = 69.4 s from the start
+T Check in rpm: 40 revolutions in 50 s is 48 rpm on average. So the end speed is 2 × 48 - 30 = 66 rpm. Correct. "Time to reach 80 rpm" is counted from the start, not from the end of the 50 s.
+
+#b-fly100
+N First 5 s: constant α, 100 rad. Next 5 s: constant speed, 80 rad. **To find:** ω_0 and α.
+D Draw the ω-t graph: a sloping line for 5 s, then a flat line for 5 s.
+D Start with the second part, because it has only one unknown.
+E Constant speed: ω = θ/t
+S ω = 80/5 = 16 rad/s
+Y The speed in the second part is the speed at the end of the first part. This is the link between the two parts.
+E First part: θ = ½ (ω_0 + ω) t
+S 100 = ½ (ω_0 + 16) × 5
+S ω_0 + 16 = 40, so ω_0 = 24 rad/s
+E α = (ω - ω_0)/t
+S α = (16 - 24)/5 = -1.6 rad/s^2
+Y The minus sign tells that the wheel was slowing down in the first part.
+S Check: θ = 24 × 5 - ½ × 1.6 × 25 = 120 - 20 = 100 rad. Correct.
+T More angle in the first part (100) than in the second (80) for the same time. So the wheel was faster before, and α must be negative. See this before you calculate.
+
+#b-ring
+N Ring of mean diameter 1.5 m, section 30 mm × 300 mm, density 7900 kg/m^3. N = 250 rpm, braking couple 150 N m. **To find:** the time to stop.
+D The mass is not given. Find it from the volume of the ring.
+E Volume = area of section × mean length
+Y Cut the ring and open it. It becomes a straight bar of length π × mean diameter.
+S Volume = 0.03 × 0.3 × π × 1.5 = 0.0424 m^3
+E m = density × volume
+S m = 7900 × 0.0424 = 335 kg
+E I = mr^2, with r = 1.5/2 = 0.75 m
+Y It is a ring. All the mass is nearly at the same distance from the axis.
+S I = 335 × 0.75^2 = 188.5 kg m^2
+E ω = 2πN/60
+S ω = 2π × 250/60 = 26.18 rad/s
+E M = Iα, so α = M/I
+S α = 150/188.5 = 0.796 rad/s^2, a retardation
+E 0 = ω - αt
+S t = 26.18/0.796 = 32.9 s
+T Chain of the answer: volume, mass, I, α, time. Write it as five headings. Change mm to m before you find the volume.
+
+#b-wh180
+N Rest to 180 rpm in 0.4 s, constant for 2 s, stopped in 0.3 s. **To find:** the total revolutions.
+D Draw the ω-t graph. It is a trapezium: up for 0.4 s, flat for 2 s, down for 0.3 s.
+Y The area under the ω-t graph is the angle. If ω is in rev/s, the area is directly in revolutions.
+E 180 rpm = 180/60
+S = 3 rev/s
+E Phase 1, speeding up: average speed × time
+S = ½ × (0 + 3) × 0.4 = 0.6 rev
+E Phase 2, constant speed: speed × time
+S = 3 × 2 = 6 rev
+E Phase 3, slowing down: average speed × time
+S = ½ × (3 + 0) × 0.3 = 0.45 rev
+S Total = 0.6 + 6 + 0.45 = 7.05 revolutions
+S With radians: ω = 18.85 rad/s and θ = ½ × (2 + 2.7) × 18.85 = 44.3 rad = 7.05 rev. The same.
+T The answer is asked in revolutions. So do not change to radians, and you save half of the work. Draw the graph also. It is the figure of this answer.
+
+#b-shm83
+N v = 8 m/s at x = 1.5 m, v = 3 m/s at x = 2.5 m. **To find:** A and T (also v_{max} and a_{max}).
+E v^2 = ω^2 (A^2 - x^2)
+E 64 = ω^2 (A^2 - 2.25)
+E 9 = ω^2 (A^2 - 6.25)
+Y Two unknowns, A and ω, need two equations. Each given pair of v and x makes one.
+S Subtract: 55 = 4ω^2
+S ω^2 = 13.75, so ω = 3.708 rad/s
+S From the first: A^2 = 2.25 + 64/13.75 = 6.905
+S A = 2.63 m
+E T = 2π/ω
+S T = 2π/3.708 = 1.69 s
+E v_{max} = Aω
+S v_{max} = 2.628 × 3.708 = 9.74 m/s, at the mean position
+E a_{max} = Aω^2
+S a_{max} = 2.628 × 13.75 = 36.1 m/s^2, at the extreme positions
+S Check in the second equation: 13.75 × (6.905 - 6.25) = 9.0. Correct.
+T Square the distances also: 1.5^2 = 2.25 and 2.5^2 = 6.25. Using 1.5 and 2.5 without the square is the common mistake.
+
+#b-spr5
+N m = 5 kg, f = 2 per second. **To find:** the stiffness k.
+E ω = 2πf
+S ω = 2π × 2 = 12.57 rad/s
+E ω^2 = k/m, so k = mω^2
+Y A stiffer spring vibrates faster and a heavier body vibrates slower. This is what k/m says.
+S k = 5 × 12.57^2 = 5 × 157.9
+S k = 789.6 N/m
+S Check: f = (1/2π) √(789.6/5) = 2 Hz. Correct.
+S Extra: the static stretch = mg/k = 49.05/789.6 = 0.062 m
+T The body is given in kg, so it is already the mass. Do not divide by 9.81. For 5 marks write the formula f = (1/2π) √(k/m) first and then change it to k.
+
+#b-crank
+N Crank OA = 10 cm, rod AB = 25 cm, N = 1200 rpm, crank at 30° to the line of stroke. **To find:** ω of the rod and the velocity of the piston B.
+D Draw O, A and B. v_A is at right angles to OA. v_B is along the line OB, because the piston can only slide there.
+E Crank: ω = 2πN/60
+S ω = 2π × 1200/60 = 125.7 rad/s
+E v_A = ω × OA
+S v_A = 125.7 × 0.1 = 12.57 m/s
+E Angle φ of the rod, sine rule: OA sin 30° = AB sin φ
+Y Both sides are the height of A above the line of stroke.
+S sin φ = 10 × 0.5/25 = 0.2, so φ = 11.54° and cos φ = 0.9798
+E v_B = v_A + v_{B/A}, with v_{B/A} = ω_{AB} × AB at right angles to AB
+Y The rod has general plane motion: it moves with A and also turns about A.
+E At right angles to the line of stroke: v_A cos 30° = ω_{AB} × AB × cos φ
+Y The piston has no velocity in this direction. So the two parts must cancel each other.
+S ω_{AB} = 12.57 × 0.866/(0.25 × 0.9798) = 44.4 rad/s
+E Along the line of stroke: v_B = v_A sin 30° + ω_{AB} × AB × sin φ
+S v_B = 6.283 + 44.43 × 0.25 × 0.2 = 6.283 + 2.221
+S v_B = 8.5 m/s
+S Check with the instantaneous centre: OB = 10 cos 30° + 25 cos 11.54° = 33.16 cm. IA = OB/cos 30° - 10 = 28.28 cm. ω_{AB} = v_A/IA = 12.57/0.2828 = 44.4 rad/s. The same.
+T The instantaneous centre is the shorter way: extend OA, draw a vertical line at B, and I is where they meet. Then ω_{AB} = v_A/IA and v_B = ω_{AB} × IB. Use one method for the answer and the other for the check.
+
+#b-spr632
+N m = 10 kg. Springs 6 kN/m and 3 kN/m in series, and this pair in parallel with 2 kN/m. **To find:** the period.
+D Reduce the springs step by step to one spring.
+E Series pair: 1/k_1 = 1/6 + 1/3
+Y In series both springs carry the same load and their stretches add. So the pair is softer than each one.
+S k_1 = 6 × 3/(6 + 3) = 2 kN/m
+E Parallel with 2 kN/m: k = k_1 + 2
+Y In parallel both have the same stretch and they share the load. So the stiffness values add.
+S k = 2 + 2 = 4 kN/m = 4000 N/m
+E T = 2π √(m/k)
+S T = 2π √(10/4000) = 2π × 0.05
+S T = 0.314 s
+S Extra: f = 1/0.314 = 3.18 Hz
+T Always do the inner group first. Change kN/m to N/m before using T = 2π √(m/k). With 4 in place of 4000 the answer is 9.9 s, which is not possible for a small spring.
+
+#b-car65
+N 65 kmph, wheel radius 0.3 m, stops in 150 m. **To find:** the angular velocity and the angular retardation of the wheels.
+E v = 65/3.6
+S v = 18.06 m/s
+E Rolling without slipping: v = ωr
+Y In one second the car moves the same length as the rim turns. So linear values = r × angular values.
+S ω = 18.06/0.3 = 60.2 rad/s
+E v^2 = u^2 - 2as, with final speed 0
+Y Distance is given and time is not.
+S a = 18.06^2/(2 × 150) = 1.087 m/s^2
+E a = αr
+S α = 1.087/0.3 = 3.62 rad/s^2, a retardation
+S Check with angles: θ = 150/0.3 = 500 rad, and α = 60.2^2/(2 × 500) = 3.62 rad/s^2. The same.
+T s = rθ, v = rω, a = rα. These three lines join Module 4 and Module 5. For 8 marks add the time also: t = 60.2/3.62 = 16.6 s.
+
+#b-pul800
+N Pulley: 800 kg, k = 0.8 m, diameter 2 m. Torque 60 kN m. Load 3 tonnes. **To find:** α and the rope tension.
+D r = 1 m. FBD of the load: T up, weight down, moving up. FBD of the pulley: the driving torque in one sense, and T × r against it.
+E I = mk^2
+S I = 800 × 0.8^2 = 512 kg m^2
+Y Use k for the moment of inertia, and r for the moment of the rope. They are two different lengths.
+E a = rα
+S a = 1 × α
+E Load, moving up: T - 3000 × 9.81 = 3000a
+S T - 29430 = 3000α
+E Pulley: 60000 - T × 1 = 512α
+Y Net moment = Iα. The torque drives, and the rope pulls back.
+S Add: 60000 - 29430 = (3000 + 512)α
+S α = 30570/3512 = 8.70 rad/s^2
+S a = 8.70 m/s^2
+S T = 3000 × (9.81 + 8.704) = 55543 N = 55.5 kN
+S Check with the pulley: 60000 - 55543 = 4457 and 512 × 8.704 = 4457. Correct.
+T Change 60 kN m to 60000 N m and 3 tonnes to 3000 kg first. T must be more than the weight (29.4 kN), because the load goes up with acceleration.
+
+#b-shmab
+N Starts from rest. Moves a in the first second and b in the next second, in the same direction. **To find:** show that the amplitude is A = 2a^2/(3a - b).
+D It starts from rest, so it starts at an extreme position.
+Y In SHM the body is at rest only at the two ends.
+E From the extreme position: x = A cos ωt, with x from the mean position
+Y At t = 0, x = A. cos 0 = 1, so cos fits this start.
+E After 1 s: x = A - a = A cos ω
+S cos ω = (A - a)/A
+E After 2 s: x = A - (a + b) = A cos 2ω
+Y In two seconds it has moved a + b from the end. The distance from the centre is what is left.
+E Use cos 2ω = 2cos^2ω - 1
+Y This identity connects the two results. ω disappears, and only A, a and b are left.
+S A - a - b = A [2(A - a)^2/A^2 - 1]
+S A - a - b = 2(A - a)^2/A - A
+S Multiply by A: A^2 - aA - bA = 2 (A^2 - 2aA + a^2) - A^2
+S A^2 - aA - bA = A^2 - 4aA + 2a^2
+S 3aA - bA = 2a^2
+S A (3a - b) = 2a^2
+S A = 2a^2/(3a - b). Proved.
+T The two lines "from rest means from the extreme" and "x = A cos ωt" start this proof. Then only algebra is left. Test it with numbers: a = 1 and b = 2 give A = 2.
+
+#b-stroke
+N Stroke 0.5 m, 150 rpm. **To find:** (i) v and a at 0.15 m from the dead centre, (ii) the maximum values, (iii) the maximum force for a 10 kg piston.
+E Amplitude A = stroke/2
+Y The stroke is the full distance from one end to the other. The amplitude is only from the centre to one end.
+S A = 0.5/2 = 0.25 m
+E ω = 2πN/60
+S ω = 2π × 150/60 = 15.71 rad/s, ω^2 = 246.7
+Y One turn of the crank gives one full oscillation of the piston.
+E (i) Dead centre is the extreme position: x = A - 0.15
+Y The formulas need the distance from the mean position, not from the end.
+S x = 0.25 - 0.15 = 0.1 m
+E v = ω √(A^2 - x^2)
+S v = 15.71 × √(0.0625 - 0.01) = 15.71 × 0.2291 = 3.6 m/s
+E a = ω^2x
+S a = 246.7 × 0.1 = 24.67 m/s^2
+E (ii) v_{max} = Aω and a_{max} = Aω^2
+S v_{max} = 0.25 × 15.71 = 3.93 m/s
+S a_{max} = 0.25 × 246.7 = 61.7 m/s^2
+E (iii) F = ma_{max}
+S F = 10 × 61.69 = 616.9 N
+T Two words decide this sum: "stroke" (2A) and "dead centre" (extreme position). Write what they mean in the first two lines.
+
+#b-grind
+N Rest to 1800 rpm in 5 s. After the power is off, it stops in 90 s. **To find:** the revolutions in each stage and in total.
+D Draw the ω-t graph: a steep line up for 5 s, then a long line down for 90 s.
+E 1800 rpm = 1800/60
+S = 30 rev/s. In radians: ω = 30 × 2π = 188.5 rad/s
+E Stage 1: α_1 = ω/t
+S α_1 = 188.5/5 = 37.7 rad/s^2
+E Revolutions = average speed × time
+Y The speed changes uniformly from 0 to 30 rev/s. So the average is 15 rev/s.
+S = ½ × 30 × 5 = 75 rev
+E Stage 2: retardation α_2 = ω/t
+S α_2 = 188.5/90 = 2.09 rad/s^2
+E Revolutions = ½ × 30 × 90
+S = 1350 rev
+S Total = 75 + 1350 = 1425 rev
+S Check with radians: θ_1 = ½ × 37.7 × 25 = 471 rad, and 471/2π = 75 rev. Correct.
+T For 14 marks do not give only the revolutions. Show the graph, ω in rad/s, both accelerations, and the check. A short answer to a long question loses marks even if it is right.
+
+#b-wagon
+N Empty wagon 24 kN. A load of 320 kN presses the springs by 80 mm. **To find:** (i) frequency empty, (ii) frequency loaded, (iii) velocity of the empty wagon at 40 mm if A = 100 mm.
+E k = load/compression
+S k = 320/0.08 = 4000 kN/m = 4 × 10^6 N/m
+Y The compression of 80 mm is made by the added load of 320 kN only. So the 24 kN is not used here.
+E (i) Empty: m = W/g
+S m = 24000/9.81 = 2446 kg
+E ω = √(k/m)
+S ω = √(4 × 10^6/2446) = 40.43 rad/s
+E f = ω/2π
+S f = 40.43/6.283 = 6.44 Hz
+E (ii) Loaded: total weight = 24 + 320 = 344 kN
+S m = 344000/9.81 = 35066 kg
+S ω = √(4 × 10^6/35066) = 10.68 rad/s
+S f = 10.68/6.283 = 1.70 Hz
+Y More mass on the same springs vibrates more slowly. This is why a loaded bus feels softer than an empty bus.
+E (iii) v = ω √(A^2 - x^2), with ω of the empty wagon
+S v = 40.43 × √(0.1^2 - 0.04^2) = 40.43 × 0.0917
+S v = 3.71 m/s
+T Loaded means wagon + load, not only the load. In part (iii) read which wagon is asked. It is the empty one, so use 40.43.
+
+#b-comp800k
+N Pulley 800 N, k = 0.6 m. 200 kg at a radius of 0.75 m, 400 kg at a radius of 0.5 m. **To find:** the tensions and α.
+D Two ropes on two different radii. So the blocks have different accelerations: a = 0.75α for the 200 kg and 0.5α for the 400 kg.
+D Which way does it turn? 200 kg gives 1962 × 0.75 = 1471.5 N m. 400 kg gives 3924 × 0.5 = 1962 N m. So the 400 kg goes down.
+Y Compare the moments and not the weights. The radius is also important.
+E I = mk^2
+S I = (800/9.81) × 0.6^2 = 81.55 × 0.36 = 29.36 kg m^2
+Y The pulley is given in newtons, so divide by g. The blocks are in kg, so their weights are 1962 N and 3924 N.
+E 400 kg, down: 3924 - T_2 = 400 × 0.5α = 200α
+S T_2 = 3924 - 200α
+E 200 kg, up: T_1 - 1962 = 200 × 0.75α = 150α
+S T_1 = 1962 + 150α
+E Pulley: T_2 × 0.5 - T_1 × 0.75 = 29.36α
+Y Net moment = Iα. T_2 turns it forward and T_1 holds it back.
+S 1962 - 100α - 1471.5 - 112.5α = 29.36α
+S 490.5 = 241.9α, so α = 2.03 rad/s^2
+S T_1 = 1962 + 150 × 2.028 = 2266 N
+S T_2 = 3924 - 200 × 2.028 = 3518 N
+S Check: 0.5 × 3518 - 0.75 × 2266 = 59.5 and 29.36 × 2.028 = 59.5. Correct.
+T Use α as the only unknown, not a. Then write a = rα for each block with its own radius. Rising block: T is more than W. Falling block: T is less than W.
+
+#b-comp800n
+N Pulley 800 N, k = 0.6 m. 2000 N at a radius of 0.75 m, 4000 N at a radius of 0.5 m. **To find:** the tensions and α.
+D Accelerations: 0.75α for the 2000 N block and 0.5α for the 4000 N block.
+D Moments: 2000 × 0.75 = 1500 N m and 4000 × 0.5 = 2000 N m. So the 4000 N block goes down.
+Y The side with the bigger moment goes down, even if the radius is smaller.
+E I = mk^2
+S I = (800/9.81) × 0.36 = 29.36 kg m^2
+E 4000 N, down: 4000 - T_2 = (4000/9.81) × 0.5α
+S T_2 = 4000 - 203.9α
+E 2000 N, up: T_1 - 2000 = (2000/9.81) × 0.75α
+S T_1 = 2000 + 152.9α
+Y Here all values are weights in newtons. So divide each by 9.81 to get its mass.
+E Pulley: 0.5T_2 - 0.75T_1 = 29.36α
+S 2000 - 101.9α - 1500 - 114.7α = 29.36α
+S 500 = 246α, so α = 2.03 rad/s^2
+S T_1 = 2000 + 152.9 × 2.033 = 2311 N
+S T_2 = 4000 - 203.9 × 2.033 = 3586 N
+S Block accelerations: 0.75 × 2.033 = 1.52 m/s^2 up and 0.5 × 2.033 = 1.02 m/s^2 down
+T This figure came twice, once with kg and once with newtons. Underline the unit in the question before you start. Everything else is the same.
+
+#b-shm45
+N A = 4.5 m, T = 3.5 s. **To find:** the time to move between the points 3.5 m and 1.5 m from the centre, on the same side.
+D Draw a line with the centre O, then 1.5 m, 3.5 m and the end 4.5 m.
+E ω = 2π/T
+S ω = 2π/3.5 = 1.795 rad/s
+E x = A sin ωt, time from the mean position
+Y Find the time from the centre to each point. The difference is the time between them.
+E To 3.5 m: 3.5 = 4.5 sin ωt_1
+S sin ωt_1 = 0.778, so ωt_1 = 0.891 rad
+S t_1 = 0.891/1.795 = 0.496 s
+E To 1.5 m: 1.5 = 4.5 sin ωt_2
+S sin ωt_2 = 0.333, so ωt_2 = 0.340 rad
+S t_2 = 0.340/1.795 = 0.189 s
+S Time = t_1 - t_2 = 0.496 - 0.189 = 0.307 s
+Y Both points are on the same side, so subtract. If they were on opposite sides, we would add: 0.685 s.
+T Do not use distance/speed. The speed is not constant in SHM. Your calculator must be in RAD mode, or change the degrees to radians: 51.06° = 0.891 rad.
+
+#b-rpm3060
+N 30 rpm to 60 rpm in 10 s. **To find:** α and the number of revolutions.
+E ω_0 = 2π × 30/60, ω = 2π × 60/60
+S ω_0 = 3.142 rad/s, ω = 6.283 rad/s
+E α = (ω - ω_0)/t
+S α = (6.283 - 3.142)/10 = 0.314 rad/s^2
+E θ = ½ (ω_0 + ω) t
+Y The speed rises uniformly, so use the average speed.
+S θ = ½ × (3.142 + 6.283) × 10 = 47.12 rad
+E Revolutions = θ/2π
+S = 47.12/6.283 = 7.5
+S Check in rpm: average 45 rpm for 10 s = 45 × 10/60 = 7.5 revolutions. Correct.
+T α must be in rad/s^2, but revolutions can be found directly from rpm. Time in rpm sums is in minutes: 10 s = 10/60 min.
+
+#b-wt3
+N ω = 3t^2 - 2t + 2, and θ = 4 rad at t = 1 s. **To find:** θ, ω and α at t = 3 s.
+E θ = ∫ω dt
+Y ω changes with time, so the formulas for constant α are not valid. Integrate for θ and differentiate for α.
+S θ = t^3 - t^2 + 2t + C
+E Condition: θ = 4 at t = 1
+S 1 - 1 + 2 + C = 4, so C = 2
+S θ = t^3 - t^2 + 2t + 2
+S At t = 3: θ = 27 - 9 + 6 + 2 = 26 rad
+E ω = 3t^2 - 2t + 2
+S At t = 3: ω = 27 - 6 + 2 = 23 rad/s
+E α = dω/dt = 6t - 2
+S At t = 3: α = 18 - 2 = 16 rad/s^2
+S Extra: 26 rad = 26/2π = 4.14 revolutions
+T The value "θ = 4 at t = 1" is a signal for the constant C. Find C before you put t = 3. The same steps are used in Module 4 with s, v and a.
+
+#b-rot2500
+N Rotor 2500 N, k = 250 mm, shaft radius 125 mm. A 450 N weight hangs from a rope on the shaft. **To find:** the acceleration of the weight.
+D FBD of the weight: 450 N down, T up. FBD of the rotor: T at a radius of 0.125 m.
+E I = mk^2
+S I = (2500/9.81) × 0.25^2 = 15.93 kg m^2
+E Weight: 450 - T = (450/9.81)a
+S 450 - T = 45.87a
+E Rotor: T × r = Iα, with α = a/r
+Y The rope is on the shaft and not on the rim. So the arm of T is the radius of the shaft, 0.125 m.
+S T = 15.93 × a/0.125^2 = 1019.4a
+S Add: 450 = (45.87 + 1019.4)a
+S a = 450/1065.2 = 0.422 m/s^2
+S T = 1019.4 × 0.4224 = 430.6 N
+Y The acceleration is very small. The heavy rotor, with a rope at a small radius, is hard to turn.
+T k is for the moment of inertia and r is for the rope. Do not mix 250 mm and 125 mm. Check: T is just below 450 N, as it should be for a slow fall.
+
+#b-disc100
+N Disc 100 N, r = 0.25 m. Moment 6 N m and a 50 N force on the cord at the rim, both clockwise. **To find:** ω after 2 s from rest.
+D FBD of the disc: the weight and the reaction at the axis (no moment), the couple 6 N m, and 50 N at the rim.
+Y Forces through the axis have no arm, so they do not turn the disc.
+E I = ½mr^2
+S I = ½ × (100/9.81) × 0.25^2 = 0.3186 kg m^2
+E Total moment: M = 6 + 50 × r
+Y Both are clockwise, so they add. The force acts at the rim, so its arm is the full radius.
+S M = 6 + 50 × 0.25 = 18.5 N m
+E M = Iα
+S α = 18.5/0.3186 = 58.07 rad/s^2
+E ω = ω_0 + αt, with ω_0 = 0
+S ω = 58.07 × 2 = 116.1 rad/s
+S In rpm: 116.1 × 60/2π = 1109 rpm
+T A force on the cord is not the same as a hanging weight. Here the pull is really 50 N. If a 50 N weight was hanging, the tension would be less than 50 N, and you would need a second equation.
+
+#b-shmderive
+T Five parts to write: definition, circle figure, x, v and a. Draw the circle with P, N and the angle ωt. Without the figure the proof looks like a formula list.
+L **Definition.** Simple harmonic motion is a to-and-fro motion in which the acceleration is proportional to the displacement from the mean position, and is always directed towards the mean position.
+L **Figure.** Draw a circle with centre O and radius A. A point P moves on it with a constant angular velocity ω. Draw a perpendicular from P to the horizontal diameter, and call its foot N. When P goes round, N moves to and fro on the diameter. The motion of N is SHM.
+L **Displacement.** At t = 0, P is at the right end. After t seconds it has turned through the angle ωt. So ON = x = A cos ωt.
+L **Velocity.** Differentiate: v = dx/dt = -Aω sin ωt. Now sin ωt = √(1 - x^2/A^2). So the size of the velocity is v = ω √(A^2 - x^2). At the centre x = 0 and v_{max} = Aω. At the ends v = 0.
+L **Acceleration.** Differentiate again: a = dv/dt = -Aω^2 cos ωt = -ω^2x. The minus sign shows that the acceleration is towards O. At the ends a_{max} = Aω^2. At the centre a = 0.
+L **Equation of motion.** Since a = d^2x/dt^2, we get d^2x/dt^2 + ω^2x = 0. This is the differential equation of simple harmonic motion.
+L **Period and frequency.** P makes one full turn of 2π in the time T. So T = 2π/ω and f = ω/2π.
+
+#b-tor1500
+N Disc 1500 N, diameter 750 mm, rest to 300 rpm in 20 s. **To find:** the torque.
+E r = 0.75/2
+S r = 0.375 m
+E I = ½mr^2 for a solid disc
+S I = ½ × (1500/9.81) × 0.375^2 = 10.75 kg m^2
+Y Weight is in newtons, so the mass is 1500/9.81 = 152.9 kg.
+E ω = 2πN/60
+S ω = 2π × 300/60 = 31.42 rad/s
+E α = (ω - 0)/t
+S α = 31.42/20 = 1.571 rad/s^2
+E M = Iα
+Y It is the rotation form of F = ma.
+S M = 10.75 × 1.571 = 16.9 N m
+T Three traps in one short sum: newtons to kg, diameter to radius, rpm to rad/s. Do these three changes first in one line each.
+
+#b-shm1
+N A = 1 m, T = 2 s, t = 0.4 s. **To find:** v and a, (i) from the mean position, (ii) from an extreme position.
+E ω = 2π/T
+S ω = 2π/2 = 3.142 rad/s
+S Angle ωt = 3.142 × 0.4 = 1.257 rad, which is 72°
+D (i) Time from the mean position: x = A sin ωt
+Y At t = 0 the body is at the centre, so x = 0. sin 0 = 0 fits this start.
+E v = dx/dt = Aω cos ωt
+S v = 1 × 3.142 × cos 72° = 0.971 m/s
+E a = ω^2x = Aω^2 sin ωt
+S a = 9.87 × sin 72° = 9.39 m/s^2, towards the mean position
+D (ii) Time from an extreme position: x = A cos ωt
+Y At t = 0 the body is at the end, so x = A. cos 0 = 1 fits this start.
+E v = Aω sin ωt
+S v = 3.142 × sin 72° = 2.99 m/s
+E a = Aω^2 cos ωt
+S a = 9.87 × cos 72° = 3.05 m/s^2, towards the mean position
+S Check: a quarter period is 0.5 s. After 0.4 s from the centre it is near the end, so slow with a high acceleration. After 0.4 s from the end it is near the centre, so fast with a low acceleration. Correct.
+T Mean position: sin. Extreme position: cos. In the second case sin and cos simply change places in v and a.
+
+#b-spr64
+N m = 50 kg, spring above 6 kN/m, spring below 4 kN/m, pulled down 50 mm. **To find:** f, v_{max} and a_{max}.
+D The block is between the two springs. Move it down by x: the top spring stretches by x and the bottom one is pressed by x.
+Y Both springs push or pull the block back up. Both have the same x and their forces add. So they are in parallel, even though one is above and one is below.
+E k = k_1 + k_2
+S k = 6 + 4 = 10 kN/m = 10000 N/m
+E ω = √(k/m)
+S ω = √(10000/50) = 14.14 rad/s
+E f = ω/2π
+S f = 14.14/6.283 = 2.25 Hz
+E Amplitude A = the distance pulled = 0.05 m
+Y It is released from rest at this point. So this point is the extreme position.
+E v_{max} = Aω
+S v_{max} = 0.05 × 14.14 = 0.707 m/s
+E a_{max} = Aω^2
+S a_{max} = 0.05 × 200 = 10 m/s^2
+T A block between two springs is always parallel: add the stiffness. Series is only when one spring is joined to the end of the other spring.
+
+#b-conv
+N Disc: diameter 50 cm, 10 kg. Belt 5 m/s, then up to 8 m/s in 10 s. **To find:** ω, α, and the moment in both cases.
+D r = 0.25 m. The belt touches the rim and does not slip.
+Y No slipping means the rim has the same speed as the belt.
+E (i) ω = v/r
+S ω = 5/0.25 = 20 rad/s
+E At 8 m/s: ω = 8/0.25
+S ω = 32 rad/s
+E (ii) α = (ω_2 - ω_1)/t
+S α = (32 - 20)/10 = 1.2 rad/s^2
+E I = ½mr^2, disc about its own axis
+S I = ½ × 10 × 0.25^2 = 0.3125 kg m^2
+E (iii) M = Iα
+S At a constant 5 m/s: α = 0, so M = 0
+Y A body that turns at constant speed needs no moment, just as a body in steady straight motion needs no force. This is Newton's first law for rotation.
+S While speeding up: M = 0.3125 × 1.2 = 0.375 N m
+S The friction of the belt on the rim gives this moment: F = 0.375/0.25 = 1.5 N.
+T "Moment in both cases" is a test question. The answer zero for constant speed is right. Write the reason with it.
+
+#b-wh20
+N ω_0 = 20 rpm, 70 s, 50 revolutions. **To find:** ω at the end and the time to reach 100 rpm.
+E ω_0 = 2π × 20/60
+S ω_0 = 2.094 rad/s
+E θ = 50 × 2π
+S θ = 314.2 rad
+E θ = ω_0t + ½αt^2
+Y θ, ω_0 and t are known, so α is the only unknown.
+S 314.2 = 2.094 × 70 + ½ × α × 4900
+S 314.2 = 146.6 + 2450α
+S α = 167.6/2450 = 0.0684 rad/s^2
+E ω = ω_0 + αt
+S ω = 2.094 + 0.0684 × 70 = 6.88 rad/s, which is 65.7 rpm
+E 100 rpm = 2π × 100/60
+S = 10.47 rad/s
+E t = (ω - ω_0)/α
+S t = (10.47 - 2.094)/0.0684 = 122.5 s from the start
+S Check: rpm rises from 20 to 65.7 in 70 s, so 0.653 rpm in each second. For 80 rpm more it needs 80/0.653 = 122.5 s. Correct.
+T This is from KTU's own model paper, and the same pattern came again with 30 rpm. Learn the order: change units, find α, then use α for everything else.

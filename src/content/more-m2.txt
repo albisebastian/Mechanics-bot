@@ -1,0 +1,939 @@
+#a-coul
+T This has come in five of the 17 papers. Write one line of definition and then five numbered laws. Add F = µN in the third law, because the laws need it.
+L **What friction is.** No surface is perfectly smooth. Under a lens it has small hills and valleys. When two surfaces touch, these lock into each other and resist sliding. This resisting force along the surface is friction.
+L **Law 1, direction.** Friction always acts opposite to the direction in which the body moves or tries to move.
+L **Law 2, size before sliding.** As long as the body is at rest, friction is exactly equal to the force trying to move it. Push with 10 N and friction is 10 N. Push with 20 N and friction is 20 N. It grows only up to a limit.
+L **Law 3, the limit.** The greatest value, called limiting friction, is proportional to the normal reaction: F = µN. The constant µ is the coefficient of friction.
+L **Law 4, area.** Limiting friction does not depend on the area of contact, if the normal reaction is the same. A brick lying flat or standing on its side needs the same pull.
+L **Law 5, material.** Friction depends on the material and the roughness of both surfaces. Rubber on concrete has a large µ, and steel on ice has a small µ.
+L **Law 6, when moving.** After sliding starts, friction becomes a little smaller. This is kinetic friction, F = µ_kN. At moderate speeds it stays almost constant.
+L **Limits of these laws.** They are for dry surfaces. With oil between the surfaces the friction follows different rules. Coulomb found these laws by experiment, so they are close to the truth but not exact.
+
+#a-statdyn
+T Make a two-column table: meaning, value, coefficient, example. A table with four rows gets full marks faster than a paragraph.
+L **Static friction.** It acts when the body is at rest but some force is trying to move it. Its value is not fixed. It rises from zero with the push, up to the limiting value F_{max} = µ_sN.
+L **Limiting friction.** This is the highest value of static friction. At this value the body is just about to slide. In exam sums the words "impending motion", "just moves" and "about to slip" mean this condition.
+L **Dynamic or kinetic friction.** It acts when the body is really sliding. Its value is F_k = µ_kN and it stays nearly the same even if the push increases.
+L **Which is bigger.** µ_s is bigger than µ_k. When a body is at rest, the surfaces have time to lock into each other. When it slides, they touch only for a moment.
+L **Two kinds of dynamic friction.** Sliding friction is when a body slides, as with a box on the floor. Rolling friction is when it rolls, as with a ball or a wheel. Rolling friction is much smaller, which is why we use wheels.
+L **Example.** You push a heavy cupboard. First it does not move at all: this is static friction. Then it suddenly gives way: this is limiting friction. After that a smaller push keeps it moving: this is dynamic friction.
+L **On a graph.** Draw friction against push. It is a straight line rising at 45° up to F_{max}, then a small drop, then a flat line. This graph is worth drawing in the answer.
+
+#a-repose
+T Learn the two lines F = W sin α and N = W cos α. Divide one by the other and the proof is finished. Draw the block on the slope with W, N and F.
+L **Angle of friction.** A block on a floor is just about to slide. The floor gives it a normal reaction N and limiting friction F. Join these two into one resultant R. The angle between R and N is called the angle of friction, φ. From the right triangle, tan φ = F/N = µ.
+L **Angle of repose.** Put a book on a plate and tilt the plate slowly. At first the book stays. At one angle it just begins to slide. The angle of the plate with the horizontal at this moment is the angle of repose, α.
+L **Proof.** At the angle of repose the block is still in equilibrium, under three forces: W down, N at right angles to the plane, and F up the plane. Along the plane: F = W sin α. At right angles to the plane: N = W cos α. Divide: F/N = tan α. The block is about to slide, so F is the limiting friction and F/N = µ = tan φ. So tan α = tan φ, and α = φ.
+L **What it tells us.** The weight W cancels. So a heavy block and a light block of the same material start to slide at the same angle.
+L **Use.** The slope of a heap of sand or grain is its angle of repose. It is also an easy way to measure µ in the lab: tilt the plane till the body slides, measure α, and µ = tan α.
+
+#a-cone
+T Draw the block, the line of N, the slanting R on both sides, and join them with an oval on top. That is the cone. Without this picture the answer looks empty.
+L **Coefficient of friction.** It is the ratio of the limiting friction to the normal reaction, µ = F/N. It has no unit. It depends only on the two surfaces.
+L **Angle of friction.** Limiting friction F and normal reaction N are at right angles. Their resultant R leans away from N by the angle φ. So tan φ = F/N = µ. If µ = 0.3, then φ = 16.7°.
+L **Cone of friction.** The push on the block can come from any side. If it comes from the left, R leans one way. If it comes from the right, R leans the other way. If the direction of the push goes round through 360°, R goes round N and makes a cone. The point of the cone is at the contact, its axis is N, and its half-angle is φ.
+L **Meaning of the cone.** If the total push on the body lies inside this cone, the body will not slide, however big the push is. If it lies on the surface of the cone, the body is just about to slide. If it lies outside, the body slides.
+L **Example.** A person can stand on a slope of 15° if φ is 16.7°. The weight lies inside the cone. On a slope of 20° the weight is outside the cone and the person slips.
+
+#a-mutan
+T Two definitions and one triangle. Write µ = F/N, draw the triangle, write tan φ = F/N, and join the two.
+L **Set-up.** A block of weight W is on a rough horizontal floor. A horizontal force P pulls it. P is increased slowly until the block is just about to slide.
+L **Forces.** W down, N up, P to the right, and limiting friction F to the left. From equilibrium, N = W and F = P.
+L **Resultant of N and F.** Both come from the floor, so join them into one force R = √(N^2 + F^2). This total reaction leans away from N by the angle φ. This is the angle of friction.
+L **From the triangle.** The side opposite φ is F and the side next to φ is N. So tan φ = F/N.
+L **Definition of µ.** The coefficient of friction is the ratio of limiting friction to normal reaction, µ = F/N.
+L **Result.** Both are equal to F/N, so µ = tan φ. For example, if µ = 0.25 then φ = 14.04°.
+L **Use.** In wedge problems we replace N and µN by one force R at the angle φ. This leaves fewer forces and shorter equations.
+
+#a-150
+N W = 150 N, µ = 0.4, horizontal floor and horizontal force. **To find:** the force P that just moves the block.
+D FBD: W down, N up, P to the right, friction F to the left.
+Y Friction acts against the motion that is about to happen.
+E ΣF_y = 0: N = 150 N
+Y P is horizontal, so it does not lift or press the block. Then N is equal to the weight.
+E "Just moves" means limiting friction: F = µN
+S F = 0.4 × 150 = 60 N
+E ΣF_x = 0: P = F = 60 N
+T N = W is true only when the push is horizontal and the floor is level. Write ΣF_y = 0 every time to find N, even when it looks obvious.
+
+#a-600
+N W = 600 N, pull = 200 N at 20° above the horizontal. The block is just moving. **To find:** µ.
+D FBD: W down, N up, 200 N up-right at 20°, F to the left.
+E ΣF_x = 0: F = 200 cos 20°
+Y Only the horizontal part of the pull works against friction.
+S F = 187.9 N
+E ΣF_y = 0: N + 200 sin 20° = 600
+Y The vertical part of the pull lifts the block a little, so the floor carries less than the weight.
+S N = 600 - 68.4 = 531.6 N
+E µ = F/N
+S µ = 187.9/531.6 = 0.353
+T Pull up: N is less than W. Push down: N is more than W. Decide this before you write the number for N.
+
+#a-1600
+N W = 1600 N, slope 30°, µ = 0.2. The force is parallel to the plane. **To find:** P to just move the block up.
+D Take x along the plane and y at right angles to it. FBD: W down, N along y, P up the plane, friction F down the plane.
+Y The block is about to move up, so friction acts down the plane.
+E ΣF_y = 0: N = 1600 cos 30°
+S N = 1385.6 N
+E F = µN
+S F = 0.2 × 1385.6 = 277.1 N
+E ΣF_x = 0: P = 1600 sin 30° + F
+Y P has two jobs: to lift the sliding part of the weight and to beat friction.
+S P = 800 + 277.1 = 1077.1 N
+T Remember the short form: moving up, P = W (sin θ + µ cos θ). Moving down slowly, P = W (sin θ - µ cos θ). Only the sign of friction changes.
+
+#a-1000h
+N W = 1000 N, slope 30°, µ = 0.25. P is horizontal. **To find:** P when the block is just about to slide down.
+D FBD: W down, N at right angles to the plane, friction µN up the plane, P horizontal, pushing into the slope.
+Y The block is about to go down, so friction helps to hold it and acts up the plane.
+E At right angles to the plane: N = 1000 cos 30° + P sin 30°
+Y A horizontal push also presses the block into the plane. So N is more than W cos θ.
+E Along the plane: P cos 30° + 0.25N = 1000 sin 30°
+S Put N: 0.866P + 216.5 + 0.125P = 500
+S 0.991P = 283.5, so P = 286 N
+S Check with the short formula: P = W tan(θ - φ) = 1000 tan(30° - 14.04°) = 286 N
+T For a horizontal force on a slope: motion down, P = W tan(θ - φ). Motion up, P = W tan(θ + φ). Here φ = tan^{-1} µ. One line is enough for 3 marks, but draw the FBD also.
+
+#a-wedgean
+T KTU gave 2 marks for the FBDs and 1 mark for the explanation. So draw two clean figures, the block and the wedge, with all arrows named.
+L **What a wedge is.** It is a small piece of wood or metal with a small angle, like the head of an axe. A small push on it can lift a very heavy load by a small height. It is used to level machines and to split wood.
+L **Step 1, motion.** When the wedge is pushed in, the load goes up. Write the direction of motion of each body. All friction arrows depend on it.
+L **Step 2, FBD of the load.** Its weight W acts down. The wall gives a normal N_1 and friction µN_1 downwards, because the load slides up. The wedge gives a normal N_2 at right angles to its face, and friction µN_2 along the face.
+L **Step 3, FBD of the wedge.** The push P, the reversed N_2 and µN_2, the floor normal N_3 upwards and the floor friction µN_3 against the motion.
+L **Shorter way with angles.** Join each N and µN into one resultant R that leans by φ from the normal, where tan φ = µ. Then the load has only three forces: W, R_1 and R_2. So Lami's theorem can be used.
+L **Step 4, equations.** Solve the load first, because its weight is known: ΣF_x = 0 and ΣF_y = 0 give R_1 and R_2. Then use R_2 on the wedge to find R_3 and P.
+L **Self-locking.** If the wedge angle is small compared with φ, the wedge does not come out by itself when P is removed. This is why a door wedge stays in its place.
+
+#a-bm6br
+N Span = 6 m. Loads: 5 kN at 2 m and 5 kN at 5 m from A. **To find:** R_A and R_B.
+D FBD: the beam as a line, R_A up at A, R_B up at B, and the two loads down.
+Y A simple support only pushes at right angles to the beam. All loads are vertical, so there is no horizontal reaction.
+E ΣM_A = 0: R_B × 6 = 5 × 2 + 5 × 5
+Y Take moments about a support, because the reaction there has no moment. Then only one unknown is left.
+S R_B = 35/6 = 5.83 kN
+E ΣF_y = 0: R_A + R_B = 10
+S R_A = 10 - 5.83 = 4.17 kN
+T Check: the loads are closer to B on average, so R_B must be the bigger one. If your answer shows the opposite, you have exchanged A and B.
+
+#a-bm5d23
+N Span = 5 m. Loads: 4 N at 2 m, 3 N at 3 m, 5 N at 4 m from A. **To find:** R_A and R_B.
+D FBD: R_A up at A, R_B up at B, three loads down.
+E ΣM_A = 0: R_B × 5 = 4 × 2 + 3 × 3 + 5 × 4
+Y R_A passes through A, so it has no moment about A. This gives R_B directly.
+S R_B = 37/5 = 7.4 N
+E ΣF_y = 0: R_A + R_B = 4 + 3 + 5 = 12
+S R_A = 12 - 7.4 = 4.6 N
+T Measure every distance from the same support. A common mistake is to use the gap between two loads in place of the distance from A.
+
+#a-bm6n23
+N Span = 6 m. Loads: 10 kN at 2 m and 20 kN at 4 m from A. **To find:** R_A and R_B.
+D FBD: R_A up, R_B up, 10 kN and 20 kN down.
+E ΣM_A = 0: R_B × 6 = 10 × 2 + 20 × 4
+Y Moments about A remove R_A from the equation.
+S R_B = 100/6 = 16.67 kN
+E ΣF_y = 0: R_A + R_B = 30
+S R_A = 30 - 16.67 = 13.33 kN
+T A 10 second check with moments about B: 13.33 × 6 = 80 and 10 × 4 + 20 × 2 = 80. Equal, so both answers are right.
+
+#a-bm85
+N Span = 8.5 m. Loads: 5 kN at 2 m and 5 kN at 7 m from A. **To find:** R_A and R_B.
+D FBD: R_A up, R_B up, two loads of 5 kN down.
+E ΣM_A = 0: R_B × 8.5 = 5 × 2 + 5 × 7
+Y The beam does not turn, so the turning effects about any point must balance. We choose A to remove R_A.
+S R_B = 45/8.5 = 5.29 kN
+E ΣF_y = 0: R_A = 5 + 5 - R_B
+S R_A = 10 - 5.29 = 4.71 kN
+T Write the two equations in letters first: ΣM_A = 0 and ΣF_y = 0. In a 3-mark beam question the equations get marks even if the division goes wrong.
+
+#a-bm5d21
+N Span = 5 m. Loads: 8 kN at 2 m, 3 kN at 3 m, 6 kN at 4 m from A. **To find:** R_A and R_B.
+D FBD: R_A up, R_B up, three loads down.
+E ΣM_A = 0: R_B × 5 = 8 × 2 + 3 × 3 + 6 × 4
+Y All loads turn the beam clockwise about A, and R_B turns it back. So put the loads on one side and R_B on the other.
+S R_B = 49/5 = 9.8 kN
+E ΣF_y = 0: R_A = 8 + 3 + 6 - R_B
+S R_A = 17 - 9.8 = 7.2 kN
+T Check with B: 7.2 × 5 = 36 and 8 × 3 + 3 × 2 + 6 × 1 = 36. Correct.
+
+#a-bm4
+N Span = 4 m. Loads: 10 N at 1 m, 6 N at 2 m, 4 N at 3 m from A. **To find:** R_A and R_B.
+D FBD: R_A up, R_B up, three loads down.
+E ΣM_A = 0: R_B × 4 = 10 × 1 + 6 × 2 + 4 × 3
+Y Taking moments about A leaves only R_B as the unknown.
+S R_B = 34/4 = 8.5 N
+E ΣF_y = 0: R_A = 10 + 6 + 4 - R_B
+S R_A = 20 - 8.5 = 11.5 N
+T In the KTU valuation of this question, the two equations had 2 marks and each reaction had half a mark. So the method is worth more than the numbers.
+
+#a-bmmod
+N Span = 5 m. Loads: 5 kN at 1 m, 3 kN at 3 m, 2 kN at 4 m from A. **To find:** R_B.
+D FBD: R_A up at A, R_B up at B, three loads down.
+E ΣM_A = 0: R_B × 5 = 5 × 1 + 3 × 3 + 2 × 4
+Y Only R_B is asked, so moments about A give the answer in one step. There is no need to find R_A.
+S R_B = 22/5 = 4.4 kN
+S Extra: R_A = 10 - 4.4 = 5.6 kN
+T To find the reaction at one end, take moments about the other end.
+
+#a-6080
+N Beam length 6 m, own weight 100 N. 60 N at A and 80 N at B. **To find:** the place of one support that keeps the beam level.
+D The support reaction R acts at a distance x from A. The own weight acts at the middle, 3 m from A.
+Y A uniform beam has its weight spread equally, so its total acts at the middle.
+E ΣF_y = 0: R = 60 + 80 + 100 = 240 N
+E ΣM_A = 0: R × x = 100 × 3 + 80 × 6
+Y To balance on one support, the support must be exactly under the resultant of all the loads. This is Varignon's theorem.
+S x = 780/240 = 3.25 m
+T Do not forget the weight of the beam itself. The word "uniform" tells you to put it at the middle. The answer is a little to the right of the middle because B has the bigger load.
+
+#a-par4
+N 32.5 N up at A, 150 N down at 1 m, 67.5 N up at 2 m, 10 N down at 3.5 m. **To find:** one equal force and its place.
+E R = ΣF = 32.5 - 150 + 67.5 - 10, taking up as positive
+Y Parallel forces can be added directly with signs. No resolving is needed.
+S R = -60 N, so it is 60 N downwards
+E ΣM_A = -150 × 1 + 67.5 × 2 - 10 × 3.5, anticlockwise positive
+S ΣM_A = -150 + 135 - 35 = -50 N m, clockwise
+E Varignon's theorem: R × x = ΣM_A
+Y One single force must push as much as all of them (R) and also turn as much as all of them (R × x).
+S x = 50/60 = 0.833 m from A
+S A downward force to the right of A turns clockwise. This agrees with the sign of ΣM_A, so R is on the right side of A.
+T After you find x, always check the side. Ask: does R at this place turn the bar the same way as ΣM_A? If not, take the other side of A.
+
+#a-pard20
+N 8 kN up at A, 6 kN down at 4 m, 8 kN down at 8 m, 12 kN up at 11 m. **To find:** the single equivalent force.
+E R = 8 - 6 - 8 + 12, up is positive
+Y All forces are parallel, so the resultant is their sum with signs.
+S R = 6 kN upwards
+E ΣM_A = -6 × 4 - 8 × 8 + 12 × 11, anticlockwise positive
+S ΣM_A = -24 - 64 + 132 = 44 kN m, anticlockwise
+E R × x = ΣM_A
+Y The moment of the resultant is equal to the sum of the moments (Varignon).
+S x = 44/6 = 7.33 m from A
+S An upward force to the right of A turns anticlockwise. This agrees, so R is to the right of A.
+T Force at A has no moment about A. So take moments about the end where a force acts, and one term is gone.
+
+#a-tri203040
+N Equilateral triangle of side a. 20 N along AB, 30 N along BC, 40 N along CA. **To find:** the resultant.
+D Take AB along +x. Then BC points up-left at 60°, and CA points down-left at 60°.
+Y The sides are taken in order, so the arrows go round the triangle in one sense.
+E ΣF_x = 20 - 30 cos 60° - 40 cos 60°
+S ΣF_x = 20 - 15 - 20 = -15 N
+E ΣF_y = 30 sin 60° - 40 sin 60°
+S ΣF_y = -10 × 0.866 = -8.66 N
+S R = √(15^2 + 8.66^2) = √300 = 17.32 N
+S tan θ = 8.66/15 = 0.577, so θ = 30°. Both sums are negative, so R points down and to the left.
+E Position: R × d = moment of 30 N about A = 30 × 0.866a
+Y 20 N and 40 N pass through A. Only the 30 N force has a moment, and its distance is the height of the triangle, 0.866a.
+S d = 25.98a/17.32 = 1.5a from A
+T A short check: equal forces in order round an equilateral triangle give R = 0 and only a couple. So take away 20 from each. What is left, 0, 10 and 20, gives the same R.
+
+#a-supp
+T Draw four small sketches in a row: simple, roller, hinge, fixed. Under each write the number of reactions: 1, 1, 2, 3. This pattern is easy to remember and easy to mark.
+L **What a support does.** A support stops a beam from moving in some directions. In each direction that it stops, it gives a reaction. If it does not stop a movement, it gives no force in that direction.
+L **Simple support.** The beam just rests on an edge. It stops only downward movement. So there is one reaction, at right angles to the beam.
+L **Roller support.** The end rests on rollers and can move along the base. It stops movement at right angles to the base only. So there is one reaction, always perpendicular to the rolling surface. If the base is sloping, the reaction is also tilted.
+L **Hinged or pinned support.** The end is held by a pin. It can turn, but it cannot move left, right, up or down. So there are two reactions, H and V. Their resultant is R = √(H^2 + V^2).
+L **Fixed support.** The end is built into a wall. It cannot move and cannot turn. So there are three reactions: H, V and a fixing moment M.
+L **Why one end is a hinge and the other is a roller.** Bridges get longer in hot weather. The roller lets the beam grow a little without breaking the supports. Also, 2 + 1 = 3 unknowns can be solved by the three equations of equilibrium.
+
+#a-beams
+T Six types, six small sketches, one line each. Mark the supports clearly, because the difference between the types is only in the supports.
+L **What a beam is.** A beam is a long bar that carries loads at right angles to its length. Beams are named by the way they are supported.
+L **Simply supported beam.** It rests on a support at each end and is free to bend. Example: a plank across a drain.
+L **Cantilever beam.** One end is fixed in a wall and the other end is free. Example: a balcony or a diving board.
+L **Overhanging beam.** One or both ends go beyond the support. Example: a see-saw type platform.
+L **Fixed beam.** Both ends are built into walls, so they cannot turn. Example: a beam cast together with two columns.
+L **Propped cantilever.** One end is fixed, and there is an extra support at or near the other end.
+L **Continuous beam.** It has more than two supports. Example: a long bridge over several piers.
+L **Which can be solved here.** Simply supported, cantilever and overhanging beams have only three unknown reactions. The three equations ΣF_x = 0, ΣF_y = 0 and ΣM = 0 are enough. These are called statically determinate. The other three have more unknowns and are studied in later semesters.
+
+#a-couple
+T Definition with a figure, the formula M = F × d, and then four numbered characteristics. The most important one is "same moment about every point".
+L **Meaning.** When you turn a tap or a steering wheel with two hands, one hand pushes up and the other pushes down with equal force. The wheel turns but does not move away. These two forces make a couple.
+L **Definition.** Two parallel forces, equal in size, opposite in direction and not on the same line, make a couple. The perpendicular distance between them is the arm d. The moment of the couple is M = F × d, in N m.
+L **Characteristic 1.** The sum of the forces is zero. So a couple can turn a body but cannot push it.
+L **Characteristic 2.** Its moment is the same about any point in its plane. Proof: take any point O at a distance x from one force and x + d from the other. The moment is F (x + d) - F x = F d. The x cancels.
+L **Characteristic 3.** A couple cannot be replaced by one single force. It can be balanced only by another couple of the same moment in the opposite sense.
+L **Characteristic 4.** A couple can be moved to any place in its plane, or turned, and its effect on the rigid body does not change.
+L **Characteristic 5.** The force and the arm can both be changed if the product stays the same. 10 N with 2 m has the same effect as 20 N with 1 m.
+L **Use.** Any force can be moved to another point if we add a couple. Force F at B is the same as force F at A and a couple F × d. This is how we reduce a system to "one force and one couple at A".
+
+#b-inc30
+N W = 30 N. Smooth plane: a 6 N force at 30° to the plane holds the body. Rough plane: µ = 0.3 and the force is parallel to the plane. **To find:** the force P to pull the body up.
+D The slope angle θ is not given. Case 1 (smooth) is given only to find θ. Case 2 (rough) is the real question.
+Y When a question gives two situations, one of them always gives the missing value for the other.
+D FBD for case 1: 30 N down, N at right angles to the plane, 6 N at 30° to the plane. No friction.
+E Along the plane: 6 cos 30° = 30 sin θ
+Y N has no part along the plane. So this equation has only θ as the unknown.
+S sin θ = 5.196/30 = 0.1732, so θ = 9.97°
+D FBD for case 2: 30 N down, N at right angles to the plane, P up the plane, friction F down the plane.
+Y The body is being pulled up, so friction acts down.
+E At right angles to the plane: N = 30 cos 9.97°
+S N = 29.55 N
+E Limiting friction: F = µN
+S F = 0.3 × 29.55 = 8.86 N
+E Along the plane: P = 30 sin θ + F
+S P = 5.196 + 8.864 = 14.06 N
+T Draw two separate FBDs with the headings "smooth plane" and "rough plane". There is no friction in the first one. Mixing the two is the main reason for losing marks here.
+
+#b-beamd19
+N Span = 5 m. Hinge at A, roller at B on a 26.56° plane (1 in 2). 100 kN at 1 m, 45°, down to the right. 150 kN down at 3.5 m. **To find:** the reactions at A and B.
+D FBD: H_A and V_A at the hinge. R_B at B, at right angles to the sloping plane. So R_B is at 26.56° to the vertical and leans to the left.
+Y A roller pushes only at right angles to its base. If the base is tilted by an angle, the reaction is tilted from the vertical by the same angle.
+D Split the slanting forces. 100 kN: 100 cos 45° = 70.71 kN right and 70.71 kN down. R_B: R_B cos 26.56° up and R_B sin 26.56° left.
+Y The horizontal parts act along the beam, so they have no moment about A. Splitting makes the moment equation easy.
+E ΣM_A = 0: R_B cos 26.56° × 5 = 70.71 × 1 + 150 × 3.5
+Y Both unknowns H_A and V_A pass through A. So R_B is found at once.
+S R_B cos 26.56° = 595.71/5 = 119.14 kN
+S R_B = 119.14/0.8944 = 133.2 kN
+E ΣF_y = 0: V_A = 70.71 + 150 - 119.14
+S V_A = 101.57 kN, upwards
+E ΣF_x = 0: H_A + 70.71 = R_B sin 26.56°
+S H_A = 59.57 - 70.71 = -11.14 kN
+Y I took H_A to the right. The minus sign says it really acts to the left.
+E R_A = √(H_A^2 + V_A^2)
+S R_A = √(11.14^2 + 101.57^2) = 102.2 kN
+S tan θ = 101.57/11.14 = 9.12, so θ = 83.7° to the horizontal
+T Order for every hinge and roller beam: split the slanting forces, moments about the hinge, then ΣF_y, then ΣF_x. Do not forget the horizontal part of the tilted roller reaction in ΣF_x.
+
+#b-ladd19
+N Ladder 4 m, 200 N, at 60° to the floor. µ = 0.25 at the wall and 0.35 at the floor. Man 1000 N at the top. **To find:** (i) the force P at the floor that stops slipping, (ii) the least safe angle without P.
+D FBD of the ladder. At the floor A: N_A up, F_A = 0.35N_A towards the wall. At the wall B: N_B away from the wall, F_B = 0.25N_B upwards. Weights: 200 N at 2 m and 1000 N at 4 m along the ladder. P at the foot, towards the wall.
+Y The ladder tries to slip: the foot goes out and the top comes down. Friction acts against this, so it is inwards at the floor and upwards at the wall.
+E (i) ΣM_A = 0: N_B × 4 sin 60° + 0.25N_B × 4 cos 60° = 200 × 2 cos 60° + 1000 × 4 cos 60°
+Y N_A, F_A and P all pass through A. So only N_B is unknown in this equation.
+S N_B (3.464 + 0.5) = 200 + 2000 = 2200, so N_B = 555 N
+E ΣF_y = 0: N_A = 200 + 1000 - 0.25N_B
+S N_A = 1200 - 138.75 = 1061.3 N
+E ΣF_x = 0: P + 0.35N_A = N_B
+S P = 555 - 371.4 = 183.5 N
+E (ii) Now P = 0 and the angle θ is unknown. ΣF_x = 0: N_B = 0.35N_A. ΣF_y = 0: N_A + 0.25N_B = 1200
+Y The force equations do not contain the angle. So they give N_A and N_B first.
+S N_A (1 + 0.0875) = 1200, so N_A = 1103.4 N and N_B = 386.2 N
+E ΣM_A = 0: N_B × 4 sin θ + 0.25N_B × 4 cos θ = (200 × 2 + 1000 × 4) cos θ
+S Divide by cos θ: 1544.8 tan θ + 386.2 = 4400
+Y Dividing by cos θ turns the equation into one with only tan θ.
+S tan θ = 4013.8/1544.8 = 2.598, so θ = 68.95°
+T In every ladder question the FBD has five forces: two at the wall, two at the floor and the weights. Take moments about the foot. Angle given: start with moments. Angle asked: start with the force equations.
+
+#b-beamd20
+N Span = 6 m, hinge at A, roller at B on a plane rising 3 in 4. 10 kN down at 2 m. At 4 m an arm has 4 kN right, 1 m above, and 4 kN left, 1 m below. **To find:** the reactions.
+D The two 4 kN forces are equal, opposite and 2 m apart. They make a couple = 4 × 2 = 8 kN m, clockwise.
+Y The top one pushes right and the bottom one pushes left, so the arm turns like the hands of a clock. Their total force is zero, so they do not enter the force equations.
+D R_B is at right angles to the plane. For a 3-4-5 slope: vertical part 0.8R_B (up), horizontal part 0.6R_B (to the left).
+Y The slope angle has cos = 4/5 and sin = 3/5. The reaction is tilted from the vertical by the same angle.
+E ΣM_A = 0: 0.8R_B × 6 = 10 × 2 + 8
+Y A couple has the same moment about any point. So add 8 as it is, without multiplying by 4 m.
+S 0.8R_B = 28/6 = 4.667, so R_B = 5.83 kN
+E ΣF_y = 0: V_A = 10 - 4.667
+S V_A = 5.33 kN
+E ΣF_x = 0: H_A = 0.6R_B
+S H_A = 0.6 × 5.83 = 3.5 kN, to the right
+S R_A = √(5.33^2 + 3.5^2) = 6.38 kN
+S tan θ = 5.33/3.5 = 1.523, so θ = 56.7° to the horizontal
+T When you see two equal and opposite forces on a small arm, change them to a couple at once. Then the beam has only one real load.
+
+#b-ladd20
+N Ladder 2 m, 10 kg, uniform. µ = 0.6 at the wall and 0.4 at the floor. **To find:** the smallest angle θ with the floor.
+D FBD: at the floor B, N_B up and 0.4N_B towards the wall. At the wall A, N_A away from the wall and 0.6N_A up. Weight W at the middle.
+Y "Smallest angle" means the ladder is just about to slip. So friction is at its limit at both ends.
+E ΣF_x = 0: N_A = 0.4N_B
+E ΣF_y = 0: N_B + 0.6N_A = W
+S N_B (1 + 0.24) = W, so N_B = 0.806W and N_A = 0.323W
+Y We keep W as a letter. It will cancel in the end, so the 10 kg is not needed.
+E ΣM_B = 0: N_A × 2 sin θ + 0.6N_A × 2 cos θ = W × 1 × cos θ
+Y About the foot, the heights take sin θ and the horizontal distances take cos θ. The weight is at 1 m along the ladder.
+S 0.645W sin θ + 0.387W cos θ = W cos θ
+S Divide by W cos θ: 0.645 tan θ + 0.387 = 1
+S tan θ = 0.613/0.645 = 0.95, so θ = 43.5°
+T For a ladder with no man on it, tan θ = (1 - µ_1µ_2)/(2µ_{floor}). Use it only to check. The marks are for the FBD and the three equations.
+
+#b-wedd20
+N Block A = 300 kg, wedge angle 10°, µ = 0.3 at all surfaces. **To find:** the least force P on the wedge.
+D W = 300 × 9.81 = 2943 N. Angle of friction: tan φ = 0.3, so φ = 16.7°.
+Y Join N and µN at each surface into one force R that leans by φ. Each body then has only three forces.
+D Motion: the wedge goes in, the block goes up along the wall.
+D FBD of block A: 2943 N down. R_1 from the wall, at 16.7° to the horizontal and pointing slightly down. R_2 from the wedge, at 10 + 16.7 = 26.7° to the vertical, pointing up.
+Y The wall friction on the block is downwards, because the block slides up. So R_1 leans down. On the wedge face the normal is already at 10° to the vertical, and friction adds φ to it.
+E Block, ΣF_x = 0: R_1 cos 16.7° = R_2 sin 26.7°
+S R_1 = 0.4493/0.9578 × R_2 = 0.469R_2
+E Block, ΣF_y = 0: R_2 cos 26.7° = 2943 + R_1 sin 16.7°
+S 0.8934R_2 - 0.1348R_2 = 2943, so R_2 = 3879.6 N
+D FBD of wedge B: P horizontal, R_2 reversed (pushing down), R_3 from the floor at 16.7° to the vertical.
+Y Only R_2 is common to both bodies. So its value passes from the block to the wedge.
+E Wedge, ΣF_y = 0: R_3 cos 16.7° = R_2 cos 26.7°
+S R_3 cos 16.7° = 3879.6 × 0.8934 = 3465.9 N
+E Wedge, ΣF_x = 0: P = R_2 sin 26.7° + R_3 sin 16.7°
+Y R_3 sin 16.7° = 3465.9 × tan 16.7° = 3465.9 × 0.3. This is the floor friction.
+S P = 1743.2 + 1039.8 = 2783 N
+T Wedge angle + φ is the magic angle in every wedge sum. Do the block first and the wedge second. The least force that raises the block means impending motion upwards, so all friction is at its limit.
+
+#b-supp4
+T Four marks: sketch of three supports, number of unknowns for each, and the line "3 equations, so 3 unknowns". Add the direction of the arrows in the sketch.
+L **Idea.** A reaction appears only in a direction in which the support stops the beam. Count the movements that are stopped, and you know the number of reactions.
+L **Roller or simple support, 1 reaction.** The beam can slide along the surface and can turn. It cannot go into the surface. So there is one reaction, at right angles to the surface. If the roller is on a slope of angle θ, the reaction is at θ to the vertical.
+L **Hinge, 2 reactions.** The beam can turn, but cannot move in any direction. So there are H and V. We usually assume H to the right and V up. If the answer is negative, the real direction is opposite. The total is R = √(H^2 + V^2) at tan θ = V/H.
+L **Fixed end, 3 reactions.** The beam cannot move and cannot turn. So there are H, V and a moment M.
+L **Solving.** Three equations are available in a plane: ΣF_x = 0, ΣF_y = 0, ΣM = 0. A beam with one hinge and one roller has 2 + 1 = 3 unknowns, so it can always be solved. A cantilever has 3 unknowns at its fixed end, so it can also be solved.
+L **Small example.** A cantilever of 2 m carries 5 kN down at its free end. At the fixed end V = 5 kN up, H = 0 and M = 5 × 2 = 10 kN m.
+
+#b-beamj21
+N Span = 5 m, hinge at A, roller at B. 8 N down at 1 m. 5 N at 2.5 m, down to the left at 25° to the beam. 13 N down at 4 m. **To find:** the reactions.
+D FBD: H_A and V_A at the hinge, R_B straight up at the roller.
+Y The roller stands on a horizontal base here, so its reaction is vertical.
+D Split the 5 N: 5 sin 25° = 2.113 N down, 5 cos 25° = 4.532 N to the left.
+Y The angle is measured from the beam (horizontal). So the part along the beam takes cos and the part across takes sin.
+E ΣM_A = 0: R_B × 5 = 8 × 1 + 2.113 × 2.5 + 13 × 4
+Y H_A, V_A and the horizontal part of the 5 N all act along lines through A. So they have no moment.
+S R_B = 65.28/5 = 13.06 N
+E ΣF_y = 0: V_A = 8 + 2.113 + 13 - R_B
+S V_A = 23.11 - 13.06 = 10.06 N
+E ΣF_x = 0: H_A = 4.532 N, to the right
+Y Only the hinge can balance a horizontal force. The roller would just roll away.
+S R_A = √(10.06^2 + 4.53^2) = 11.03 N
+S tan θ = 10.06/4.53 = 2.22, so θ = 65.7° to the horizontal
+T Give the final reaction at the hinge as size and angle, not only H and V. Do not stop before those last two lines.
+
+#b-wed120
+N Body C = 1000 N between two equal wedges. Included angle = 120°, µ = 0.25 at all surfaces. **To find:** the force P on each wedge.
+D Half of 120° is 60°, measured from the vertical centre line. So each contact face is at 90 - 60 = 30° to the horizontal.
+Y For the normal we need the angle of the face with the horizontal. The normal makes the same angle with the vertical.
+D tan φ = 0.25, so φ = 14.04°.
+D FBD of C: 1000 N down, and two equal reactions R, one from each wedge. Each R is at 30 + 14.04 = 44.04° to the vertical.
+Y C moves up, so friction on C acts down along each face. It turns R further away from the vertical by φ. The figure is symmetric, so the two reactions are equal.
+E Body C, ΣF_y = 0: 2R cos 44.04° = 1000
+S R = 500/0.7189 = 695.5 N
+D FBD of one wedge: R reversed (down and outwards), floor normal N up, floor friction 0.25N against the motion, P inwards.
+E Wedge, ΣF_y = 0: N = R cos 44.04°
+Y Each wedge carries half of the weight of C. So N must be 500 N.
+S N = 500 N
+E Wedge, ΣF_x = 0: P = R sin 44.04° + 0.25N
+Y P has to beat two things: the outward push of C and the friction at the floor.
+S P = 483.5 + 125 = 608.5 N
+T Use symmetry and write it in words. The check is P = (W/2) [tan(α + φ) + µ] = 500 × (0.967 + 0.25) = 608.5 N.
+
+#b-sqpq
+N Square of side 1 m. 100 N along AB, 200 N along BC, P along CD, Q along DA, 100 N along CA. The system is a couple. **To find:** P, Q and the couple.
+D A bottom left, B bottom right, C top right, D top left. AB is right, BC up, CD left, DA down, CA down-left at 45°.
+E Condition for a couple: ΣF_x = 0 and ΣF_y = 0, but ΣM is not zero.
+Y A couple only turns the body. It has no resultant force. These two equations give the two unknowns.
+E ΣF_x = 0: 100 - P - 100 cos 45° = 0
+S P = 100 - 70.71 = 29.29 N
+E ΣF_y = 0: 200 - Q - 100 sin 45° = 0
+S Q = 200 - 70.71 = 129.29 N
+E Moment about A: ΣM = 200 × 1 + P × 1
+Y The forces along AB, DA and CA pass through A. Only BC and CD have a distance of 1 m. Both turn anticlockwise.
+S ΣM = 200 + 29.29 = 229.3 N m, anticlockwise
+S Check about C: AB gives 100 × 1 and DA gives 129.29 × 1. The total is 229.3 N m, the same.
+T The moment of a couple is the same about every point. So find it about two corners, and if both agree your P and Q are also right.
+
+#b-beaml21
+N Span = 6 m. 4 kN at 1.5 m. 2 kN/m from 1.5 m to 3 m. 1.5 kN at 4.5 m. **To find:** R_A and R_B.
+D Change the spread load to one force: 2 × 1.5 = 3 kN, at the middle of its length, 1.5 + 0.75 = 2.25 m from A.
+Y A uniform load has its balance point at its middle. For finding reactions, one force there has the same effect.
+D FBD: R_A up, R_B up, and loads 4 kN, 3 kN, 1.5 kN down.
+E ΣM_A = 0: R_B × 6 = 4 × 1.5 + 3 × 2.25 + 1.5 × 4.5
+Y R_A has no moment about A, so R_B is the only unknown.
+S R_B = (6 + 6.75 + 6.75)/6 = 19.5/6 = 3.25 kN
+E ΣF_y = 0: R_A = 4 + 3 + 1.5 - R_B
+S R_A = 8.5 - 3.25 = 5.25 kN
+S Check about B: 5.25 × 6 = 31.5, and 4 × 4.5 + 3 × 3.75 + 1.5 × 1.5 = 31.5. Correct.
+T Spread load: total = load per metre × length, and it acts at the middle of the loaded part, not at the middle of the beam.
+
+#b-inc5
+N W = 100 N, slope 1 in 5, µ = 0.25. **To find:** the effort P parallel to the plane, moving up.
+D "1 in 5" means a rise of 1 for 5 along the slope. So sin θ = 1/5 = 0.2 and cos θ = √(1 - 0.04) = 0.98.
+Y For inclines, "1 in n" is normally taken along the slope, so it gives sin θ. We do not need the angle itself.
+D FBD: W down, N at right angles to the plane, P up the plane, friction F down the plane.
+E At right angles to the plane: N = 100 cos θ
+S N = 98 N
+E Limiting friction: F = µN
+S F = 0.25 × 98 = 24.5 N
+E Along the plane: P = 100 sin θ + F
+Y The body moves up, so the effort must beat both the weight part and friction.
+S P = 20 + 24.5 = 44.5 N
+T Write what "1 in 5" means in your answer. If you read it as tan θ, the answer changes only to 44.1 N, and your statement keeps the marks safe.
+
+#b-lad300
+N Ladder 6 m, 300 N, at 30° to the vertical wall. Man 750 N. µ = 0.2 at the wall and at the floor. **To find:** how far up the man can climb.
+D Angle with the floor = 90 - 30 = 60°.
+D FBD of the ladder. Floor A: N_A up, F_A = 0.2N_A towards the wall. Wall B: N_B away from the wall, F_B = 0.2N_B up. Loads: 300 N at 3 m and 750 N at x m from A along the ladder.
+Y The higher the man goes, the more the ladder wants to slip. We want the point where it is just about to slip. There friction is at its limit at both ends.
+E ΣF_x = 0: N_B = 0.2N_A
+E ΣF_y = 0: N_A + 0.2N_B = 300 + 750 = 1050
+Y Two force equations, two unknown normals. Neither equation has x, so solve these first.
+S N_A (1 + 0.04) = 1050, so N_A = 1009.6 N
+S N_B = 0.2 × 1009.6 = 201.9 N
+E ΣM_A = 0: N_B × 6 sin 60° + F_B × 6 cos 60° = 300 × 3 cos 60° + 750 × x cos 60°
+Y Take moments about the foot, because N_A and F_A pass through it. Heights take sin 60° and horizontal distances take cos 60°.
+S Left side: 201.9 × 5.196 + 40.38 × 3 = 1049.2 + 121.2 = 1170.4 N m
+S Right side: 450 + 375x
+S x = (1170.4 - 450)/375 = 720.4/375 = 1.92 m
+S The man can climb 1.92 m along the ladder, which is 1.92/6 = 0.32 of its length.
+T Three things go wrong here: the angle is with the wall, not the floor. Friction at the wall is up. The man's distance is along the ladder, so multiply it by cos 60°. Check these three before you calculate.
+
+#b-pull150
+N Pull 150 N at 30° up from the floor just moves the body. Push 200 N at 30° down also just moves it. **To find:** W and µ.
+D Two FBDs. In the pull, the vertical part lifts the body. In the push, the vertical part presses it down.
+Y This is why the two forces are different for the same body.
+E Pull, ΣF_y = 0: N_1 = W - 150 sin 30°
+S N_1 = W - 75
+E Pull, ΣF_x = 0: 150 cos 30° = µN_1
+S 129.9 = µ(W - 75)
+E Push, ΣF_y = 0: N_2 = W + 200 sin 30°
+S N_2 = W + 100
+E Push, ΣF_x = 0: 200 cos 30° = µN_2
+S 173.2 = µ(W + 100)
+S Divide the second result by the first: (W + 100)/(W - 75) = 173.2/129.9 = 1.333
+Y Both equations have µ as a multiplier. Dividing removes µ, and W comes out alone.
+S W + 100 = 1.333W - 100, so 0.333W = 200 and W = 600 N
+S µ = 129.9/(600 - 75) = 129.9/525 = 0.247
+T Two unknowns, two situations, two equations. Divide, do not subtract. Then check in the other equation: 0.247 × 700 = 173 N. Correct.
+
+#b-beamn22
+N Span = 9 m, hinge at A, roller at B on a 30° plane. 5 kN down at 1 m. 4 kN at 3 m, up to the right at 30° to the beam. 8 kN down at 6 m. 10 kN down at 8 m. **To find:** the reactions.
+D Split the 4 kN: 4 sin 30° = 2 kN up, 4 cos 30° = 3.464 kN right.
+D R_B is at right angles to the 30° plane. Vertical part R_B cos 30° (up), horizontal part R_B sin 30° (to the left).
+Y The plane is tilted by 30° from the horizontal, so its normal is tilted by 30° from the vertical.
+E ΣM_A = 0: R_B cos 30° × 9 = 5 × 1 - 2 × 3 + 8 × 6 + 10 × 8
+Y The 2 kN part acts upwards. It helps R_B, so it has a minus sign here.
+S R_B cos 30° = 127/9 = 14.11, so R_B = 14.11/0.866 = 16.29 kN
+E ΣF_y = 0: V_A = 5 - 2 + 8 + 10 - 14.11
+S V_A = 6.89 kN
+E ΣF_x = 0: H_A + 3.464 = R_B sin 30°
+S H_A = 8.147 - 3.464 = 4.68 kN, to the right
+S R_A = √(6.89^2 + 4.68^2) = 8.33 kN
+S tan θ = 6.89/4.68 = 1.472, so θ = 55.8° to the horizontal
+T Mark an upward load in a different colour in your rough sketch. Its sign is opposite to all the other loads in both ΣM and ΣF_y.
+
+#b-ladn22
+N Ladder 4 m, weight W, at 45°. µ = 0.4 at the wall and 0.5 at the floor. Man = 0.5W. **To find:** the place of the man when the ladder slips.
+D FBD. Floor A: N_A up, 0.5N_A towards the wall. Wall B: N_B away from the wall, 0.4N_B up. W at 2 m, 0.5W at x m from the foot.
+E ΣF_x = 0: N_B = 0.5N_A
+E ΣF_y = 0: N_A + 0.4N_B = W + 0.5W = 1.5W
+Y No weight is given in newtons. Keep W as a letter. It will cancel.
+S N_A (1 + 0.2) = 1.5W, so N_A = 1.25W and N_B = 0.625W
+E ΣM_A = 0: N_B × 4 sin 45° + 0.4N_B × 4 cos 45° = W × 2 cos 45° + 0.5W × x cos 45°
+Y Moments about the foot remove N_A and its friction. At 45°, sin and cos are equal, so they cancel in every term.
+S 0.625 × 4 + 0.25 × 4 = 2 + 0.5x
+S 2.5 + 1 = 2 + 0.5x
+S x = 1.5/0.5 = 3 m from the foot, along the ladder
+T A 45° ladder is a gift: cancel sin 45° and cos 45° at once. If x comes out more than the length of the ladder, it means the man can reach the top safely.
+
+#b-sq20
+N Square of side 20 cm, E is the middle of AB. Forces: AB 7 N, EC 8 N, BC 12 N, BD 5 N, CA 9 N, DE 6 N. **To find:** the resultant and its position from E.
+D Put A at (0, 0), B at (20, 0), C at (20, 20), D at (0, 20), E at (10, 0).
+Y With coordinates the direction of each line is easy: subtract the first point from the second.
+D EC goes 10 right and 20 up: cos = 10/22.36 = 0.447, sin = 0.894. DE goes 10 right and 20 down: the same numbers with the y-part negative. BD goes up-left at 45°. CA goes down-left at 45°.
+E ΣF_x = 7 + 8 × 0.447 - 5 × 0.707 - 9 × 0.707 + 6 × 0.447
+S ΣF_x = 7 + 3.58 - 3.54 - 6.36 + 2.68 = 3.36 N
+E ΣF_y = 8 × 0.894 + 12 + 5 × 0.707 - 9 × 0.707 - 6 × 0.894
+S ΣF_y = 7.16 + 12 + 3.54 - 6.36 - 5.37 = 10.96 N
+S R = √(3.36^2 + 10.96^2) = 11.46 N
+S tan θ = 10.96/3.36 = 3.26, so θ = 72.9° to AB
+E Moments about E: 12 × 10 + 5 sin 45° × 10 + 9 sin 45° × 10
+Y 7, 8 and 6 N pass through E. For BD, take the force at B on the line AB: only its vertical part has a moment. For CA, take the force at A: its vertical part acts down, 10 cm to the left of E, so it also turns anticlockwise.
+S ΣM_E = 120 + 35.4 + 63.6 = 219 N cm
+S d = 219/11.46 = 19.1 cm from E
+T Slide a slanting force along its own line to a point that is level with the moment centre. Then only its vertical part gives a moment. This uses transmissibility and Varignon together, and saves a lot of geometry.
+
+#b-beamd22
+N Span = 6 m, hinge at A, roller at B on a 30° plane. 10 kN at 2 m, 20 kN at 4 m. **To find:** the reactions.
+D FBD: H_A and V_A at A, R_B at right angles to the 30° plane, so at 30° to the vertical and leaning left.
+Y The roller cannot resist movement along its plane. So its reaction is only at right angles to the plane.
+E ΣM_A = 0: R_B cos 30° × 6 = 10 × 2 + 20 × 4
+Y The horizontal part of R_B passes along the beam through A, so only the vertical part has a moment.
+S R_B cos 30° = 100/6 = 16.67, so R_B = 16.67/0.866 = 19.25 kN
+E ΣF_y = 0: V_A = 30 - 16.67
+S V_A = 13.33 kN
+E ΣF_x = 0: H_A = R_B sin 30°
+Y There is no horizontal load, but the tilted roller pushes the beam to the left. The hinge must hold it.
+S H_A = 9.62 kN, to the right
+S R_A = √(13.33^2 + 9.62^2) = 16.44 kN
+S tan θ = 13.33/9.62 = 1.386, so θ = 54.2° to the horizontal
+T Many students write H_A = 0 because all loads are vertical. With a sloping roller that is wrong.
+
+#b-pard22
+N AB = 0.6 m. 15 N up at A, 50 N down at 0.2 m, 10 N up at 0.35 m, 20 N down at B. **To find:** the force and couple at A, and at B.
+D To reduce a system to a point means: one force R at that point and one moment that makes up for moving the forces there.
+Y When a force is moved sideways to a new point, its push stays the same, but its turning effect is lost. The couple gives it back.
+E R = ΣF = 15 - 50 + 10 - 20, up positive
+S R = -45 N, so 45 N downwards. It is the same at A and at B.
+E ΣM_A = -50 × 0.2 + 10 × 0.35 - 20 × 0.6, anticlockwise positive
+S ΣM_A = -10 + 3.5 - 12 = -18.5 N m, clockwise
+E ΣM_B = -15 × 0.6 + 50 × 0.4 - 10 × 0.25
+Y About B the forces are on the left side. An upward force on the left turns clockwise (minus), and a downward force on the left turns anticlockwise (plus). Distances from B: 0.6, 0.4 and 0.25 m.
+S ΣM_B = -9 + 20 - 2.5 = 8.5 N m, anticlockwise
+S Check: ΣM_B = ΣM_A + 45 × 0.6 = -18.5 + 27 = 8.5 N m. Correct.
+S As a single force: 45 N down at 18.5/45 = 0.411 m from A.
+T The force is the same at every point. Only the moment changes. Use the check line above, because it finds a sign mistake at once.
+
+#b-wedd23
+N W = 1000 N, wedge angle 15°, µ = 0.3 at all surfaces. **To find:** the least horizontal force P that raises the block.
+D tan φ = 0.3, so φ = 16.7°.
+Y Friction and normal together make one reaction at φ to the normal. With this, every body has only three forces.
+D FBD of the block (moves up): 1000 N down, wall reaction R_1 at 16.7° to the horizontal, leaning down, and wedge reaction R_2 at 15 + 16.7 = 31.7° to the vertical, pushing up.
+E Block, ΣF_x = 0: R_1 cos 16.7° = R_2 sin 31.7°
+S R_1 = 0.5255/0.9578 × R_2 = 0.5486R_2
+E Block, ΣF_y = 0: R_2 cos 31.7° = 1000 + R_1 sin 16.7°
+Y R_1 has a small downward part, because the wall friction works against the rising block.
+S 0.8508R_2 - 0.1576R_2 = 1000, so R_2 = 1000/0.6932 = 1442.6 N
+S R_1 = 0.5486 × 1442.6 = 791.4 N
+D FBD of the wedge (moves in): P horizontal, R_2 reversed, floor normal N up, floor friction 0.3N against the motion.
+E Wedge, ΣF_y = 0: N = R_2 cos 31.7°
+S N = 1442.6 × 0.8508 = 1227.4 N
+E Wedge, ΣF_x = 0: P = R_2 sin 31.7° + 0.3N
+Y P must push against the horizontal part of the block's force and also the floor friction.
+S P = 758 + 368.2 = 1126.3 N
+T Three pictures, four equations. The order never changes: block x, block y, wedge y, wedge x. Learn this order and any wedge sum becomes a fill-in exercise.
+
+#b-beamd23
+N Span = 8.5 m, hinge at A, roller at B on a 30° plane. 10 N down at 2 m, 15 N down at 5 m, 18 N at 6 m, down to the left at 60° to the beam. **To find:** the reactions.
+D FBD: H_A and V_A at A. R_B at 30° to the vertical, leaning left. Loads as given.
+D Split the 18 N: 18 sin 60° = 15.59 N down, 18 cos 60° = 9 N left. Split R_B: R_B cos 30° up, R_B sin 30° left.
+Y Horizontal parts lie along the beam. They give no moment about A, but they matter in ΣF_x.
+E ΣM_A = 0: R_B cos 30° × 8.5 = 10 × 2 + 15 × 5 + 15.59 × 6
+Y At the hinge there are two unknowns. Taking moments there removes both.
+S R_B cos 30° = 188.5/8.5 = 22.18
+S R_B = 22.18/0.866 = 25.61 N
+E ΣF_y = 0: V_A = 10 + 15 + 15.59 - 22.18
+S V_A = 18.41 N
+E ΣF_x = 0: H_A = 9 + R_B sin 30°
+Y Both horizontal forces point to the left, so the hinge must push to the right with their sum.
+S H_A = 9 + 12.81 = 21.81 N
+S R_A = √(18.41^2 + 21.81^2) = 28.54 N
+S tan θ = 18.41/21.81 = 0.844, so θ = 40.2° to the horizontal
+T For 14 marks draw the FBD twice: once with the real forces and once with all parts split. Then write the three equations with their names. By the KTU pattern (4 for the sketch, 4 for the equations) that is up to 8 marks before any calculation.
+
+#b-wedn23
+N Body 2000 kg, two 10° wedges, µ = 0.2 at all surfaces. **To find:** the force P on each wedge.
+D W = 2000 × 9.81 = 19620 N. tan φ = 0.2, so φ = 11.31°.
+Y Mass is given in kg, so change it to newtons first.
+D FBD of the body: W down, and two equal reactions R, each at 10 + 11.31 = 21.31° to the vertical.
+Y The wedges go in from both sides in the same way. So by symmetry each carries half of the load.
+E Body, ΣF_y = 0: 2R cos 21.31° = 19620
+S R = 9810/0.9316 = 10530 N
+D FBD of one wedge: R reversed, floor normal N up, floor friction 0.2N against the motion, P inwards.
+E Wedge, ΣF_y = 0: N = R cos 21.31°
+S N = 9810 N, half of the weight
+E Wedge, ΣF_x = 0: P = R sin 21.31° + 0.2N
+Y The horizontal part of R tries to push the wedge out. The floor friction also acts against the motion.
+S P = 3826.7 + 1962 = 5788.7 N
+S P is about 5.79 kN on each wedge.
+T Check with P = (W/2) [tan(α + φ) + µ] = 9810 × (0.39 + 0.2) = 5788 N. A force of 5.79 kN on each side lifts 19.62 kN. This is the use of a wedge.
+
+#b-ladn23
+N Ladder 5 m, 260 N, at 30° to the wall. Man 780 N at 1.64 m from the foot. µ is the same at both ends. Slipping is about to start. **To find:** µ and all the reactions.
+D Angle with the floor = 60°. FBD: N_A and µN_A at the floor, N_B and µN_B at the wall, 260 N at 2.5 m, 780 N at 1.64 m.
+E ΣF_x = 0: N_B = µN_A
+E ΣF_y = 0: N_A + µN_B = 260 + 780 = 1040
+S N_A (1 + µ^2) = 1040, so N_A = 1040/(1 + µ^2) and N_B = 1040µ/(1 + µ^2)
+Y µ is unknown, so write both normals in terms of µ. Then the moment equation will have only µ.
+E ΣM_A = 0: N_B × 5 sin 60° + µN_B × 5 cos 60° = 260 × 2.5 cos 60° + 780 × 1.64 cos 60°
+S Right side = 325 + 639.6 = 964.6 N m
+S Left side = N_B (4.33 + 2.5µ)
+S 1040µ (4.33 + 2.5µ) = 964.6 (1 + µ^2)
+S 2600µ^2 + 4503.2µ = 964.6 + 964.6µ^2, so 1635.4µ^2 + 4503.2µ - 964.6 = 0
+Y It is a quadratic in µ. Only the positive root has a meaning.
+S µ = 0.2
+S N_A = 1040/1.04 = 1000 N and N_B = 0.2 × 1000 = 200 N
+S Friction: floor 0.2 × 1000 = 200 N, wall 0.2 × 200 = 40 N
+T When µ is the unknown, a quadratic comes. The value is nearly always a clean number like 0.2, 0.25 or 0.3. Put your answer back in the equation to check it.
+
+#b-bar45
+N Two equal blocks A (at the wall) and B (on the floor), joined by a light bar at 45°. Same µ everywhere, sliding is about to start. **To find:** µ.
+D Let each block weigh W and let the bar carry a push S.
+Y A light bar with pins at its ends is a two-force body. So its force is along the bar.
+D Motion: A tends to slide down, B tends to slide away from the wall. So friction on A is up, and friction on B is towards the wall.
+D FBD of A: W down, S up along the bar and towards the wall, N_1 from the wall, µN_1 up.
+E Block A, ΣF_x = 0: N_1 = S cos 45°
+E Block A, ΣF_y = 0: S sin 45° + µN_1 = W
+S Let k = S cos 45° = S sin 45°. Then N_1 = k and k (1 + µ) = W
+Y At 45° both parts of S are equal. Using one letter k for both keeps the working short.
+D FBD of B: W down, S down along the bar and away from the wall, N_2 up, µN_2 towards the wall.
+E Block B, ΣF_y = 0: N_2 = W + k
+E Block B, ΣF_x = 0: µN_2 = k
+S µ (W + k) = k
+S Put W = k (1 + µ): µ (k + kµ + k) = k, so µ (2 + µ) = 1
+S µ^2 + 2µ - 1 = 0
+S µ = -1 + √2 = 0.414
+Y The second root is negative, and µ cannot be negative.
+T If no weight is given, it will cancel. Do not search for it. Write four equations for the two blocks and remove S and W. The answer 0.414 is also tan 22.5°, which is a nice check.
+
+#b-bar6
+N Light bar 6 m on two smooth planes, 30° at A (left) and 45° at B (right). P at 2 m from A, down to the right at 60° to the vertical. 100 N down at 4.5 m. The bar is horizontal. **To find:** P, R_A and R_B.
+D Smooth planes push at right angles. So R_A is at 30° to the vertical, leaning right, and R_B is at 45° to the vertical, leaning left.
+Y Each normal is tilted from the vertical by the angle of its own plane.
+D Parts of P: vertical P cos 60° = 0.5P down, horizontal P sin 60° = 0.866P right.
+E ΣM_A = 0: R_B cos 45° × 6 = 0.5P × 2 + 100 × 4.5
+Y R_A passes through A. The horizontal parts act along the bar, so they have no moment.
+S Let y = R_B cos 45° = 0.7071R_B. Then 6y = P + 450, so P = 6y - 450
+E ΣF_x = 0: R_A sin 30° + 0.866P = R_B sin 45°
+S 0.5R_A + 0.866P = y, so R_A = 2y - 1.732P
+Y sin 45° = cos 45°, so the same y comes in both directions. One letter does two jobs.
+E ΣF_y = 0: R_A cos 30° + y = 0.5P + 100
+S Put R_A: 1.732y - 1.5P + y = 0.5P + 100, so 2.732y - 2P = 100
+S Put P = 6y - 450: 2.732y - 12y + 900 = 100, so 9.268y = 800 and y = 86.32
+S P = 6 × 86.32 - 450 = 67.9 N
+S R_B = 86.32/0.7071 = 122.1 N
+S R_A = 2 × 86.32 - 1.732 × 67.9 = 55 N
+T Three unknowns need three equations: ΣM, ΣF_x and ΣF_y. Write all three before you start to solve. Even if the algebra goes wrong, the FBD and the three equations can bring up to 8 of the 14 marks.
+
+#b-blk500
+N Lower block 500 N, upper block 1000 N, joined by a cord. µ = 0.4 for both. **To find:** the angle θ at which they start to slide, and the tension T.
+D Both blocks are about to slide down. So friction on both acts up the plane and is at its limit.
+D FBD of the lower block: 500 N down, N_1 at right angles to the plane, 0.4N_1 up the plane, T up the plane.
+E Lower block: N_1 = 500 cos θ and T + 0.4 × 500 cos θ = 500 sin θ
+Y Along the plane the weight part W sin θ pulls down, and friction and T hold it.
+D FBD of the upper block: 1000 N down, N_2, 0.4N_2 up the plane, T down the plane.
+E Upper block: N_2 = 1000 cos θ and 0.4 × 1000 cos θ = 1000 sin θ + T
+Y The cord pulls the upper block down the slope with the same T.
+S Add the two equations: 0.4 × 1500 cos θ = 1500 sin θ
+Y Adding removes T, because it is + in one equation and - in the other.
+S tan θ = 0.4, so θ = 21.8°
+S T = 500 sin 21.8° - 200 cos 21.8° = 185.7 - 185.7 = 0
+S The cord carries no tension. Each block would start to slide by itself at the same angle.
+T If µ is the same for both blocks, tan θ = µ and T = 0. If the two values of µ are different, use the same two equations: tan θ = (µ_1W_1 + µ_2W_2)/(W_1 + W_2), and T will not be zero.
+
+#b-ladm24
+N Ladder 5 m, 250 N. µ = 0.3 at the floor, 0.2 at the wall. Man 900 N, 2 m from the top. **To find:** the angle θ with the floor and all the reactions.
+D The man is 5 - 2 = 3 m from the foot.
+Y All distances are measured from the foot A, because the moments will be taken there.
+D FBD. Floor A: N_A up, F_A = 0.3N_A towards the wall. Wall B: N_B away from the wall, F_B = 0.2N_B up. 250 N at 2.5 m, 900 N at 3 m.
+E ΣF_x = 0: N_B = 0.3N_A
+E ΣF_y = 0: N_A + 0.2N_B = 250 + 900 = 1150
+Y "Just holds" means that slipping is about to start. So we may use F = µN at both ends.
+S N_A (1 + 0.06) = 1150, so N_A = 1084.9 N
+S N_B = 0.3 × 1084.9 = 325.5 N
+S F_A = 325.5 N and F_B = 0.2 × 325.5 = 65.1 N
+E ΣM_A = 0: N_B × 5 sin θ + F_B × 5 cos θ = 250 × 2.5 cos θ + 900 × 3 cos θ
+S Divide by cos θ: 1627.4 tan θ + 325.5 = 625 + 2700 = 3325
+Y sin θ/cos θ = tan θ. So there is only one unknown, and it comes in one step.
+S tan θ = 2999.5/1627.4 = 1.843, so θ = 61.5°
+T List all four reactions and the angle in the final answer. The question asks for "the reactions", so friction at both ends is also part of the answer.
+
+#b-beam11
+N Span = 11 m, hinge at A, roller at B. 10 kN at 2 m, 20 kN at 5 m, 15 kN at 7 m acting down to the left at 30° to the beam. **To find:** the reactions.
+D FBD: H_A and V_A at the hinge, R_B straight up at the roller.
+Y The roller is on a level base, so R_B is vertical. The hinge can push in any direction, so it needs two parts.
+D Split the 15 kN: 15 sin 30° = 7.5 kN down, 15 cos 30° = 12.99 kN left.
+E ΣM_A = 0: R_B × 11 = 10 × 2 + 20 × 5 + 7.5 × 7
+Y About A, the unknowns H_A and V_A have zero distance. So the only unknown is R_B. The 12.99 kN acts along the beam, so it also has no moment.
+S R_B = (20 + 100 + 52.5)/11 = 172.5/11 = 15.68 kN
+E ΣF_y = 0: V_A + R_B = 10 + 20 + 7.5
+S V_A = 37.5 - 15.68 = 21.82 kN
+E ΣF_x = 0: H_A = 12.99 kN
+Y The load pushes the beam to the left. So the hinge pushes back to the right.
+E R_A = √(H_A^2 + V_A^2), tan θ = V_A/H_A
+S R_A = √(12.99^2 + 21.82^2) = 25.39 kN
+S tan θ = 21.82/12.99 = 1.68, so θ = 59.2° to the horizontal
+S Check, moments about B: 21.82 × 11 = 240 and 10 × 9 + 20 × 6 + 7.5 × 4 = 240. Correct.
+T This is from KTU's own model paper, so learn it as the standard form. The syllabus splits 14 marks like this: sketch 4, equations 4, solving 6.
+
+#b-ab500
+N A = 500 N, B = 1000 N. The face of B is at 60° to the horizontal. µ = 0.25 at the floor, 0.3 at the wall, 0.2 between the blocks. **To find:** the force P on B that keeps the system in equilibrium.
+D Think about the motion first. Without P, block A slides down and pushes B to the right. P stops this. For the least P, the blocks are just about to move this way.
+Y Friction always helps to hold the system here. So on A it acts up at the wall and up along the face. On B at the floor it acts to the left, the same way as P.
+D FBD of A: 500 N down, N_2 from the wall, 0.3N_2 up, N_1 at right angles to the 60° face, 0.2N_1 up along the face.
+D Parts of N_1: horizontal N_1 sin 60° = 0.866N_1, vertical N_1 cos 60° = 0.5N_1. Parts of 0.2N_1: horizontal 0.2N_1 cos 60° = 0.1N_1, vertical 0.2N_1 sin 60° = 0.173N_1.
+Y The face is at 60° to the horizontal, so its normal is at 60° to the vertical.
+E Block A, ΣF_x = 0: N_2 = 0.866N_1 - 0.1N_1
+S N_2 = 0.766N_1
+E Block A, ΣF_y = 0: 0.3N_2 + 0.5N_1 + 0.173N_1 = 500
+S 0.230N_1 + 0.673N_1 = 500, so N_1 = 553.7 N
+S N_2 = 0.766 × 553.7 = 424.2 N
+D FBD of B: 1000 N down, N_1 and 0.2N_1 reversed, N_3 up from the floor, 0.25N_3 to the left, P to the left.
+E Block B, ΣF_y = 0: N_3 = 1000 + 0.673N_1
+S N_3 = 1000 + 372.8 = 1372.8 N
+E Block B, ΣF_x = 0: P + 0.25N_3 = 0.766N_1
+S P = 424.2 - 343.2 = 81 N
+T Everything depends on the direction of friction. Write the sentence "A tends to move down, B tends to move to the right" before the FBD. It has come from the model paper into a real exam, so practise it fully once.
+
+#b-ladd24
+N Ladder 13 m, 25 N. Foot 5 m from a smooth wall. µ = 0.3 at the floor. **To find:** the friction at the floor, and to show that the ladder does not slip.
+D Height of the top = √(13^2 - 5^2) = √144 = 12 m.
+Y 5, 12, 13 is a right triangle. The distances for the moments come from it, so the angle is not needed.
+D FBD: at the wall only N_B (smooth). At the floor N_A up and F_A towards the wall. 25 N at the middle, 2.5 m from A horizontally.
+E ΣF_y = 0: N_A = 25 N
+Y A smooth wall gives no vertical force. So the floor carries the full weight.
+E ΣM_A = 0: N_B × 12 = 25 × 2.5
+S N_B = 62.5/12 = 5.21 N
+E ΣF_x = 0: F_A = N_B
+S F_A = 5.21 N. This is the friction that is needed.
+E Greatest friction available: µN_A
+S 0.3 × 25 = 7.5 N
+S 5.21 N is less than 7.5 N. So the floor can give the needed friction and the ladder stays in equilibrium.
+T Do not write F_A = µN_A here. The ladder is not about to slip, so friction is only as big as it needs to be. Find the needed friction from equilibrium, find the limit from µN, and compare.
+
+#b-unlike
+N Two unlike parallel forces, 450 mm apart. Resultant = 900 N, 200 mm from the greater force. **To find:** the forces P and Q.
+D Let P be the greater force. The forces are unlike, so they act in opposite directions, and the resultant acts in the direction of P.
+E P - Q = 900
+D The resultant of unlike forces is outside the two forces, on the side of the greater one. So it is 200 mm from P and 200 + 450 = 650 mm from Q.
+Y Between two like forces the resultant lies in between. For unlike forces it lies outside. Remember this picture.
+E Moments about the line of P: 900 × 200 = Q × 450
+Y P has no moment about its own line. By Varignon the moment of R is equal to the moment of Q.
+S Q = 180000/450 = 400 N
+S P = 900 + 400 = 1300 N
+S Check about Q: 1300 × 450 = 585000 and 900 × 650 = 585000. Correct.
+T Like forces: add, and R is between them. Unlike forces: subtract, and R is outside, near the bigger one.
+
+#b-beamtypes
+T Six marks means six neat sketches with one line under each. Add one real example for each type. Finish with the line on determinate and indeterminate beams.
+L **Beam.** A beam is a structural member that carries loads at right angles to its length. It is named by its supports.
+L **Simply supported beam.** Supports at both ends, free to turn. It has a hinge and a roller, so 3 reactions. Example: a plank bridge.
+L **Cantilever.** Fixed at one end and free at the other. Reactions H, V and M, all at the fixed end. Examples: a balcony, a street light arm.
+L **Overhanging beam.** One or both ends go past the supports. It has the same reactions as a simply supported beam, but a load on the overhang can lift the far support.
+L **Fixed beam.** Both ends are built in. There are 6 reactions, three at each end. It bends less than a simply supported beam.
+L **Propped cantilever.** A cantilever with a support under the free end or near it. There are 4 reactions.
+L **Continuous beam.** It runs over more than two supports. Example: a railway bridge with many piers.
+L **Determinate and indeterminate.** In a plane there are only three equations of equilibrium. Beams with three reactions are statically determinate and can be solved now. Fixed, propped and continuous beams have more reactions, so they are statically indeterminate and need extra equations from bending.
+L **Types of loads you can add if you have time.** Point load, uniformly distributed load, uniformly varying load and couple.
+
+#b-beamm25
+N Span = 6 m. 1000 N at 3 m and 400 N at 4.5 m from A. **To find:** R_A and R_B.
+D FBD: R_A up at A, R_B up at B, two loads down.
+Y Both supports are simple and all loads are vertical. So there is no horizontal reaction.
+E ΣM_A = 0: R_B × 6 = 1000 × 3 + 400 × 4.5
+Y R_A passes through A, so it has no moment there. One equation gives R_B.
+S R_B = (3000 + 1800)/6 = 4800/6 = 800 N
+E ΣF_y = 0: R_A + R_B = 1000 + 400
+Y Nothing moves up or down, so the upward forces are equal to the downward forces.
+S R_A = 1400 - 800 = 600 N
+S Check, moments about B: 600 × 6 = 3600 and 1000 × 3 + 400 × 1.5 = 3600. Correct.
+T Eight marks for a very easy sum. Do not lose them by hurry: figure, FBD, names of the equations, units, and the check about B.
+
+#b-pard25
+N AB = 1.2 m. 15 N up at A, 60 N down at 0.4 m, 10 N up at 0.7 m, 25 N down at B. **To find:** (i) a single force, (ii) force and moment at A, (iii) force and moment at B.
+E R = ΣF = 15 - 60 + 10 - 25, up positive
+Y The size of the resultant does not depend on the point. So find it once and use it in all three parts.
+S R = -60 N, so 60 N downwards
+E ΣM_A = -60 × 0.4 + 10 × 0.7 - 25 × 1.2, anticlockwise positive
+S ΣM_A = -24 + 7 - 30 = -47 N m, clockwise
+E (i) Single force: x = ΣM_A/R
+Y The single force must give the same moment about A as the whole system.
+S x = 47/60 = 0.783 m from A
+S (ii) At A: 60 N down together with a couple of 47 N m clockwise
+E (iii) ΣM_B = -15 × 1.2 + 60 × 0.8 - 10 × 0.5
+Y Distances are now measured from B: 1.2, 0.8 and 0.5 m. The 25 N force acts at B, so it has no moment.
+S ΣM_B = -18 + 48 - 5 = 25 N m, anticlockwise
+S Check: -47 + 60 × 1.2 = -47 + 72 = 25 N m. Correct.
+T Draw three small sketches of the bar at the end, one for each part. Each sketch shows the force and a curved arrow for the couple. Examiners like this answer, because it is clear at one look.
+
+#b-beamd25
+N Span = 6 m. 10 kN at 2 m, 20 kN at 4 m and a clockwise couple of 40 kN m at 4 m. **To find:** R_A and R_B.
+D FBD: R_A up, R_B up, 10 kN and 20 kN down, and a curved arrow of 40 kN m clockwise.
+E ΣM_A = 0: R_B × 6 = 10 × 2 + 20 × 4 + 40
+Y The loads turn the beam clockwise about A. The couple is also clockwise, so it is added on the same side. A couple is not multiplied by any distance.
+S R_B = 140/6 = 23.33 kN
+E ΣF_y = 0: R_A + R_B = 30
+Y A couple has no net force. So it does not come in this equation.
+S R_A = 30 - 23.33 = 6.67 kN
+S Check about B: 6.67 × 6 + 40 = 80 and 10 × 4 + 20 × 2 = 80. Correct.
+T The place of the couple on the beam does not matter for the reactions. 40 kN m at 4 m or at 1 m gives the same answer.
+
+#b-ladd25
+N Ladder 6 m, 18 N, at 60° to the floor. µ = 0.35 at the floor, 0.25 at the wall. Man 250 N. **To find:** how far he can climb.
+D FBD. Floor A: N_A up, 0.35N_A towards the wall. Wall B: N_B away from the wall, 0.25N_B up. 18 N at 3 m, 250 N at x m from the foot.
+Y He can climb until the ladder is just about to slip. At that point friction is at its limit at both ends.
+E ΣF_x = 0: N_B = 0.35N_A
+E ΣF_y = 0: N_A + 0.25N_B = 18 + 250 = 268
+S N_A (1 + 0.0875) = 268, so N_A = 246.4 N
+S N_B = 0.35 × 246.4 = 86.25 N
+E ΣM_A = 0: N_B × 6 sin 60° + 0.25N_B × 6 cos 60° = 18 × 3 cos 60° + 250 × x cos 60°
+Y Both reactions at the floor pass through A. So the only unknown is x.
+S Left side = 86.25 × 5.196 + 21.56 × 3 = 448.2 + 64.7 = 512.9 N m
+S Right side = 27 + 125x
+S x = 485.9/125 = 3.89 m along the ladder
+T Always say "along the ladder from the foot". If you want the height, it is 3.89 sin 60° = 3.37 m. Mention only what is asked.
+
+#b-repose4
+T Two definitions, two figures, two equations, one division. For 7 marks also add one use, such as a heap of sand or measuring µ in the lab.
+L **Angle of friction.** A block on a horizontal rough floor is pulled until it is just about to slide. The floor gives the normal reaction N and limiting friction F. Their resultant R makes the angle φ with N. This is the angle of friction. From the triangle, tan φ = F/N. Since F/N = µ, we get µ = tan φ.
+L **Angle of repose.** A block rests on a plane that is slowly made steeper. The greatest angle at which the block still stays at rest without any help is the angle of repose α.
+L **Proof.** At this angle the block is in limiting equilibrium. Forces: W vertically down, N at right angles to the plane, F up the plane. Resolve W along the plane: W sin α. Resolve it at right angles: W cos α. For equilibrium F = W sin α and N = W cos α. Divide: F/N = tan α. Also F/N = µ = tan φ. So tan α = tan φ, and α = φ.
+L **What we learn.** The angle does not depend on the weight. If the plane is less steep than φ, the block never slides by itself. If it is steeper, the block slides unless something holds it.
+L **Uses.** Slope of sand heaps and road banks, design of hoppers and slides, and an easy way to find µ in the lab: µ = tan α.
+
+#b-ladd21
+N Ladder 4 m, 300 N. Foot 1.5 m from a smooth wall. µ = 0.25 at the floor. **To find:** the friction at the floor, and to show that the ladder is in equilibrium.
+D Height of the top = √(4^2 - 1.5^2) = √13.75 = 3.708 m.
+Y The lengths give the distances directly. No angle is needed.
+D FBD: N_B at the wall (horizontal only, because it is smooth), N_A up and F_A towards the wall at the floor, 300 N at the middle, 0.75 m from A horizontally.
+E ΣF_y = 0: N_A = 300 N
+E ΣM_A = 0: N_B × 3.708 = 300 × 0.75
+Y Both floor reactions pass through A, so N_B comes out directly.
+S N_B = 225/3.708 = 60.7 N
+E ΣF_x = 0: F_A = N_B
+S Friction needed = 60.7 N
+E Friction available = µN_A
+S 0.25 × 300 = 75 N
+S 60.7 N is less than 75 N. The floor can give the friction that is needed, so the ladder does not slip.
+T "Show that it is in equilibrium" always means: friction needed is less than friction available. Write both numbers side by side and then the sentence.
+
+#b-blkP
+N A = 6 kN on a 50° incline. B = 3.5 kN on the level top. Wire over a smooth pulley. µ = 0.2. P on B at 25° above the horizontal. **To find:** the least P that moves the blocks.
+D P pulls B away from the pulley, so A is pulled up the incline. Friction acts down the incline on A, and against P on B.
+Y Fix the direction of motion first. Friction is opposite to it on both blocks.
+D FBD of A: 6 kN down, N_A, T up the plane, 0.2N_A down the plane.
+E Block A, at right angles to the plane: N_A = 6 cos 50°
+S N_A = 3.857 kN
+E Block A, along the plane: T = 6 sin 50° + 0.2N_A
+S T = 4.596 + 0.771 = 5.368 kN
+Y A has only one unknown force left, T. So we solve A first and use T in B.
+D FBD of B: 3.5 kN down, N_B up, T towards the pulley, 0.2N_B towards the pulley, P away from it at 25° upwards.
+E Block B, ΣF_y = 0: N_B = 3.5 - P sin 25°
+Y P lifts B a little, so N_B is less than its weight.
+E Block B, ΣF_x = 0: P cos 25° = T + 0.2N_B
+S 0.9063P = 5.368 + 0.2 (3.5 - 0.4226P)
+S 0.9063P + 0.0845P = 5.368 + 0.7
+S P = 6.068/0.9908 = 6.12 kN
+S Check: N_B = 3.5 - 6.12 × 0.4226 = 0.91 kN. It is positive, so B stays on the floor.
+T When N contains P, keep P as a letter till the end and bring all P terms to one side. Then check that N is positive. If it is negative, the block would lift off.
+
+#b-beamm26
+N Span = 6 m, hinge at A, roller at B. 4 kN at 1 m, 30°, down to the right. 6 kN at 2.5 m, 45°, down to the left. 8 kN at 4.5 m, 60°, down to the right. **To find:** the reactions.
+D Split each load into a part across the beam (sin) and a part along the beam (cos).
+G Load | Down (kN) | Along the beam (kN) ;; 4 kN at 30° | 2 | 3.464 right ;; 6 kN at 45° | 4.243 | 4.243 left ;; 8 kN at 60° | 6.928 | 4 right
+Y The angles are with the beam. So the part along the beam takes cos and the part across takes sin.
+D FBD: H_A and V_A at the hinge, R_B vertical at the roller, and all the parts from the table.
+E ΣM_A = 0: R_B × 6 = 2 × 1 + 4.243 × 2.5 + 6.928 × 4.5
+Y Parts along the beam pass through A, so only the downward parts have a moment.
+S R_B = (2 + 10.61 + 31.18)/6 = 43.78/6 = 7.297 kN
+E ΣF_y = 0: V_A = 2 + 4.243 + 6.928 - 7.297
+S V_A = 5.87 kN, up
+E ΣF_x = 0: H_A = 3.464 - 4.243 + 4
+S H_A = 3.22 kN, to the left
+Y The loads together push the beam 3.22 kN to the right. So the hinge must pull it to the left.
+S R_A = √(5.87^2 + 3.22^2) = 6.7 kN
+S tan θ = 5.87/3.22 = 1.823, so θ = 61.3° to the horizontal, up and to the left
+T With three slanting loads make a table like the one above. It keeps the signs clean and the examiner can see your method at one look.
+
+#b-ladm26
+N Ladder 25 m, weight W, at 45°. µ = 0.25 at the wall, 0.3 at the floor. Man = 0.6W. **To find:** the place of the man when the ladder slips.
+D FBD. Floor A: N_A up, 0.3N_A towards the wall. Wall B: N_B away from the wall, 0.25N_B up. W at 12.5 m, 0.6W at x m from the foot.
+E ΣF_x = 0: N_B = 0.3N_A
+E ΣF_y = 0: N_A + 0.25N_B = W + 0.6W = 1.6W
+S N_A (1 + 0.075) = 1.6W, so N_A = 1.488W
+S N_B = 0.3 × 1.488W = 0.4465W
+Y Keep W as a letter. Every term in the moment equation has W, so it cancels.
+E ΣM_A = 0: N_B × 25 sin 45° + 0.25N_B × 25 cos 45° = W × 12.5 cos 45° + 0.6W × x cos 45°
+Y At 45°, sin and cos are equal. So they cancel in all four terms.
+S 0.4465 × 25 + 0.1116 × 25 = 12.5 + 0.6x
+S 11.163 + 2.791 = 12.5 + 0.6x
+S x = 1.454/0.6 = 2.42 m from the foot
+S The man can climb only about 10% of the length, because the angle is low and µ is small.
+T A low angle is dangerous. If your x comes out negative, it means the ladder slips even without the man. Here it is a small positive number, so it is possible.
+
+#b-sq2
+N Square of side 2 m. AB 10 N, BC 20 N, CD 80 N, DA 50 N, AC 50√2 N, DB 20√2 N. **To find:** show that it is a couple, and find its moment.
+D A bottom left, B bottom right, C top right, D top left. AB right, BC up, CD left, DA down, AC up-right, DB down-right.
+D Split the diagonals: 50√2 × cos 45° = 50, so AC gives 50 right and 50 up. 20√2 × cos 45° = 20, so DB gives 20 right and 20 down.
+Y To prove a couple you need two things: the total force is zero and the total moment is not zero.
+E ΣF_x = 10 - 80 + 50 + 20
+S ΣF_x = 0
+E ΣF_y = 20 - 50 + 50 - 20
+S ΣF_y = 0. So the resultant force is zero.
+E Moments about A: BC gives 20 × 2 = 40. CD gives 80 × 2 = 160. DB gives 20 × 2 = 40 in the clockwise sense.
+Y AB, DA and AC pass through A. For DB, take the force at D: its down part passes through A, and its right part is 2 m above A, so it turns clockwise.
+S ΣM_A = 40 + 160 - 40 = 160 N m, anticlockwise
+S The force is zero and the moment is 160 N m. So the system is a couple.
+T Write the last line as a sentence. "Resultant force is zero but resultant moment is not zero, hence the system reduces to a couple." The question says "show", so this sentence carries a mark.

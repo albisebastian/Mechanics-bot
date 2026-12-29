@@ -1,0 +1,999 @@
+? 1 | trans
+Q A force on a rigid body can be moved along its own line of action without changing its external effect. This is the principle of
+* transmissibility
+- superposition
+- moments
+- virtual work
+W The word to catch is "along its own line of action". Superposition is about adding or removing a balanced set of forces.
+
+? 1 | trans
+Q The principle of transmissibility is **not** valid for finding
+* internal forces in a body
+- the motion of a rigid body
+- support reactions
+- the resultant force
+W Moving a push from one end of a bar to a pull at the other end changes compression into tension. The outside effect is the same, but the inside effect is not.
+
+? 1 | plaw
+Q Two forces of 3 N and 4 N act at right angles. Their resultant is
+* 5 N
+- 7 N
+- 1 N
+- 12 N
+W With θ = 90°, cos θ = 0. So R = √(3^2 + 4^2) = 5 N. 7 N is only possible when they act in the same direction.
+
+? 1 | plaw
+Q Two equal forces P act with an angle of 120° between them. Their resultant is
+* P
+- 2P
+- P√3
+- zero
+W R^2 = P^2 + P^2 + 2P^2 cos 120° = 2P^2 - P^2 = P^2. So R = P. Learn this one, it comes often.
+
+? 1 | plaw
+Q The greatest and least resultants of two forces are 17 N and 3 N. The forces are
+* 10 N and 7 N
+- 14 N and 3 N
+- 12 N and 5 N
+- 17 N and 3 N
+W P + Q = 17 and P - Q = 3. Add them: 2P = 20, so P = 10 N and Q = 7 N.
+
+? 1 | varig
+Q Varignon's theorem connects
+* the moment of the resultant and the moments of its parts
+- force and acceleration
+- friction and normal reaction
+- three concurrent forces and their angles
+W Moment of the resultant about a point = sum of the moments of all the forces about the same point. The option with three forces and angles is Lami's theorem.
+
+? 1 | varig
+Q A 50 N force acts at a perpendicular distance of 0.4 m from O. Its moment about O is
+* 20 N m
+- 125 N m
+- 50.4 N m
+- 12.5 N m
+W Moment = force × perpendicular distance = 50 × 0.4 = 20 N m. Do not divide.
+
+? 1 | varig
+Q The moment of a force about a point on its own line of action is
+* zero
+- maximum
+- equal to the force
+- infinite
+W The perpendicular distance is zero, so the moment is zero. That is why we take moments about a point where unknown forces pass.
+
+? 1 | lami
+Q Lami's theorem can be used when a body is in equilibrium under
+* three concurrent coplanar forces
+- any number of forces
+- two parallel forces
+- three parallel forces
+W It needs exactly three forces that meet at one point. For more than three, use ΣF_x = 0 and ΣF_y = 0.
+
+? 1 | lami
+Q Three concurrent forces keep a ring in equilibrium. All angles between them are 120°. The forces are
+* all equal
+- in the ratio 1 : 2 : 3
+- all zero
+- in the ratio 3 : 4 : 5
+W Lami: P/sin 120° = Q/sin 120° = R/sin 120°. The sines are the same, so the forces are equal.
+
+? 1 | lami
+Q A 100 N weight hangs from two strings, each at 30° to the horizontal. The tension in each string is
+* 100 N
+- 50 N
+- 57.7 N
+- 86.6 N
+W ΣF_y = 0: 2T sin 30° = 100, so T = 100 N. The flatter the strings, the bigger the tension.
+
+? 1 | fbd
+Q In a free body diagram we show
+* the body alone, with all external forces on it
+- the body with its supports
+- only the unknown forces
+- the forces between its own particles
+W Free body means cut free. Supports are removed and replaced by their reactions. Internal forces are not shown.
+
+? 1 | fbd
+Q The reaction of a smooth surface on a body acts
+* perpendicular to the surface
+- along the surface
+- vertically, always
+- opposite to the weight, always
+W A smooth surface has no friction, so it cannot push along the surface. The reaction is vertical only if the surface is horizontal.
+
+? 1 | cyl
+Q Two smooth cylinders touch each other. The reaction between them acts
+* along the line joining their centres
+- vertically
+- horizontally
+- along the common tangent
+W The common tangent plane is smooth. So the reaction is perpendicular to it, and that line passes through both centres.
+
+? 1 | cyl
+Q Two cylinders of radius 100 mm lie in a channel 360 mm wide with vertical walls. The cosine of the angle the line of centres makes with the horizontal is
+* 0.8
+- 0.9
+- 0.6
+- 0.5
+W Horizontal gap between centres = 360 - 100 - 100 = 160 mm. Distance between centres = 200 mm. So cos θ = 160/200 = 0.8.
+
+? 1 | cyl
+Q Two smooth cylinders of 200 N and 300 N rest in a channel with vertical walls and a flat floor. The reaction from the floor is
+* 500 N
+- 300 N
+- 100 N
+- 250 N
+W Take both cylinders together. The wall reactions are horizontal, so only the floor carries the weight: 200 + 300 = 500 N.
+
+? 1 | res
+Q A 200 N force acts at 60° to the horizontal. Its horizontal part is
+* 100 N
+- 173.2 N
+- 200 N
+- 115.5 N
+W F_x = 200 cos 60° = 100 N. The 173.2 N answer is the vertical part, 200 sin 60°.
+
+? 1 | res
+Q For a system of forces, ΣF_x = -30 N and ΣF_y = 40 N. The resultant is
+* 50 N, up and to the left
+- 50 N, up and to the right
+- 10 N, upwards
+- 70 N, down and to the left
+W R = √(30^2 + 40^2) = 50 N. Minus x means left, and plus y means up.
+
+? 1 | res
+Q A force acts along a slope that goes 3 up for every 4 across. The sine of its angle with the horizontal is
+* 0.6
+- 0.8
+- 0.75
+- 1.33
+W The slant side is √(3^2 + 4^2) = 5. So sin θ = 3/5 = 0.6. The value 0.75 is tan θ.
+
+? 1 | equi
+Q The conditions for equilibrium of coplanar **concurrent** forces are
+* ΣF_x = 0 and ΣF_y = 0
+- ΣM = 0 only
+- ΣF_x = 0 only
+- ΣF_x = ΣF_y
+W All the forces pass through one point, so there is no turning effect. Two force equations are enough.
+
+? 1 | equi
+Q A body is in equilibrium under three non-parallel forces. The forces must
+* meet at one point
+- be equal
+- be at right angles
+- lie on one line
+W Take moments about the point where two of them meet. The third must also pass through it, or the body will turn.
+
+? 1 | equi
+Q Forces whose lines of action meet at one point and lie in one plane are called
+* coplanar concurrent forces
+- coplanar parallel forces
+- non-coplanar forces
+- collinear forces
+W Meet at one point = concurrent. Same plane = coplanar. Collinear means all on the same line.
+
+? 1 | sqr
+Q A system of forces has ΣF_x = 0, ΣF_y = 0, but ΣM is 20 N m. The system is equal to
+* a couple of 20 N m
+- a body in equilibrium
+- a single force of 20 N
+- two like parallel forces
+W No net force, but there is a turning effect. That is a couple.
+
+? 1 | sqr
+Q The resultant of a system is 25 N and the sum of moments about A is 100 N m. The perpendicular distance of the resultant from A is
+* 4 m
+- 0.25 m
+- 125 m
+- 75 m
+W d = ΣM/R = 100/25 = 4 m. This is Varignon's theorem used in reverse.
+
+? 1 | whl
+Q A wheel is pulled by a horizontal force to climb over a step. When it is just about to move, the reaction from the floor is
+* zero
+- equal to the weight
+- half the weight
+- equal to the pull
+W At that moment the wheel is lifting off and turns about the edge of the step. It has lost contact with the floor.
+
+? 2 | claw
+Q Limiting friction is proportional to
+* the normal reaction
+- the area of contact
+- the speed
+- the weight, always
+W F = µN. The contact area does not matter. N is equal to the weight only on a flat floor with no slanting pull.
+
+? 2 | claw
+Q The coefficient of friction is 0.577. The angle of friction is
+* 30°
+- 45°
+- 60°
+- 57.7°
+W tan φ = µ = 0.577, so φ = 30°.
+
+? 2 | claw
+Q The angle of repose is equal to
+* the angle of friction
+- twice the angle of friction
+- 90° minus the angle of friction
+- the coefficient of friction
+W At the point of sliding on a slope, tan α = F/N = µ = tan φ. So α = φ.
+
+? 2 | claw
+Q Compared with limiting static friction, kinetic friction is
+* slightly less
+- slightly more
+- exactly double
+- always zero
+W It takes more effort to start a heavy box than to keep it moving.
+
+? 2 | claw
+Q A block on a floor has limiting friction of 60 N. You push it with 40 N. The friction force is
+* 40 N
+- 60 N
+- 20 N
+- zero
+W The block does not move, so friction only balances your push. It reaches 60 N only at the point of sliding.
+
+? 2 | fblk
+Q A 100 N block rests on a floor with µ = 0.3. The horizontal force needed to just move it is
+* 30 N
+- 100 N
+- 333 N
+- 3 N
+W N = 100 N, so F = µN = 0.3 × 100 = 30 N.
+
+? 2 | fblk
+Q A block is pulled by a force P at an angle θ above the horizontal. The normal reaction is
+* W - P sin θ
+- W
+- W + P sin θ
+- W - P cos θ
+W The upward part of the pull lifts some of the weight, so N becomes less. That is why pulling is easier than pushing.
+
+? 2 | fblk
+Q A block slides **down** a rough inclined plane. Friction on the block acts
+* up the plane
+- down the plane
+- perpendicular to the plane
+- vertically upwards
+W Friction is always opposite to the sliding.
+
+? 2 | fblk
+Q A block of weight W rests on a plane inclined at θ. The normal reaction is
+* W cos θ
+- W sin θ
+- W tan θ
+- W
+W The part of the weight perpendicular to the plane is W cos θ. The part along the plane is W sin θ.
+
+? 2 | fblk
+Q The force parallel to a 30° plane that just pulls a 200 N block up (µ = 0.2) is about
+* 134.6 N
+- 100 N
+- 65.4 N
+- 173.2 N
+W P = W(sin θ + µ cos θ) = 200(0.5 + 0.2 × 0.866) = 134.6 N. The value 65.4 N is the force that just stops it from sliding down.
+
+? 2 | wdg
+Q In a wedge problem, the FBD to solve first is usually
+* the block, because its weight is known
+- the wedge, because P acts on it
+- both bodies together
+- the wall
+W The block has one known force and two unknowns. The wedge has three unknowns, so it must wait.
+
+? 2 | wdg
+Q A block is lifted by a wedge and slides up along a wall. The wall friction on the block acts
+* downwards
+- upwards
+- horizontally
+- towards the wedge
+W The block moves up, so friction from the wall opposes it and acts down.
+
+? 2 | lad
+Q A ladder leans on a rough wall and stands on a rough floor. When it is about to slip, friction at the **foot** acts
+* towards the wall
+- away from the wall
+- upwards
+- downwards
+W The foot wants to slide away from the wall. Friction opposes that.
+
+? 2 | lad
+Q A ladder rests on a **smooth** wall. The reaction from the wall is
+* horizontal
+- vertical
+- along the ladder
+- zero
+W No friction at the wall, so only the normal reaction is left. It is perpendicular to a vertical wall.
+
+? 2 | lad
+Q A uniform ladder stands on a rough floor (µ) and leans on a smooth wall. At the point of slipping, the angle θ with the floor is given by
+* tan θ = 1/(2µ)
+- tan θ = µ
+- tan θ = 2µ
+- tan θ = 1/µ
+W N_{floor} = W and N_{wall} = µW. Moments about the foot: µW × L sin θ = W × (L/2) cos θ. So tan θ = 1/(2µ).
+
+? 2 | lad
+Q The best point for taking moments in a ladder problem is
+* the foot of the ladder
+- the middle of the ladder
+- the corner of the wall
+- any point outside
+W Two unknown forces act at the foot: the normal reaction and the friction. Moments about the foot remove both.
+
+? 2 | beam
+Q A 4 m simply supported beam carries 20 kN at 1 m from the left support A. The reaction at A is
+* 15 kN
+- 5 kN
+- 10 kN
+- 20 kN
+W Moments about B: R_A × 4 = 20 × 3, so R_A = 15 kN. The support closer to the load takes more.
+
+? 2 | beam
+Q The number of reaction parts at a hinged support is
+* two
+- one
+- three
+- zero
+W A hinge stops movement along x and y, but allows turning. So H and V.
+
+? 2 | beam
+Q The number of reaction parts at a fixed support is
+* three
+- one
+- two
+- four
+W It stops movement along x, along y and also turning. So H, V and a moment.
+
+? 2 | beam
+Q A roller support rests on a plane inclined at 30°. Its reaction acts at
+* 30° to the vertical
+- 30° to the horizontal
+- along the beam
+- vertically
+W The roller reaction is perpendicular to its base. If the base tilts by 30° from the horizontal, the reaction tilts by 30° from the vertical.
+
+? 2 | beam
+Q A spread load of 2 kN/m acts over 3 m. For reactions, it can be replaced by
+* 6 kN at the middle of the 3 m
+- 6 kN at the end
+- 2 kN at the middle
+- 1.5 kN at the middle
+W Total load = 2 × 3 = 6 kN, acting at the centre of the loaded length.
+
+? 2 | supp
+Q A beam fixed at one end and free at the other is a
+* cantilever
+- simply supported beam
+- overhanging beam
+- continuous beam
+W A balcony is a cantilever. An overhanging beam goes past its support. A continuous beam has more than two supports.
+
+? 2 | par
+Q The moment of a couple about any point in its plane is
+* the same everywhere
+- zero at the centre
+- greater for points further away
+- dependent on the axes
+W M = F × d, where d is only the distance between the two forces. The point does not matter.
+
+? 2 | par
+Q Two like parallel forces of 30 N and 60 N are 3 m apart. The resultant acts at a distance from the 30 N force of
+* 2 m
+- 1 m
+- 1.5 m
+- 3 m
+W R = 90 N. Moments about the 30 N force: x = 60 × 3/90 = 2 m. The resultant is always closer to the bigger force.
+
+? 2 | par
+Q A couple can be balanced only by
+* another couple
+- a single force
+- two like parallel forces
+- its own weight
+W A couple has no net force. So a single force can never cancel it. You need an equal and opposite couple.
+
+? 3 | cent
+Q The centroid of a triangle of height h, measured from its base, is at
+* h/3
+- h/2
+- 2h/3
+- h/4
+W It is h/3 from the base and 2h/3 from the top corner.
+
+? 3 | cent
+Q The centroid of a semicircular area of radius r is at a distance from its diameter of
+* 4r/3π
+- 3r/4π
+- 2r/π
+- r/2
+W 4r/3π is about 0.424r. The value 2r/π is for a semicircular **wire**, not an area.
+
+? 3 | cent
+Q While finding the centroid of an area with a hole, the hole is taken as
+* a negative area
+- a positive area
+- zero area
+- half its area
+W Take the full shape, then subtract the hole. The a, ax and ay of the hole all get a minus sign.
+
+? 3 | cent
+Q If an area has one axis of symmetry, its centroid
+* lies on that axis
+- lies at the bottom
+- lies outside the area
+- cannot be found
+W Both halves balance each other about the axis. So you have to calculate only one coordinate.
+
+? 3 | cent
+Q The centroid of an area can lie outside the area. An example is
+* an L-shaped section
+- a rectangle
+- a circle
+- a triangle
+W For L, C and ring shapes the balance point can fall in the empty space.
+
+? 3 | midef
+Q The unit of area moment of inertia is
+* m^4
+- m^3
+- kg m^2
+- m^2
+W It is area × distance squared, so m^2 × m^2. kg m^2 is the unit for mass moment of inertia.
+
+? 3 | midef
+Q The moment of inertia of a rectangle (b wide, d deep) about its horizontal centroidal axis is
+* bd^3/12
+- db^3/12
+- bd^3/3
+- bd^3/36
+W The side perpendicular to the axis is cubed. bd^3/3 is about the base, and bh^3/36 is for a triangle.
+
+? 3 | midef
+Q The moment of inertia of a triangle about its **base** is
+* bh^3/12
+- bh^3/36
+- bh^3/3
+- bh^3/4
+W About the centroid it is bh^3/36. Shift by h/3: bh^3/36 + (bh/2)(h/3)^2 = bh^3/12.
+
+? 3 | midef
+Q The moment of inertia of a circle of diameter d about its diameter is
+* πd^4/64
+- πd^4/32
+- πd^3/32
+- πd^4/16
+W πd^4/32 is the polar moment of inertia, which is double this value.
+
+? 3 | midef
+Q A section has I = 800 cm^4 and area 50 cm^2. Its radius of gyration is
+* 4 cm
+- 16 cm
+- 40 cm
+- 0.25 cm
+W k = √(I/A) = √(800/50) = √16 = 4 cm.
+
+? 3 | axes
+Q The parallel axis theorem is
+* I = I_G + Ah^2
+- I = I_G - Ah^2
+- I = I_G + Ah
+- I = I_X + I_Y
+W The shift term always adds, because the centroidal axis gives the least value. I_X + I_Y is the perpendicular axis theorem.
+
+? 3 | axes
+Q For parallel axes, the moment of inertia of an area is least about
+* the centroidal axis
+- the base
+- the top edge
+- an axis at infinity
+W In I = I_G + Ah^2, the smallest value comes when h = 0.
+
+? 3 | axes
+Q For a plane area, I_X = 30 cm^4 and I_Y = 50 cm^4. The polar moment of inertia is
+* 80 cm^4
+- 20 cm^4
+- 40 cm^4
+- 1500 cm^4
+W Perpendicular axis theorem: I_Z = I_X + I_Y = 30 + 50 = 80 cm^4.
+
+? 3 | mi
+Q An area of 100 mm^2 has I_G = 2000 mm^4. Its moment of inertia about a parallel axis 10 mm away is
+* 12000 mm^4
+- 3000 mm^4
+- 10000 mm^4
+- 8000 mm^4
+W I = 2000 + 100 × 10^2 = 2000 + 10000 = 12000 mm^4.
+
+? 3 | mi
+Q In a composite section, the distance h in ah^2 is measured between
+* the centroid of the part and the centroid of the whole section
+- the centroid of the part and the base
+- the top and the bottom
+- the two outer edges
+W This is true when MI is needed about the centroidal axis. Taking the distance from the base is the usual mistake.
+
+? 3 | massmi
+Q The mass moment of inertia of a solid disc about its own axis is
+* mr^2/2
+- mr^2
+- mr^2/4
+- 2mr^2/5
+W mr^2 is for a thin ring, mr^2/4 is for a disc about its diameter, and 2mr^2/5 is for a sphere.
+
+? 3 | massmi
+Q A 20 kg wheel has a radius of gyration of 0.5 m. Its mass moment of inertia is
+* 5 kg m^2
+- 10 kg m^2
+- 2.5 kg m^2
+- 40 kg m^2
+W I = mk^2 = 20 × 0.5^2 = 5 kg m^2.
+
+? 3 | papp
+Q The Pappus-Guldinus theorems are used to find
+* the surface area and volume of bodies made by rotation
+- the friction in a wedge
+- the reactions of a beam
+- the velocity of a projectile
+W A curve that is rotated makes a surface. An area that is rotated makes a volume.
+
+? 3 | papp
+Q An area of 10 cm^2 has its centroid 7 cm from an axis. When it makes a full turn, the volume made is about
+* 440 cm^3
+- 70 cm^3
+- 220 cm^3
+- 1540 cm^3
+W V = 2π x̄ A = 2 × 3.142 × 7 × 10 = 440 cm^3.
+
+? 3 | vec
+Q The unit vector along 2i + 3j + 6k is
+* (2i + 3j + 6k)/7
+- (2i + 3j + 6k)/11
+- (2i + 3j + 6k)/49
+- 2i + 3j + 6k
+W Its length is √(4 + 9 + 36) = √49 = 7. Divide the vector by its length.
+
+? 3 | vec
+Q The moment of a force F about a point is
+* r × F
+- F × r
+- r · F
+- F/r
+W The order matters: r first, from the moment centre to the point of the force. F × r gives the opposite sign.
+
+? 3 | vec
+Q The vector from A(1, 2, 3) to B(4, 6, 3) is
+* 3i + 4j
+- 5i + 8j + 6k
+- -3i - 4j
+- 3i + 4j + 3k
+W Subtract the coordinates, B - A: (4 - 1), (6 - 2), (3 - 3). The k part is zero.
+
+? 3 | vec
+Q A force is 6i + 8j newtons. Its size is
+* 10 N
+- 14 N
+- 48 N
+- 2 N
+W F = √(6^2 + 8^2) = 10 N.
+
+? 3 | sp
+Q The number of independent equations for **concurrent** forces in space in equilibrium is
+* three
+- two
+- six
+- one
+W ΣF_x = 0, ΣF_y = 0 and ΣF_z = 0. For a general system in space there are six, with three moment equations.
+
+? 4 | kin
+Q A car speeds up from rest at 2 m/s^2 for 5 s. The distance covered is
+* 25 m
+- 10 m
+- 50 m
+- 20 m
+W s = ½at^2 = ½ × 2 × 25 = 25 m.
+
+? 4 | kin
+Q The position of a particle is s = t^3 - 3t^2. Its acceleration at t = 2 s is
+* 6 m/s^2
+- 0
+- 12 m/s^2
+- -4 m/s^2
+W v = 3t^2 - 6t and a = 6t - 6. At t = 2: a = 12 - 6 = 6 m/s^2. The velocity is zero there, but the acceleration is not.
+
+? 4 | kin
+Q 72 km/h is equal to
+* 20 m/s
+- 7.2 m/s
+- 259 m/s
+- 36 m/s
+W Multiply by 5/18: 72 × 5/18 = 20 m/s.
+
+? 4 | kin
+Q A particle has maximum velocity when
+* its acceleration is zero
+- its displacement is zero
+- its velocity is zero
+- the time is zero
+W At a maximum, dv/dt = 0. And dv/dt is the acceleration.
+
+? 4 | kin
+Q A stone is dropped from rest. Its speed after falling 20 m is about
+* 19.8 m/s
+- 14 m/s
+- 392 m/s
+- 9.81 m/s
+W v = √(2gh) = √(2 × 9.81 × 20) = 19.8 m/s.
+
+? 4 | proj
+Q The horizontal range of a projectile on level ground is maximum at an angle of
+* 45°
+- 30°
+- 60°
+- 90°
+W R = u^2 sin 2α/g. The largest value of sin 2α is 1, when 2α = 90°.
+
+? 4 | proj
+Q At the highest point of a projectile, its velocity is
+* u cos α, horizontal
+- zero
+- u sin α, vertical
+- u, horizontal
+W Only the vertical part becomes zero at the top. The horizontal part never changes.
+
+? 4 | proj
+Q The range of a projectile is the same for 30° and for
+* 60°
+- 45°
+- 75°
+- 90°
+W Two angles that add up to 90° give the same range, because sin 2α is the same.
+
+? 4 | proj
+Q The horizontal range equals four times the maximum height when the angle of projection is
+* 45°
+- 53.1°
+- 63.4°
+- 76°
+W tan α = 4h/R. With R = 4h, tan α = 1. For R = 3h it is 53.1°, and for R = 2h it is 63.4°.
+
+? 4 | proj
+Q A ball is thrown horizontally at 10 m/s from a height and lands after 2 s. The horizontal distance is
+* 20 m
+- 19.6 m
+- 5 m
+- 40 m
+W The horizontal speed is constant: 10 × 2 = 20 m. The 19.6 m is the height it falls.
+
+? 4 | dal
+Q In D'Alembert's principle, the inertia force acts
+* opposite to the acceleration
+- along the acceleration
+- opposite to the velocity, always
+- perpendicular to the motion
+W Inertia force = -ma. A braking car has velocity forward but acceleration backward, so its inertia force acts forward.
+
+? 4 | dal
+Q D'Alembert's principle changes a dynamics problem into a problem of
+* statics
+- friction
+- kinematics
+- vibration
+W After adding the inertia force, we use the equilibrium equations ΣF = 0.
+
+? 4 | dal
+Q A lift goes up with an acceleration a. The force between a man's feet and the floor is
+* W + ma
+- W - ma
+- W
+- ma
+W R - W = ma, so R = W + ma. You feel heavier when the lift starts going up.
+
+? 4 | conn
+Q Two bodies are connected by a light string over a smooth, light pulley. The tension is
+* the same on both sides
+- greater on the heavier side
+- equal to the total weight
+- zero
+W A light, smooth pulley cannot change the tension. If the pulley has mass, the tensions are different (Module 5).
+
+? 4 | conn
+Q Masses of 3 kg and 2 kg hang on either side of a light, smooth pulley. The acceleration is
+* g/5
+- g
+- g/2
+- 5g
+W a = (m_1 - m_2)g/(m_1 + m_2) = (3 - 2)g/(3 + 2) = g/5.
+
+? 4 | conn
+Q A block slides down a rough plane of angle θ. Its acceleration is
+* g(sin θ - µ cos θ)
+- g sin θ
+- g(sin θ + µ cos θ)
+- g cos θ
+W Weight part down the plane minus friction. The mass cancels, so a heavy block and a light block slide together.
+
+? 4 | mpul
+Q A load hangs from a movable pulley that is held by two parts of the same string. If the load moves up at a, the free end of the string moves at
+* 2a
+- a
+- a/2
+- 4a
+W To lift the pulley by x, both string parts must shorten by x. So the free end moves 2x.
+
+? 4 | mpul
+Q The upward pull on a movable pulley held by two parts of a string with tension T is
+* 2T
+- T
+- T/2
+- 4T
+W Each string part pulls with T. So half the force is enough to lift the load, but you pull twice the length.
+
+? 4 | curv
+Q A car goes round a bend of 100 m radius at a steady 20 m/s. Its acceleration is
+* 4 m/s^2 towards the centre
+- zero
+- 0.2 m/s^2 along the road
+- 4 m/s^2 away from the centre
+W a_n = v^2/r = 400/100 = 4 m/s^2. Steady speed means a_t = 0, but the direction keeps changing.
+
+? 4 | curv
+Q The tangential acceleration of a body on a curve changes
+* the size of its velocity
+- the direction of its velocity
+- the radius of the curve
+- its mass
+W Tangential changes the speed. Normal changes the direction.
+
+? 4 | theo
+Q A 2 kg body speeds up from 3 m/s to 5 m/s. The work done on it is
+* 16 J
+- 4 J
+- 25 J
+- 34 J
+W Work = change in kinetic energy = ½ × 2 × (25 - 9) = 16 J.
+
+? 4 | theo
+Q The impulse of a force is equal to
+* the change in momentum
+- the change in kinetic energy
+- the work done
+- the power
+W Ft = mv - mu. Force × distance gives the change in kinetic energy.
+
+? 4 | theo
+Q In a perfectly elastic collision, the coefficient of restitution is
+* 1
+- 0
+- 0.5
+- infinite
+W Speed of separation = speed of approach. When e = 0, the bodies stick together.
+
+? 4 | theo
+Q In every collision without an outside force, the quantity that is always conserved is
+* momentum
+- kinetic energy
+- velocity
+- force
+W Kinetic energy is conserved only in elastic collisions. Momentum is always conserved.
+
+? 4 | theo
+Q A ball dropped from 9 m bounces to 4 m. The coefficient of restitution is
+* 0.667
+- 0.444
+- 1.5
+- 0.25
+W e = √(h_2/h_1) = √(4/9) = 0.667. The value 0.444 comes if you forget the square root.
+
+? 4 | theo
+Q If the speed of a car is doubled, its stopping distance on the same road becomes
+* four times
+- double
+- half
+- the same
+W µmg × s = ½mv^2, so s depends on v^2.
+
+? 5 | rkin
+Q 300 rpm is equal to
+* 31.4 rad/s
+- 5 rad/s
+- 300 rad/s
+- 62.8 rad/s
+W ω = 2πN/60 = 2 × 3.1416 × 300/60 = 31.4 rad/s. The value 5 is in revolutions per second.
+
+? 5 | rkin
+Q A wheel starts from rest and reaches 20 rad/s in 4 s. The angle turned is
+* 40 rad
+- 80 rad
+- 20 rad
+- 5 rad
+W θ = average speed × time = ½(0 + 20) × 4 = 40 rad.
+
+? 5 | rkin
+Q The area under the ω-t graph gives
+* the angle turned
+- the angular acceleration
+- the torque
+- the kinetic energy
+W Just like the area under a v-t graph gives distance. The slope of the graph gives the angular acceleration.
+
+? 5 | rkin
+Q A point on a wheel of radius 0.5 m that turns at 10 rad/s has a speed of
+* 5 m/s
+- 20 m/s
+- 10.5 m/s
+- 50 m/s
+W v = rω = 0.5 × 10 = 5 m/s.
+
+? 5 | rkin
+Q A flywheel with θ = 2t^3 rad has an angular acceleration at t = 1 s of
+* 12 rad/s^2
+- 6 rad/s^2
+- 2 rad/s^2
+- 3 rad/s^2
+W ω = 6t^2 and α = 12t. At t = 1: α = 12 rad/s^2. The value 6 is the angular velocity.
+
+? 5 | rotk
+Q The equation of motion for rotation about a fixed axis is
+* M = Iα
+- M = Iω
+- F = ma
+- M = ½Iω^2
+W Moment takes the place of force, and I takes the place of mass. ½Iω^2 is the kinetic energy.
+
+? 5 | rotk
+Q A flywheel with I = 4 kg m^2 has an angular acceleration of 3 rad/s^2. The torque is
+* 12 N m
+- 7 N m
+- 1.33 N m
+- 36 N m
+W M = Iα = 4 × 3 = 12 N m.
+
+? 5 | rotk
+Q When a rope passes over a pulley that **has mass** and is speeding up, the tensions on the two sides are
+* different
+- equal
+- both zero
+- both equal to the weights
+W The difference in tension gives the moment that spins the pulley: (T_2 - T_1)r = Iα.
+
+? 5 | rotk
+Q For the same mass and radius, which needs more torque for the same angular acceleration?
+* a thin ring
+- a solid disc
+- both need the same
+- it depends on the speed
+W Ring: I = mr^2. Disc: I = ½mr^2. The mass of a ring is all at the rim, so it is harder to turn.
+
+? 5 | rotk
+Q A pulley has mass 10 kg and radius of gyration 0.2 m. Its moment of inertia is
+* 0.4 kg m^2
+- 2 kg m^2
+- 0.2 kg m^2
+- 50 kg m^2
+W I = mk^2 = 10 × 0.04 = 0.4 kg m^2.
+
+? 5 | ic
+Q The velocity of the instantaneous centre of rotation at that instant is
+* zero
+- maximum
+- equal to rω
+- equal to the velocity of the centre of gravity
+W The body seems to turn about this point, so the point itself is at rest at that moment.
+
+? 5 | ic
+Q For a wheel rolling without slipping, the instantaneous centre is at
+* the point touching the ground
+- the centre of the wheel
+- the top of the wheel
+- infinity
+W The point on the ground is at rest for that moment. The top moves at twice the speed of the centre.
+
+? 5 | ic
+Q A wheel rolls so that its centre moves at 6 m/s. The speed of its topmost point is
+* 12 m/s
+- 6 m/s
+- 0
+- 3 m/s
+W The distance from the instantaneous centre is 2r for the top and r for the centre. So the speed is double.
+
+? 5 | ic
+Q The motion of the connecting rod of an engine is
+* general plane motion
+- pure rotation
+- pure translation
+- SHM
+W One end moves in a circle and the other end moves in a straight line. So the rod translates and rotates together.
+
+? 5 | shmd
+Q In SHM, the acceleration is
+* proportional to displacement and towards the centre
+- constant
+- proportional to velocity
+- away from the centre
+W a = -ω^2x. The minus sign means it always points back to the centre.
+
+? 5 | shm
+Q In SHM, the velocity is maximum
+* at the mean position
+- at the extreme position
+- halfway between them
+- everywhere, it is constant
+W v = ω√(A^2 - x^2) is largest when x = 0.
+
+? 5 | shm
+Q A body in SHM has amplitude 0.5 m and ω = 4 rad/s. Its maximum acceleration is
+* 8 m/s^2
+- 2 m/s^2
+- 4 m/s^2
+- 32 m/s^2
+W a_{max} = Aω^2 = 0.5 × 16 = 8 m/s^2. The value 2 is the maximum velocity Aω.
+
+? 5 | shm
+Q The period of an SHM is 0.5 s. Its frequency is
+* 2 Hz
+- 0.5 Hz
+- 12.6 Hz
+- 5 Hz
+W f = 1/T = 1/0.5 = 2 Hz. The value 12.6 is ω in rad/s.
+
+? 5 | shm
+Q A particle in SHM has maximum velocity 6 m/s and maximum acceleration 12 m/s^2. Its ω is
+* 2 rad/s
+- 72 rad/s
+- 0.5 rad/s
+- 18 rad/s
+W a_{max}/v_{max} = Aω^2/(Aω) = ω = 12/6 = 2 rad/s.
+
+? 5 | spr
+Q Two springs of 3 kN/m and 6 kN/m in series have an equivalent stiffness of
+* 2 kN/m
+- 9 kN/m
+- 4.5 kN/m
+- 18 kN/m
+W 1/k = 1/3 + 1/6 = 1/2, so k = 2 kN/m. In parallel it would be 9 kN/m.
+
+? 5 | spr
+Q If the mass on a spring is made four times, the period becomes
+* double
+- four times
+- half
+- the same
+W T = 2π√(m/k). The square root of 4 is 2.
+
+? 5 | spr
+Q A mass sits between two springs, one above and one below. The springs act
+* in parallel
+- in series
+- as one spring only
+- against each other, and cancel
+W When the mass moves down, the top spring pulls it up and the bottom spring pushes it up. Both help each other, so k = k_1 + k_2.
+
+? 5 | vib
+Q In a damped free vibration, the amplitude
+* decreases with time
+- stays constant
+- increases with time
+- is always zero
+W Friction or air resistance takes away energy in every cycle.
+
+? 5 | vib
+Q Resonance happens when the forcing frequency is
+* equal to the natural frequency
+- zero
+- double the natural frequency
+- much less than the natural frequency
+W Each push then comes at the right moment, and the amplitude builds up to a very large value.
+
+? 5 | vib
+Q A mass on a single spring that moves only up and down has degrees of freedom equal to
+* 1
+- 2
+- 3
+- 6
+W One number, its height, is enough to describe its position.

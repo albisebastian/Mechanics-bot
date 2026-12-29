@@ -1,0 +1,618 @@
+#a-coul | A | 2 | claw | n23/3:3 d22/4:3 n24/4:3 m25/3:3 m26/3:3
+Q Define friction. State Coulomb's laws of (dry) friction.
+S **Friction** is the force that acts along the surface of contact and opposes the sliding (or the tendency to slide) of one body over another.
+S **Laws:**
+S (1) Friction always acts opposite to the direction in which the body moves or tends to move.
+S (2) Up to a limit, friction is equal to the force trying to move the body.
+S (3) Limiting friction is proportional to the normal reaction: F = µN.
+S (4) Friction depends on the nature (roughness) of the surfaces, not on the area of contact.
+S (5) Once sliding starts, kinetic friction is slightly less than limiting friction and is almost independent of speed.
+
+#a-statdyn | A | 2 | claw | d23/3:3 m24/3:3 mod/2:3
+Q Differentiate between static friction and dynamic (kinetic) friction.
+S **Static friction:** acts when the body is at rest but tends to move. It adjusts itself from 0 up to a maximum value called limiting friction, F_{max} = µ_sN.
+S **Dynamic friction:** acts when the body is actually sliding. It stays nearly constant, F_k = µ_kN.
+S **Compare:** µ_k is always a little less than µ_s. So it is harder to start a heavy box moving than to keep it moving.
+
+#a-repose | A | 2 | claw | d22/3:3 d24/3:3
+Q Define angle of friction and angle of repose. Show that they are equal.
+F geo([['w',0,0,10,5.77],['p',[4.1,2.37,6.3,3.64,5.4,5.2,3.2,3.93],'body',''],['a',4.75,3.78,4.75,0.7,'W'],['a',4.75,3.78,3.25,6.38,'N'],['a',6.25,3.9,8.4,5.14,'F'],['l',0,0,5,0],['g',0,0,2.2,0,30,'α']])
+S **Angle of friction (φ):** the angle between the normal reaction N and the resultant of N and limiting friction F. So tan φ = F/N = µ.
+S **Angle of repose (α):** the greatest angle of an inclined plane at which a body placed on it just stays at rest without any other force.
+S **Proof:** at the angle of repose, along the plane: F = W sin α. Perpendicular to the plane: N = W cos α.
+S Divide: F/N = tan α. But F/N = µ = tan φ. So tan α = tan φ, which means α = φ.
+
+#a-cone | A | 2 | claw | a24/3:3
+Q Explain angle of friction, coefficient of friction and cone of friction.
+F geo([['w',-5,0,5,0],['p',[-1.8,0,1.8,0,1.8,1.6,-1.8,1.6],'body',''],['a',0,0,0,5,'N'],['a',0,0,2,5,'R'],['dl',0,0,-2,5],['g',0,0,3.4,68,90,'φ'],['a',0,0,-3,-0.01,'F']])
+S **Coefficient of friction (µ):** the ratio of limiting friction to normal reaction, µ = F/N.
+S **Angle of friction (φ):** the angle that the resultant R of N and F makes with N at the point of sliding. tan φ = µ.
+S **Cone of friction:** if the direction of the push is changed all around, R sweeps out a cone whose axis is N and half-angle is φ. If R lies inside this cone, the body does not slide.
+
+#a-mutan | A | 2 | claw | d21/3:3
+Q Show that the coefficient of friction is the tangent of the angle of friction.
+F geo([['w',-5,0,5,0],['p',[-2,0,2,0,2,2,-2,2],'body',''],['a',0,0,0,5,'N'],['a',0,0,-2.4,0.01,'F'],['a',0,0,-2.4,5,'R'],['dl',-2.4,0,-2.4,5],['dl',-2.4,5,0,5],['g',0,0,3,90,115.6,'φ'],['a',2,1,4.6,1,'P']])
+S A block is on the point of sliding. The forces between block and floor are the normal reaction N and limiting friction F.
+S Let R be the resultant of N and F, and φ the angle R makes with N. This is the angle of friction.
+S From the right triangle, tan φ = F/N.
+S By definition, µ = F/N. So µ = tan φ. Proved.
+
+#a-150 | A | 2 | fblk | n24/3:3
+Q A 150 N block rests on a horizontal floor (µ = 0.4). What horizontal force just moves it?
+E Vertical: N = 150 N. Limiting friction F = µN = 0.4 × 150.
+S P = F = 60 N
+= P = 60 N
+
+#a-600 | A | 2 | fblk | j21/4:3
+Q A 600 N block on a rough floor is just moved by a 200 N pull at 20° above the horizontal. Find µ.
+E Horizontal: F = 200 cos 20° = 187.9 N
+E Vertical: N = 600 - 200 sin 20° = 531.6 N
+S µ = F/N = 187.9/531.6 = 0.353
+= µ = 0.353
+
+#a-1600 | A | 2 | fblk | d25/4:3
+Q A 1600 N block is on a 30° inclined plane (µ = 0.2). Find the force parallel to the plane that will just move it up.
+E Perpendicular to the plane: N = 1600 cos 30° = 1385.6 N. Friction acts down the plane: F = 0.2N = 277.1 N.
+E Along the plane: P = 1600 sin 30° + 277.1
+S P = 800 + 277.1 = 1077.1 N
+= P = 1077.1 N
+
+#a-1000h | A | 2 | fblk | d20/3:3
+Q A 1000 N block rests on a 30° inclined plane (µ = 0.25). What horizontal force gives impending motion down the plane?
+E For motion down, friction acts up the plane. tan φ = 0.25, so φ = 14.04°.
+E The horizontal force holding the block is P = W tan(θ - φ)
+S P = 1000 tan(30° - 14.04°) = 1000 × 0.286 = 286 N
+= P = 286 N (horizontal, pushing into the slope)
+
+#a-wedgean | A | 2 | wdg | d19/3:3
+Q Explain the force analysis of a wedge.
+F geo([['w',0,9,0,0],['w',0,0,11,0],['p',[0,1,9,2.6,9,0,0,0],'body','wedge'],['p',[0,1,5,1.9,5,7,0,7],'body2','W'],['a',12,1.2,9,1.2,'P']])
+S A wedge is a small tapered block used to lift or shift heavy loads with a small push.
+S **Step 1:** decide the direction of motion of the load and the wedge. **Step 2:** draw separate FBDs. At each contact draw N and friction µN (opposite to sliding), or one resultant R at angle φ to the normal.
+S **Step 3:** solve the load first, because its weight is known. **Step 4:** carry the contact force over to the wedge with the direction reversed, and find P.
+S The weight of the wedge is usually neglected.
+
+#a-bm6br | A | 2 | beam | a24/4:3
+Q A 6 m simply supported beam carries 5 kN at 2 m and at 5 m from the left end. Find the reactions.
+E Moments about A: R_B × 6 = 5 × 2 + 5 × 5 = 35
+S R_B = 5.83 kN. Then R_A = 10 - 5.83 = 4.17 kN.
+= R_A = 4.17 kN, R_B = 5.83 kN
+
+#a-bm5d23 | A | 2 | beam | d23/4:3
+Q A 5 m simply supported beam carries 4 N, 3 N and 5 N at 2 m, 3 m and 4 m from the left end. Find the reactions.
+E Moments about A: R_B × 5 = 4 × 2 + 3 × 3 + 5 × 4 = 37
+S R_B = 7.4 N. Then R_A = 12 - 7.4 = 4.6 N.
+= R_A = 4.6 N, R_B = 7.4 N
+
+#a-bm6n23 | A | 2 | beam | n23/2:3
+Q A 6 m simply supported beam carries 10 kN at 2 m and 20 kN at 4 m from the left end. Find the reactions.
+E Moments about A: R_B × 6 = 10 × 2 + 20 × 4 = 100
+S R_B = 16.67 kN. Then R_A = 30 - 16.67 = 13.33 kN.
+= R_A = 13.33 kN, R_B = 16.67 kN
+
+#a-bm85 | A | 2 | beam | n22/4:3
+Q An 8.5 m simply supported beam carries 5 kN at 2 m and at 7 m from the left end. Find the reactions.
+E Moments about A: R_B × 8.5 = 5 × 2 + 5 × 7 = 45
+S R_B = 5.29 kN. Then R_A = 10 - 5.29 = 4.71 kN.
+= R_A = 4.71 kN, R_B = 5.29 kN
+
+#a-bm5d21 | A | 2 | beam | d21/4:3
+Q A 5 m simply supported beam carries 8, 3 and 6 kN at 2, 3 and 4 m from the left end. Find the reactions.
+E Moments about A: R_B × 5 = 8 × 2 + 3 × 3 + 6 × 4 = 49
+S R_B = 9.8 kN. Then R_A = 17 - 9.8 = 7.2 kN.
+= R_A = 7.2 kN, R_B = 9.8 kN
+
+#a-bm4 | A | 2 | beam | d19/4:3
+Q A 4 m simply supported beam carries 10, 6 and 4 N at 1, 2 and 3 m from the left end. Find the reactions.
+E Moments about A: R_B × 4 = 10 × 1 + 6 × 2 + 4 × 3 = 34
+S R_B = 8.5 N. Then R_A = 20 - 8.5 = 11.5 N.
+= R_A = 11.5 N, R_B = 8.5 N
+
+#a-bmmod | A | 2 | beam | mod/4:3
+Q A 5 m simply supported beam AB carries 5, 3 and 2 kN at 1, 3 and 4 m from A. Find the reaction at B.
+E Moments about A: R_B × 5 = 5 × 1 + 3 × 3 + 2 × 4 = 22
+S R_B = 22/5 = 4.4 kN (and R_A = 10 - 4.4 = 5.6 kN)
+= R_B = 4.4 kN
+
+#a-6080 | A | 2 | par | l21/3:3
+Q A uniform 6 m beam AB weighs 100 N and carries 60 N at A and 80 N at B. Where should a single support be placed to keep it level?
+E Total load = 60 + 80 + 100 = 240 N. Moments about A: 240 × x = 100 × 3 + 80 × 6 = 780
+S x = 780/240 = 3.25 m
+= 3.25 m from A
+
+#a-par4 | A | 2 | par | l21/4:3
+Q A bar carries parallel forces 32.5 N up at A, 150 N down at 1 m, 67.5 N up at 2 m and 10 N down at 3.5 m from A. Replace them with a single force.
+E R = 32.5 - 150 + 67.5 - 10 = -60 N (downwards)
+E Moments about A: -150 × 1 + 67.5 × 2 - 10 × 3.5 = -50 N m (clockwise)
+S Distance from A = 50/60 = 0.833 m
+= 60 N downwards, 0.833 m from A
+
+#a-pard20 | A | 2 | par | d20/4:3
+Q A bar carries 8 kN up at A, 6 kN down at 4 m, 8 kN down at 8 m and 12 kN up at 11 m from A. Find the single equivalent force.
+E R = 8 - 6 - 8 + 12 = 6 kN (upwards)
+E Moments about A: -6 × 4 - 8 × 8 + 12 × 11 = 44 kN m (anticlockwise)
+S Distance from A = 44/6 = 7.33 m
+= 6 kN upwards, 7.33 m from A
+
+#a-tri203040 | A | 2 | par | j21/3:3
+Q Forces 20, 30 and 40 N act along the sides AB, BC and CA of an equilateral triangle, in order. Find the resultant.
+F geo([['p',[0,0,4,0,2,3.46],'body'],['a',1,-0.45,3,-0.45,'20 N'],['a',3.9,1,2.9,2.7,'30 N'],['a',1.1,2.7,0.1,1,'40 N'],['k',0,0,'A','w'],['k',4,0,'B','e'],['k',2,3.46,'C','n']])
+E ΣF_x = 20 - 30 cos 60° - 40 cos 60° = -15 N. ΣF_y = 30 sin 60° - 40 sin 60° = -8.66 N.
+S R = √(15^2 + 8.66^2) = 17.32 N, tan θ = 8.66/15, θ = 30° below the negative x-axis
+S Position: the moment about A = 30 × 0.866a = 25.98a, so the distance from A = 25.98a/17.32 = 1.5a (a = side).
+= R = 17.32 N at 30° below the negative x-axis, 1.5a from A
+
+#a-supp | A | 2 | supp | m25/4:3 m26/4:3
+Q What are the types of supports used in beams? Show the reactions.
+F geo([['l',0,0,3,0],['c',0.4,-0.45,0.42,''],['w',-0.4,-0.9,1.2,-0.9],['a',0.4,-2.6,0.4,-1.1,'R'],['t',1.4,1,'Roller'],['l',6,0,9,0],['p',[6.4,0,5.9,-0.9,6.9,-0.9],'body'],['w',5.5,-0.9,7.3,-0.9],['a',6.4,-2.6,6.4,-1.1,'V'],['a',4.4,0,5.9,0,'H'],['t',7.6,1,'Hinge'],['l',12.6,0,16,0],['w',12.6,1.2,12.6,-1.2],['a',13,-2,13,-0.2,'V'],['a',10.8,0,12.4,0,'H'],['t',14.6,1,'Fixed (+ M)']])
+S **Simple support:** the beam just rests on it. One reaction, perpendicular to the surface.
+S **Roller support:** can move along the surface. One reaction, perpendicular to the rolling surface.
+S **Hinged (pinned) support:** can rotate but not move. Two reactions, H and V.
+S **Fixed support:** cannot move or rotate. Three reactions: H, V and a moment M.
+
+#a-beams | A | 2 | supp | m24/4:3
+Q Explain the different types of beams with sketches.
+F geo([['l',0,0,3,0],['p',[0,0,-0.3,-0.6,0.3,-0.6],'body'],['c',3,-0.3,0.3,''],['t',1.5,0.8,'Simply supported'],['l',6,0,9,0],['w',6,1,6,-1],['t',7.8,0.8,'Cantilever'],['l',12,0,16,0],['p',[12,0,11.7,-0.6,12.3,-0.6],'body'],['c',14.6,-0.3,0.3,''],['t',14,0.8,'Overhanging']])
+S **Simply supported:** both ends rest freely on supports.
+S **Cantilever:** one end is fixed and the other is free.
+S **Overhanging:** one or both ends extend beyond the supports.
+S **Fixed:** both ends are rigidly fixed. **Continuous:** has more than two supports. **Propped cantilever:** a cantilever with an extra support at the free end.
+
+#a-couple | A | 2 | par | d24/4:3
+Q What is a couple? State its characteristics.
+F geo([['a',0,0,0,3,'F'],['a',4,3,4,0,'F'],['d',0,-0.8,4,-0.8,'d'],['l',0,1.5,4,1.5]])
+S **Couple:** two equal, parallel forces acting in opposite directions on different lines. It only rotates a body. Moment of the couple M = F × d, where d is the arm.
+S **Characteristics:** (1) Its resultant force is zero. (2) Its moment is the same about every point in its plane. (3) It can be balanced only by another couple of equal and opposite moment, never by a single force. (4) It can be moved anywhere in its plane without changing its effect.
+
+#b-inc30 | B | 2 | fblk | d19/13a:7
+Q A 30 N body is to be pulled up a rough plane (µ = 0.3) by a force parallel to the plane. The slope is such that a 6 N force at 30° to the plane would just hold the same body if the plane were smooth. Find the pulling force.
+F geo([['w',0,0,12,2.11],['p',[4,0.7,6.4,1.12,6.1,2.9,3.7,2.48],'body','30 N'],['a',6.2,2,9.2,2.55,'P'],['l',0,0,6,0],['g',0,0,3,0,10,'θ']])
+D Case 1 (smooth plane): along the plane, only 6 cos 30° holds the part of the weight.
+E 30 sin θ = 6 cos 30° = 5.196
+S sin θ = 0.1732, so θ = 9.97°
+D Case 2 (rough plane, moving up): friction acts down the plane.
+E N = 30 cos 9.97° = 29.55 N, F = 0.3 × 29.55 = 8.86 N
+E P = 30 sin θ + F
+S P = 5.196 + 8.864 = 14.06 N
+= θ = 9.97°, P = 14.06 N
+
+#b-beamd19 | B | 2 | beam | d19/13b:7
+Q A 5 m beam is hinged at A and has a roller at B on a plane sloping 1 in 2 (26.56°). Loads: 100 kN at 1 m, acting down to the right at 45°, and 150 kN down at 3.5 m. Find the reactions.
+F geo([['l',0,0,5,0],['p',[0,0,-0.2,-0.4,0.2,-0.4],'body'],['a',0.3,0.7,1,0,'100 kN'],['a',3.5,1,3.5,0,'150 kN'],['c',4.93,-0.15,0.14,''],['w',4.3,-0.68,5.7,0.02],['k',0,0,'A','n'],['k',5,0,'B','n'],['d',0,-1.1,1,-1.1,'1 m'],['d',1,-1.1,3.5,-1.1,'2.5 m'],['d',3.5,-1.1,5,-1.1,'1.5 m'],['t',5.6,-0.6,'26.56°']])
+D R_B is perpendicular to the sloping plane, so it makes 26.56° with the vertical and leans to the left. Split it: vertical R_B cos 26.56°, horizontal R_B sin 26.56° (left).
+D 100 kN splits into 70.71 kN down and 70.71 kN right.
+E Moments about A: R_B cos 26.56° × 5 = 70.71 × 1 + 150 × 3.5 = 595.71
+S R_B cos 26.56° = 119.14, so R_B = 119.14/0.8944 = 133.2 kN
+E ΣF_y = 0: V_A = 70.71 + 150 - 119.14 = 101.57 kN
+E ΣF_x = 0: H_A = R_B sin 26.56° - 70.71 = 59.57 - 70.71 = -11.14 kN (acts to the left)
+S R_A = √(101.57^2 + 11.14^2) = 102.2 kN
+= R_B = 133.2 kN (perpendicular to the plane), R_A = 102.2 kN (V_A = 101.57 up, H_A = 11.14 left)
+! The sketch looks steeper than 26.56°, but the slope marked is 1:2, which is 26.56° to the horizontal. Use the numbers.
+
+#b-ladd19 | B | 2 | lad | d19/14:14
+Q A uniform 4 m ladder weighing 200 N leans on a wall at 60° to the floor. µ = 0.25 at the wall and 0.35 at the floor. A 1000 N man stands at the top. Find (i) the horizontal force P needed at the floor to prevent slipping, (ii) the least angle at which it stands without P.
+F geo([['w',2,4.4,2,0],['w',-2,0,2,0],['l',0,0,2,3.46],['a',1,1.73,1,0.4,'200'],['a',2,4.9,2,3.6,'1000 N'],['a',-1.8,0.12,-0.1,0.12,'P'],['g',0,0,0.7,0,60,'60°'],['k',0,0,'A','s'],['k',2,3.46,'B','w']])
+D Forces: N_A up and F_A = 0.35N_A at the floor (towards the wall), N_B away from the wall and F_B = 0.25N_B up at the wall, weights 200 N at the middle and 1000 N at the top, and P at the foot towards the wall.
+E (i) Moments about A: N_B × 4 sin 60° + 0.25N_B × 4 cos 60° = 200 × 2 cos 60° + 1000 × 4 cos 60° = 2200
+S N_B(3.464 + 0.5) = 2200, so N_B = 555 N
+E Vertical: N_A = 1200 - 0.25 × 555 = 1061.3 N
+E Horizontal: P + 0.35N_A = N_B
+S P = 555 - 371.4 = 183.5 N
+E (ii) Without P: 0.35N_A = N_B and N_A + 0.25N_B = 1200
+S N_A = 1200/1.0875 = 1103.4 N and N_B = 386.2 N
+E Moments about A: N_B × 4 sin θ + 0.25N_B × 4 cos θ = (200 × 2 + 1000 × 4) cos θ
+S Divide by cos θ: 1544.8 tan θ + 386.2 = 4400, so tan θ = 2.598
+= (i) P = 183.5 N, (ii) least angle = 68.95°
+
+#b-beamd20 | B | 2 | beam | d20/13a:7
+Q A 6 m beam is hinged at A. Its roller at B rests on a plane rising 3 in 4. It carries 10 kN down at 2 m, and at 4 m an arm with 4 kN to the right 1 m above and 4 kN to the left 1 m below the beam. Find the reactions.
+F geo([['l',0,0,6,0],['p',[0,0,-0.22,-0.44,0.22,-0.44],'body'],['a',2,1.1,2,0,'10 kN'],['l',4,-1,4,1],['a',4,1,5.2,1,'4 kN'],['a',4,-1,2.8,-1,'4 kN'],['c',5.9,-0.18,0.16,''],['w',5.2,-0.98,6.9,0.29],['k',0,0,'A','n'],['k',6,0,'B','n'],['d',0,-1.7,2,-1.7,'2 m'],['d',2,-1.7,4,-1.7,'2 m'],['d',4,-1.7,6,-1.7,'2 m']])
+D The two 4 kN forces make a clockwise couple = 4 × 2 = 8 kN m.
+D R_B is perpendicular to the plane. For a 3-4-5 slope its vertical part is 0.8R_B and its horizontal part is 0.6R_B (to the left).
+E Moments about A: 0.8R_B × 6 = 10 × 2 + 8 = 28
+S 0.8R_B = 4.667, so R_B = 5.83 kN
+E V_A = 10 - 4.667 = 5.33 kN, H_A = 0.6 × 5.83 = 3.5 kN (to the right)
+S R_A = √(5.33^2 + 3.5^2) = 6.38 kN, tan θ = 5.33/3.5, θ = 56.7°
+= R_B = 5.83 kN, R_A = 6.38 kN at 56.7° to the horizontal
+T A couple has the same moment about any point. Just add 8 to the moment equation.
+
+#b-ladd20 | B | 2 | lad | d20/13b:7
+Q A uniform 10 kg ladder, 2 m long, leans on a wall. µ = 0.6 at the wall and 0.4 at the floor. Find the smallest angle at which it can stay in equilibrium.
+F geo([['w',2,2.6,2,0],['w',-1,0,2,0],['l',0,0,2,1.9],['a',1,0.95,1,0.1,'W'],['a',0,-0.9,0,-0.05,'N_B'],['a',3,1.9,2.1,1.9,''],['g',0,0,0.6,0,43.5,'θ'],['k',0,0,'B','w'],['k',2,1.9,'A','n']])
+E Horizontal: N_A = 0.4N_B. Vertical: N_B + 0.6N_A = W
+S N_B(1 + 0.24) = W, so N_B = 0.806W and N_A = 0.323W
+E Moments about B: N_A × 2 sin θ + 0.6N_A × 2 cos θ = W × 1 × cos θ
+S Divide by cos θ: 0.645 tan θ + 0.387 = 1, so tan θ = 0.95
+= θ = 43.5° with the floor (the weight does not matter)
+
+#b-wedd20 | B | 2 | wdg | d20/14:14
+Q A 300 kg block A rests against a vertical wall on top of a 10° wedge B. µ = 0.3 at all surfaces. Neglect the wedge weight. Find the least force P on the wedge that raises the block.
+F geo([['w',0,9,0,0],['w',0,0,12,0],['p',[0,1,9,2.6,9,0,0,0],'body','B'],['p',[0,1,6,2.07,6,7.6,0,7.6],'body2','A 300 kg'],['a',12,1.2,9,1.2,'P'],['t',10.6,2.6,'10°']])
+D tan φ = 0.3, so φ = 16.7°. W = 300 × 9.81 = 2943 N.
+D Block A moves up. The wall reaction R_1 is at φ to the horizontal, leaning down. The wedge reaction R_2 is at 10° + 16.7° = 26.7° to the vertical.
+E Block, horizontal: R_1 cos 16.7° = R_2 sin 26.7°
+E Block, vertical: R_2 cos 26.7° = 2943 + R_1 sin 16.7°
+S From the first: R_1 = 0.469R_2. Put in the second: 0.8934R_2 - 0.1348R_2 = 2943, so R_2 = 3879.6 N
+D Wedge B moves left. The floor reaction R_3 is at φ to the vertical.
+E Wedge, vertical: R_3 cos 16.7° = R_2 cos 26.7° = 3465.9
+E Wedge, horizontal: P = R_2 sin 26.7° + R_3 sin 16.7° = 1743.2 + 3465.9 × 0.3
+= P = 2783 N
+
+#b-supp4 | B | 2 | supp | j21/13a:4
+Q Explain the reactions at different types of supports of a beam.
+S **Roller or simple support:** one unknown, a reaction perpendicular to the surface.
+S **Hinge (pin):** two unknowns, horizontal H and vertical V. The resultant is √(H^2 + V^2) at tan θ = V/H.
+S **Fixed end:** three unknowns, H, V and a fixing moment M.
+S In a plane we have three equations (ΣF_x = 0, ΣF_y = 0, ΣM = 0). So one hinge and one roller (2 + 1 = 3 unknowns) can always be solved.
+
+#b-beamj21 | B | 2 | beam | j21/13b:10
+Q A 5 m beam is hinged at A and has a roller at B. Loads: 8 N down at 1 m, 5 N at 2.5 m acting down to the left at 25° to the beam, 13 N down at 4 m. Find the reactions.
+F geo([['l',0,0,5,0],['p',[0,0,-0.2,-0.4,0.2,-0.4],'body'],['c',5,-0.2,0.2,''],['w',4.5,-0.4,5.5,-0.4],['a',1,0.9,1,0,'8 N'],['a',3.7,0.56,2.5,0,'5 N'],['a',4,1,4,0,'13 N'],['k',0,0,'A','n'],['k',5,0,'B','n'],['d',0,-0.9,1,-0.9,'1 m'],['d',1,-0.9,2.5,-0.9,'1.5 m'],['d',2.5,-0.9,4,-0.9,'1.5 m'],['d',4,-0.9,5,-0.9,'1 m']])
+D Split the 5 N: vertical 5 sin 25° = 2.113 N down, horizontal 5 cos 25° = 4.532 N left.
+E Moments about A: R_B × 5 = 8 × 1 + 2.113 × 2.5 + 13 × 4 = 65.28
+S R_B = 13.06 N
+E V_A = 8 + 2.113 + 13 - 13.06 = 10.06 N, H_A = 4.532 N (to the right)
+S R_A = √(10.06^2 + 4.53^2) = 11.03 N, tan θ = 10.06/4.53, θ = 65.7°
+= R_B = 13.06 N up, R_A = 11.03 N at 65.7° to the horizontal
+
+#b-wed120 | B | 2 | wdg | j21/14:14 n24/13:14
+Q Two equal wedges A and B are pushed towards each other to raise body C (1000 N) resting between them. The included angle of C is 120° and µ = 0.25 everywhere. Find the force P on each wedge.
+F geo([['w',-8,0,8,0],['p',[0,0.6,4.2,3,4.2,5.6,-4.2,5.6,-4.2,3],'body2','C 1000 N'],['p',[0.6,0,0.6,0.9,4.6,3.2,4.6,0],'body','B'],['p',[-0.6,0,-0.6,0.9,-4.6,3.2,-4.6,0],'body','A'],['a',-7.4,1.2,-4.6,1.2,'P'],['a',7.4,1.2,4.6,1.2,'P']])
+D Half of 120° is 60° to the vertical, so each contact face is at 30° to the horizontal. tan φ = 0.25, so φ = 14.04°.
+D Body C: by symmetry the two reactions R are equal. Each makes 30° + 14.04° = 44.04° with the vertical.
+E Body C, vertical: 2R cos 44.04° = 1000
+S R = 500/0.7189 = 695.5 N
+D One wedge: R (reversed), the floor reaction N with friction 0.25N, and P.
+E Vertical: N = R cos 44.04° = 500 N
+E Horizontal: P = R sin 44.04° + 0.25N
+S P = 483.5 + 125 = 608.5 N
+= P = 608.5 N on each wedge
+
+#b-sqpq | B | 2 | par | l21/13a:6
+Q On a 1 m square ABCD, forces 100 N, 200 N, P and Q act along AB, BC, CD and DA, and 100 N acts along CA. Find P and Q if the system is a couple, and find the couple.
+F geo([['p',[0,0,4,0,4,4,0,4],'body'],['a',1,-0.45,3,-0.45,'100 N'],['a',4.45,1,4.45,3,'200 N'],['a',3,4.45,1,4.45,'P'],['a',-0.45,3,-0.45,1,'Q'],['a',4,4,1.6,1.6,'100 N'],['k',0,0,'A','s'],['k',4,0,'B','s'],['k',4,4,'C','n'],['k',0,4,'D','n']])
+D For a couple, the resultant force must be zero.
+E ΣF_x = 0: 100 - P - 100 cos 45° = 0
+S P = 100 - 70.71 = 29.29 N
+E ΣF_y = 0: 200 - Q - 100 sin 45° = 0
+S Q = 200 - 70.71 = 129.29 N
+E Moments about A: 200 × 1 + P × 1 (the others pass through A)
+S M = 200 + 29.29 = 229.3 N m
+= P = 29.29 N, Q = 129.29 N, couple = 229.3 N m anticlockwise
+
+#b-beaml21 | B | 2 | beam | l21/13b:8
+Q A 6 m simply supported beam carries 4 kN at 1.5 m, a spread load of 2 kN/m from 1.5 m to 3 m, and 1.5 kN at 4.5 m. Find the reactions.
+F geo([['l',0,0,6,0],['p',[0,0,-0.22,-0.44,0.22,-0.44],'body'],['c',6,-0.22,0.22,''],['p',[1.5,0,3,0,3,0.5,1.5,0.5],'body2','2 kN/m'],['a',1.5,1.5,1.5,0.5,'4 kN'],['a',4.5,1.1,4.5,0,'1.5 kN'],['k',0,0,'A','n'],['k',6,0,'B','n'],['d',0,-0.9,1.5,-0.9,'1.5'],['d',1.5,-0.9,3,-0.9,'1.5'],['d',3,-0.9,4.5,-0.9,'1.5'],['d',4.5,-0.9,6,-0.9,'1.5 m']])
+D The spread load is 2 × 1.5 = 3 kN in total. It acts at its middle, 2.25 m from A.
+E Moments about A: R_B × 6 = 4 × 1.5 + 3 × 2.25 + 1.5 × 4.5 = 19.5
+S R_B = 3.25 kN
+E R_A = 4 + 3 + 1.5 - 3.25
+= R_A = 5.25 kN, R_B = 3.25 kN
+! The syllabus only mentions concentrated vertical loads. This is the only paper with a spread load, so do not spend time on it.
+
+#b-inc5 | B | 2 | fblk | l21/14a:5
+Q An incline rises 1 in 5. Find the effort parallel to the plane needed to pull a 100 N body up. µ = 0.25.
+E sin θ = 1/5 = 0.2, cos θ = 0.98
+E N = 100 cos θ = 98 N, friction = 0.25 × 98 = 24.5 N (down the plane)
+E P = 100 sin θ + 24.5 = 20 + 24.5
+= P = 44.5 N
+
+#b-lad300 | B | 2 | lad | l21/14b:9 d22/14a:7 m25/14:14
+Q A uniform 6 m ladder weighing 300 N leans at 30° to a vertical wall. A 750 N man climbs it. µ = 0.2 at both the wall and the floor. How far up can he climb before the ladder slips?
+F geo([['w',3,6,3,0],['w',-1.6,0,3,0],['l',0,0,3,5.2],['a',1.5,2.6,1.5,0.9,'300 N'],['a',0.96,1.66,0.96,0.1,'750 N'],['a',0,-1.6,0,-0.05,'N_A'],['a',-1.5,0.15,-0.05,0.15,'F_A'],['a',5,5.2,3.6,5.2,'N_B'],['g',3,5.2,1.4,240,270,'30°'],['k',0,0,'A','w'],['k',3,5.2,'B','w']])
+D Forces: N_A up and F_A = 0.2N_A (towards the wall) at the floor; N_B (away from the wall) and F_B = 0.2N_B (up) at the wall; 300 N at 3 m, 750 N at x m along the ladder.
+E Horizontal: N_B = 0.2N_A
+E Vertical: N_A + 0.2N_B = 300 + 750 = 1050
+S N_A(1 + 0.04) = 1050, so N_A = 1009.6 N and N_B = 201.9 N
+E Moments about A (the ladder is at 60° to the floor): N_B × 6 sin 60° + 0.2N_B × 6 cos 60° = 300 × 3 cos 60° + 750 × x cos 60°
+S 1049.2 + 121.2 = 450 + 375x
+S x = 720.4/375 = 1.92 m
+= The ladder slips when the man is 1.92 m up from the foot (0.32 of the length)
+! In July 2021 the length was not given. Then write the answer as 0.32 × length.
+T Came three times. If you learn only one Module 2 problem, learn this.
+
+#b-pull150 | B | 2 | fblk | n22/13a:9
+Q A body on a rough floor needs a pull of 150 N at 30° to the floor to just move it. A push of 200 N at 30° also just moves it. Find the weight and µ.
+F geo([['w',-3,0,3,0],['p',[-1.4,0,1.4,0,1.4,2,-1.4,2],'body','W'],['a',1.4,1.2,3.9,2.65,'150 N'],['w',7,0,13,0],['p',[8.6,0,11.4,0,11.4,2,8.6,2],'body','W'],['a',13.9,2.65,11.4,1.2,'200 N']])
+E Pull: N = W - 150 sin 30° = W - 75, and µ(W - 75) = 150 cos 30° = 129.9
+E Push: N = W + 200 sin 30° = W + 100, and µ(W + 100) = 200 cos 30° = 173.2
+S Divide: (W + 100)/(W - 75) = 173.2/129.9 = 1.333, so W + 100 = 1.333W - 100
+S W = 600 N and µ = 129.9/525 = 0.247
+= W = 600 N, µ = 0.247
+T Pulling reduces N, pushing increases it. That is why pulling is easier.
+
+#b-beamn22 | B | 2 | beam | n22/13b:5
+Q A 9 m beam is hinged at A with a roller at B on a 30° plane. Forces: 5 kN down at 1 m, 4 kN at 3 m acting up to the right at 30° to the beam, 8 kN down at 6 m and 10 kN down at 8 m. Find the reactions.
+F geo([['l',0,0,9,0],['p',[0,0,-0.3,-0.6,0.3,-0.6],'body'],['a',1,1.6,1,0,'5 kN'],['a',3,0,4.8,1.04,'4 kN'],['a',6,1.8,6,0,'8 kN'],['a',8,1.8,8,0,'10 kN'],['c',8.87,-0.23,0.23,''],['w',7.9,-1.05,10.3,0.33],['k',0,0,'A','n'],['k',9,0,'B','n'],['t',9.7,-0.7,'30°'],['d',0,-1.7,1,-1.7,'1'],['d',1,-1.7,3,-1.7,'2'],['d',3,-1.7,6,-1.7,'3'],['d',6,-1.7,8,-1.7,'2'],['d',8,-1.7,9,-1.7,'1 m']])
+D The 4 kN splits into 2 kN up and 3.464 kN right. R_B is perpendicular to the 30° plane: vertical R_B cos 30°, horizontal R_B sin 30° (left).
+E Moments about A: R_B cos 30° × 9 = 5 × 1 - 2 × 3 + 8 × 6 + 10 × 8 = 127
+S R_B cos 30° = 14.11, so R_B = 16.29 kN
+E V_A = 5 - 2 + 8 + 10 - 14.11 = 6.89 kN
+E H_A = 16.29 sin 30° - 3.464 = 8.147 - 3.464 = 4.68 kN (right)
+S R_A = √(6.89^2 + 4.68^2) = 8.33 kN at 55.8° to the horizontal
+= R_A = 8.33 kN, R_B = 16.29 kN
+
+#b-ladn22 | B | 2 | lad | n22/14:14
+Q A uniform 4 m ladder leans at 45° on a wall. µ = 0.4 at the wall and 0.5 at the floor. A man of half the ladder's weight climbs it. Where is he when the ladder slips?
+F geo([['w',2.83,3.4,2.83,0],['w',-1.2,0,2.83,0],['l',0,0,2.83,2.83],['a',1.41,1.41,1.41,0.3,'W'],['a',2.12,2.12,2.12,0.9,'W/2'],['g',0,0,0.7,0,45,'45°'],['k',0,0,'A','w'],['k',2.83,2.83,'B','w']])
+E Horizontal: N_B = 0.5N_A. Vertical: N_A + 0.4N_B = W + 0.5W = 1.5W
+S N_A(1 + 0.2) = 1.5W, so N_A = 1.25W and N_B = 0.625W
+E Moments about A: N_B × 4 sin 45° + 0.4N_B × 4 cos 45° = W × 2 cos 45° + 0.5W × x cos 45°
+S Cancel cos 45° and W: 2.5 + 1 = 2 + 0.5x
+S x = 1.5/0.5 = 3 m
+= The man is 3 m up from the foot
+
+#b-sq20 | B | 2 | par | d22/13a:9
+Q ABCD is a square of side 20 cm and E is the middle of AB. Forces 7, 8, 12, 5, 9 and 6 N act along AB, EC, BC, BD, CA and DE. Find the resultant and its position from E.
+F geo([['p',[0,0,4,0,4,4,0,4],'body'],['a',2.2,0,3.9,0,'7'],['a',2,0,3.2,2.4,'8'],['a',4,1,4,3.2,'12'],['a',4,0,1.4,2.6,'5'],['a',4,4,1.2,1.2,'9'],['a',0,4,1.3,1.4,'6'],['l',2,0,4,4],['l',4,0,0,4],['l',4,4,0,0],['l',0,4,2,0],['k',0,0,'A','s'],['k',4,0,'B','s'],['k',4,4,'C','n'],['k',0,4,'D','n'],['k',2,0,'E','s']])
+D EC and DE have a slope of 2 up in 1 across: cos = 0.447, sin = 0.894. The diagonals are at 45°.
+E ΣF_x = 7 + 8 × 0.447 - 5 × 0.707 - 9 × 0.707 + 6 × 0.447 = 3.36 N
+E ΣF_y = 8 × 0.894 + 12 + 5 × 0.707 - 9 × 0.707 - 6 × 0.894 = 10.96 N
+S R = √(3.36^2 + 10.96^2) = 11.46 N, tan θ = 10.96/3.36, θ = 72.9°
+E Moments about E (7, 8 and 6 N pass through E): 12 × 10 + 5 sin 45° × 10 + 9 sin 45° × 10 = 120 + 35.4 + 63.6 = 219 N cm
+S Distance from E = 219/11.46 = 19.1 cm
+= R = 11.46 N at 72.9° to AB, 19.1 cm from E
+
+#b-beamd22 | B | 2 | beam | d22/13b:5
+Q A 6 m beam is hinged at A with a roller at B on a 30° plane. It carries 10 kN at 2 m and 20 kN at 4 m. Find the reactions.
+F geo([['l',0,0,6,0],['p',[0,0,-0.22,-0.44,0.22,-0.44],'body'],['a',2,1.2,2,0,'10 kN'],['a',4,1.4,4,0,'20 kN'],['c',5.91,-0.17,0.17,''],['w',5.2,-0.76,6.9,0.22],['k',0,0,'A','n'],['k',6,0,'B','n'],['t',6.5,-0.55,'30°'],['d',0,-1.2,2,-1.2,'2 m'],['d',2,-1.2,4,-1.2,'2 m'],['d',4,-1.2,6,-1.2,'2 m']])
+E Moments about A: R_B cos 30° × 6 = 10 × 2 + 20 × 4 = 100
+S R_B cos 30° = 16.67, so R_B = 19.25 kN
+E V_A = 30 - 16.67 = 13.33 kN, H_A = 19.25 sin 30° = 9.62 kN (right)
+S R_A = √(13.33^2 + 9.62^2) = 16.44 kN, tan θ = 13.33/9.62, θ = 54.2°
+= R_A = 16.44 kN at 54.2° to the horizontal, R_B = 19.25 kN perpendicular to the plane
+
+#b-pard22 | B | 2 | par | d22/14b:7
+Q A bar AB, 0.6 m long, carries 15 N up at A, 50 N down at 0.2 m, 10 N up at 0.35 m and 20 N down at B. Reduce the system to a force and couple at A, and at B.
+F geo([['l',0,0,6,0],['a',0,-1.4,0,0,'15 N'],['a',2,1.4,2,0,'50 N'],['a',3.5,-1.4,3.5,0,'10 N'],['a',6,1.4,6,0,'20 N'],['k',0,0,'A','w'],['k',6,0,'B','e'],['d',0,-2,2,-2,'0.2'],['d',2,-2,3.5,-2,'0.15'],['d',3.5,-2,6,-2,'0.25 m']])
+E R = 15 - 50 + 10 - 20 = -45 N (downwards)
+E Moment about A: -50 × 0.2 + 10 × 0.35 - 20 × 0.6 = -10 + 3.5 - 12 = -18.5 N m (clockwise)
+E Moment about B: -15 × 0.6 + 50 × 0.4 - 10 × 0.25 = -9 + 20 - 2.5 = 8.5 N m (anticlockwise)
+S (As a single force: 45 N down at 18.5/45 = 0.411 m from A.)
+= At A: 45 N down with 18.5 N m clockwise. At B: 45 N down with 8.5 N m anticlockwise.
+
+#b-wedd23 | B | 2 | wdg | d23/13:14
+Q A 1000 N block rests on a 15° wedge and leans against a vertical wall. µ = 0.3 at all surfaces. Find the least horizontal force on the wedge that raises the block.
+F geo([['w',0,9,0,0],['w',0,0,12,0],['p',[0,0.8,9,3.2,9,0,0,0],'body','wedge'],['p',[0,0.8,6,2.4,6,7.6,0,7.6],'body2','1000 N'],['a',12,1.4,9,1.4,'P'],['t',10.7,3,'15°']])
+D tan φ = 0.3, so φ = 16.7°.
+D Block (moves up): wall reaction R_1 at 16.7° to the horizontal, wedge reaction R_2 at 15° + 16.7° = 31.7° to the vertical.
+E Horizontal: R_1 cos 16.7° = R_2 sin 31.7°
+E Vertical: R_2 cos 31.7° = 1000 + R_1 sin 16.7°
+S R_1 = 0.5486R_2, so 0.8508R_2 - 0.1576R_2 = 1000 and R_2 = 1442.6 N (R_1 = 791.4 N)
+D Wedge (moves in): floor normal N with friction 0.3N.
+E Vertical: N = R_2 cos 31.7° = 1227.4 N
+E Horizontal: P = R_2 sin 31.7° + 0.3N = 758 + 368.2
+= P = 1126.3 N
+
+#b-beamd23 | B | 2 | beam | d23/14:14
+Q An 8.5 m beam is hinged at A with a roller at B on a 30° plane. Loads: 10 N down at 2 m, 15 N down at 5 m, and 18 N at 6 m acting down to the left at 60° to the beam. Find the reactions.
+F geo([['l',0,0,8.5,0],['p',[0,0,-0.3,-0.6,0.3,-0.6],'body'],['a',2,1.5,2,0,'10 N'],['a',5,1.6,5,0,'15 N'],['a',7,1.73,6,0,'18 N'],['c',8.38,-0.21,0.22,''],['w',7.5,-0.97,9.8,0.36],['k',0,0,'A','n'],['k',8.5,0,'B','n'],['t',9.3,-0.6,'30°'],['d',0,-1.6,2,-1.6,'2 m'],['d',2,-1.6,5,-1.6,'3 m'],['d',5,-1.6,6,-1.6,'1'],['d',6,-1.6,8.5,-1.6,'2.5 m']])
+D FBD: H_A and V_A at the hinge. R_B perpendicular to the plane, so 30° to the vertical and leaning left. The 18 N splits into 15.59 N down and 9 N left.
+E Moments about A: R_B cos 30° × 8.5 = 10 × 2 + 15 × 5 + 15.59 × 6 = 188.5
+S R_B cos 30° = 22.18, so R_B = 25.61 N
+E ΣF_y = 0: V_A = 10 + 15 + 15.59 - 22.18 = 18.41 N
+E ΣF_x = 0: H_A = 9 + 25.61 sin 30° = 9 + 12.81 = 21.81 N (right)
+S R_A = √(18.41^2 + 21.81^2) = 28.54 N, tan θ = 18.41/21.81, θ = 40.2°
+= R_B = 25.61 N, R_A = 28.54 N at 40.2° to the horizontal
+
+#b-wedn23 | B | 2 | wdg | n23/13:14
+Q A 2000 kg body is raised by pushing two 10° wedges towards each other under it. µ = 0.2 at all surfaces. Find the force P on each wedge.
+F geo([['w',-8,0,8,0],['p',[0,0.6,5,1.5,5,4.6,-5,4.6,-5,1.5],'body2','2000 kg'],['p',[0.5,0,0.5,0.68,5.6,1.6,5.6,0],'body',''],['p',[-0.5,0,-0.5,0.68,-5.6,1.6,-5.6,0],'body',''],['a',-8.4,0.7,-5.6,0.7,'P'],['a',8.4,0.7,5.6,0.7,'P'],['t',6.7,1.7,'10°']])
+D W = 2000 × 9.81 = 19620 N. tan φ = 0.2, so φ = 11.31°.
+D By symmetry, each wedge carries half the load. The contact reaction R makes 10° + 11.31° = 21.31° with the vertical.
+E Body, vertical: 2R cos 21.31° = 19620
+S R = 9810/0.9316 = 10530 N
+E Wedge, vertical: N = R cos 21.31° = 9810 N
+E Wedge, horizontal: P = R sin 21.31° + 0.2N
+S P = 3826.7 + 1962 = 5788.7 N
+= P = 5789 N (about 5.79 kN) on each wedge
+
+#b-ladn23 | B | 2 | lad | n23/14:14
+Q A uniform 5 m ladder weighing 260 N leans at 30° to a wall. It is about to slip when a 780 N man is 1.64 m along it from the foot. Find the reactions and µ (same at wall and floor).
+F geo([['w',2.5,5,2.5,0],['w',-1.4,0,2.5,0],['l',0,0,2.5,4.33],['a',1.25,2.16,1.25,0.8,'260 N'],['a',0.82,1.42,0.82,0.1,'780 N'],['g',2.5,4.33,1.2,240,270,'30°'],['k',0,0,'A','w'],['k',2.5,4.33,'B','w']])
+E Horizontal: N_B = µN_A. Vertical: N_A + µN_B = 260 + 780 = 1040
+S So N_A(1 + µ^2) = 1040 and N_B = µN_A
+E Moments about A: N_B × 5 sin 60° + µN_B × 5 cos 60° = 260 × 2.5 cos 60° + 780 × 1.64 cos 60° = 325 + 639.6 = 964.6
+S Put N_B = 1040µ/(1 + µ^2): 1040µ(4.33 + 2.5µ) = 964.6(1 + µ^2)
+S 1635.4µ^2 + 4503.2µ - 964.6 = 0, so µ = 0.2
+S N_A = 1040/1.04 = 1000 N, N_B = 200 N, F_A = 200 N, F_B = 40 N
+= µ = 0.2. Floor: 1000 N up and 200 N friction. Wall: 200 N and 40 N friction.
+
+#b-bar45 | B | 2 | fblk | a24/13:14
+Q Two identical blocks A and B are joined by a light bar. A touches a vertical wall and B rests on the floor. The bar is at 45° and sliding is about to start. µ is the same everywhere. Find µ.
+F geo([['w',0,7,0,0],['w',0,0,8,0],['p',[0,4.4,1.6,4.4,1.6,6,0,6],'body','A'],['p',[4.8,0,6.4,0,6.4,1.6,4.8,1.6],'body','B'],['l',0.8,5.2,5.2,0.8],['g',5.2,0.8,1.6,135,180,'45°'],['dl',5.2,0.8,2.6,0.8]])
+D A tends to slide down, B tends to slide away from the wall. The bar is in compression, S. Let each block weigh W.
+E Block A: N_1 = S cos 45° (wall), and S sin 45° + µN_1 = W
+S Let k = S cos 45°. Then k(1 + µ) = W
+E Block B: N_2 = W + S sin 45° = W + k, and µN_2 = S cos 45° = k
+S µ(W + k) = k. Put W = k(1 + µ): µ(2 + µ) = 1
+S µ^2 + 2µ - 1 = 0, so µ = -1 + √2
+= µ = 0.414
+
+#b-bar6 | B | 2 | beam | a24/14:14
+Q A light 6 m bar rests on two smooth planes, 30° at the left end A and 45° at the right end B. It carries P at 2 m from A, acting down to the right at 60° to the vertical, and 100 N down at 4.5 m. Find P and the reactions that keep it horizontal.
+F geo([['l',0,0,6,0],['w',-1.3,0.75,1.3,-0.75],['w',4.8,-1.2,7.2,1.2],['a',0.7,0.75,2,0,'P'],['a',4.5,1.5,4.5,0,'100 N'],['a',-0.7,-1.21,0,0,'R_A'],['a',7,-1,6,0,'R_B'],['k',0,0,'A','n'],['k',6,0,'B','n'],['d',0,-1.9,2,-1.9,'2 m'],['d',2,-1.9,4.5,-1.9,'2.5 m'],['d',4.5,-1.9,6,-1.9,'1.5 m']])
+D Smooth planes push at right angles. R_A is at 30° to the vertical, leaning right. R_B is at 45° to the vertical, leaning left. P has 0.5P down and 0.866P right.
+E Moments about A: R_B cos 45° × 6 = 0.5P × 2 + 100 × 4.5, so 6(0.7071R_B) = P + 450
+E ΣF_x = 0: 0.5R_A + 0.866P = 0.7071R_B
+E ΣF_y = 0: 0.866R_A + 0.7071R_B = 0.5P + 100
+S Let y = 0.7071R_B. Then P = 6y - 450.
+S From ΣF_x: R_A = 2y - 1.732P. Put in ΣF_y: 1.732y - 1.5P + y = 0.5P + 100, so 2.732y - 2P = 100
+S 2.732y - 12y + 900 = 100, so y = 86.32 and P = 67.9 N
+S R_B = 86.32/0.7071 = 122.1 N and R_A = 172.63 - 117.63 = 55 N
+= P = 67.9 N, R_A = 55 N, R_B = 122.1 N
+
+#b-blk500 | B | 2 | fblk | m24/13:14
+Q Two blocks, 500 N (lower) and 1000 N (upper), are joined by a cord on an inclined plane. µ = 0.4 for both. Find the angle at which they start to slide and the tension in the cord.
+F geo([['w',0,0,12,4.8],['p',[2.2,0.88,4.4,1.76,3.8,3.2,1.6,2.35],'body','500'],['p',[6.6,2.64,9.2,3.68,8.6,5.4,5.9,4.4],'body2','1000'],['l',4.1,2.5,6.25,3.5],['l',0,0,5,0],['g',0,0,2.2,0,21.8,'θ']])
+D When sliding is about to start, friction on both blocks is at its limit and acts up the plane.
+E Lower block: T + 0.4 × 500 cos θ = 500 sin θ
+E Upper block: 0.4 × 1000 cos θ = 1000 sin θ + T
+S Add: 0.4 × 1500 cos θ = 1500 sin θ, so tan θ = 0.4
+S θ = 21.8°
+S Put θ in the first equation: T = 500 sin 21.8° - 200 cos 21.8° = 185.7 - 185.7 = 0
+= θ = 21.8°, tension = 0
+! Both blocks have the same µ, so each one would slide by itself at the same angle and the cord carries nothing. If the paper had different values, use the same two equations and T will not be zero.
+
+#b-ladm24 | B | 2 | lad | m24/14:14
+Q A uniform 5 m ladder weighing 250 N leans on a wall. µ = 0.3 at the floor and 0.2 at the wall. It just holds a 900 N man standing 2 m from the top. Find the angle with the floor and the reactions.
+F geo([['w',2.38,5,2.38,0],['w',-1.4,0,2.38,0],['l',0,0,2.38,4.39],['a',1.19,2.2,1.19,0.8,'250 N'],['a',1.43,2.64,1.43,0.1,'900 N'],['g',0,0,0.8,0,61.5,'θ'],['k',0,0,'A','w'],['k',2.38,4.39,'B','w']])
+D At the point of slipping: F_A = 0.3N_A at the floor and F_B = 0.2N_B at the wall. The man is 3 m from the foot.
+E Horizontal: N_B = 0.3N_A. Vertical: N_A + 0.2N_B = 1150
+S N_A = 1150/1.06 = 1084.9 N and N_B = 325.5 N
+S F_A = 325.5 N and F_B = 65.1 N
+E Moments about A: N_B × 5 sin θ + F_B × 5 cos θ = 250 × 2.5 cos θ + 900 × 3 cos θ
+S Divide by cos θ: 1627.4 tan θ + 325.5 = 3325, so tan θ = 1.843
+= θ = 61.5°. Floor: 1084.9 N and 325.5 N friction. Wall: 325.5 N and 65.1 N friction.
+
+#b-beam11 | B | 2 | beam | n24/14:14 mod/14:14
+Q An 11 m beam is hinged at A and has a roller at B. Loads: 10 kN down at 2 m, 20 kN down at 5 m, and 15 kN at 7 m acting down to the left at 30° to the beam. Find the reactions.
+F geo([['l',0,0,11,0],['p',[0,0,-0.35,-0.7,0.35,-0.7],'body'],['c',11,-0.35,0.35,''],['w',10.2,-0.7,11.8,-0.7],['a',2,1.7,2,0,'10 kN'],['a',5,1.9,5,0,'20 kN'],['a',9,1.15,7,0,'15 kN'],['k',0,0,'A','n'],['k',11,0,'B','n'],['d',0,-1.6,2,-1.6,'2 m'],['d',2,-1.6,5,-1.6,'3 m'],['d',5,-1.6,7,-1.6,'2 m'],['d',7,-1.6,11,-1.6,'4 m']])
+D FBD: H_A and V_A at the hinge, R_B up at the roller. The 15 kN splits into 15 sin 30° = 7.5 kN down and 15 cos 30° = 12.99 kN left.
+E Moments about A: R_B × 11 = 10 × 2 + 20 × 5 + 7.5 × 7 = 172.5
+S R_B = 15.68 kN
+E ΣF_y = 0: V_A = 10 + 20 + 7.5 - 15.68 = 21.82 kN
+E ΣF_x = 0: H_A = 12.99 kN (to the right)
+S R_A = √(21.82^2 + 12.99^2) = 25.39 kN, tan θ = 21.82/12.99, θ = 59.2°
+= R_B = 15.68 kN up, R_A = 25.39 kN at 59.2° to the horizontal
+
+#b-ab500 | B | 2 | wdg | d24/13:14 mod/13:14
+Q Block A (500 N) touches a vertical wall and rests on the sloping face (60° to the horizontal) of block B (1000 N), which is on the floor. µ = 0.25 at the floor, 0.3 at the wall and 0.2 between the blocks. Find the horizontal force P on B needed to keep the system in equilibrium.
+F geo([['w',0,8,0,0],['w',0,0,12,0],['p',[0,3,4.73,3,6.46,6,0,6],'body2','A 500 N'],['p',[3,0,7.4,0,7.4,4.2,5.42,4.2],'body','B 1000 N'],['a',10.4,2,7.4,2,'P'],['g',3,0,1.2,0,60,'60°']])
+D Without enough push, A slides down and forces B to the right. So friction on A acts up at the wall and up along the slope. Friction on B at the floor acts to the left.
+D Between the blocks, N_1 is at right angles to the 60° face: 0.866N_1 horizontal and 0.5N_1 vertical. Friction 0.2N_1 acts along the face: 0.1N_1 horizontal and 0.173N_1 vertical.
+E Block A, horizontal: N_2 = 0.866N_1 - 0.1N_1 = 0.766N_1 (N_2 is the wall reaction)
+E Block A, vertical: 0.3N_2 + 0.5N_1 + 0.173N_1 = 500
+S 0.230N_1 + 0.673N_1 = 500, so N_1 = 553.7 N and N_2 = 424.2 N
+E Block B, vertical: N_3 = 1000 + 0.673N_1 = 1372.8 N
+E Block B, horizontal: P + 0.25N_3 = 0.766N_1
+S P = 424.2 - 343.2 = 81 N
+= P = 81 N (the least force that keeps equilibrium)
+
+#b-ladd24 | B | 2 | lad | d24/14a:9
+Q A uniform 13 m ladder weighing 25 N leans on a smooth wall with its foot 5 m from the wall. µ at the floor is 0.3. Find the friction at the floor and show that the ladder stays in equilibrium.
+F geo([['w',5,13,5,0],['w',-2.5,0,5,0],['l',0,0,5,12],['a',2.5,6,2.5,2,'25 N'],['a',0,-3,0,-0.1,'N_A'],['a',-2.6,0.4,-0.2,0.4,'F_A'],['a',8.4,12,5.8,12,'N_B'],['d',0,-4,5,-4,'5 m'],['k',0,0,'A','e'],['k',5,12,'B','w']])
+D Height of the top = √(13^2 - 5^2) = 12 m. The wall is smooth, so it gives only N_B.
+E Vertical: N_A = 25 N. Horizontal: F_A = N_B.
+E Moments about A: N_B × 12 = 25 × 2.5
+S N_B = 5.21 N, so the friction needed is F_A = 5.21 N
+E Limiting friction = µN_A = 0.3 × 25 = 7.5 N
+S 5.21 N is less than 7.5 N, so the floor can supply it and the ladder does not slip.
+= F_A = 5.21 N, less than 7.5 N, so the ladder is in equilibrium
+
+#b-unlike | B | 2 | par | d24/14b:5
+Q Two unlike parallel forces act 450 mm apart. Their resultant is 900 N, acting 200 mm from the greater force. Find the forces.
+F geo([['a',0,0,0,3,'P'],['a',4.5,2,4.5,0.4,'Q'],['a',-2,0,-2,2.4,'900 N'],['d',-2,-0.7,0,-0.7,'200'],['d',0,-0.7,4.5,-0.7,'450 mm']])
+D For unlike forces, the resultant lies outside, on the side of the greater force P.
+E P - Q = 900
+E Moments about P's line: 900 × 200 = Q × 450
+S Q = 400 N, so P = 1300 N
+= P = 1300 N, Q = 400 N
+
+#b-beamtypes | B | 2 | supp | m25/13a:6
+Q Explain the different types of beams with neat sketches.
+F geo([['l',0,0,3,0],['p',[0,0,-0.3,-0.6,0.3,-0.6],'body'],['c',3,-0.3,0.3,''],['t',1.5,0.8,'Simply supported'],['l',6,0,9,0],['w',6,1,6,-1],['t',7.8,0.8,'Cantilever'],['l',12,0,16,0],['p',[12,0,11.7,-0.6,12.3,-0.6],'body'],['c',14.6,-0.3,0.3,''],['t',14,0.8,'Overhanging'],['l',0,-4,3,-4],['w',0,-3,0,-5],['w',3,-3,3,-5],['t',1.5,-3.2,'Fixed'],['l',6,-4,9,-4],['w',6,-3,6,-5],['c',9,-4.3,0.3,''],['t',7.7,-3.2,'Propped'],['l',12,-4,16,-4],['p',[12,-4,11.7,-4.6,12.3,-4.6],'body'],['c',14,-4.3,0.3,''],['c',16,-4.3,0.3,''],['t',14,-3.2,'Continuous']])
+S **Simply supported beam:** rests freely on two supports at its ends.
+S **Cantilever beam:** fixed at one end, free at the other. Example: a balcony.
+S **Overhanging beam:** extends beyond one or both supports.
+S **Fixed beam:** both ends are built in, so they cannot rotate.
+S **Propped cantilever:** fixed at one end and simply supported at the other.
+S **Continuous beam:** rests on more than two supports. Example: a long bridge.
+S The first three can be solved by equilibrium equations alone (statically determinate). The last three cannot.
+
+#b-beamm25 | B | 2 | beam | m25/13b:8
+Q A 6 m simply supported beam carries 1000 N at 3 m and 400 N at 4.5 m from A. Find the reactions.
+F geo([['l',0,0,6,0],['p',[0,0,-0.22,-0.44,0.22,-0.44],'body'],['c',6,-0.22,0.22,''],['a',3,1.4,3,0,'1000 N'],['a',4.5,1.1,4.5,0,'400 N'],['k',0,0,'A','n'],['k',6,0,'B','n'],['d',0,-1,3,-1,'3 m'],['d',3,-1,4.5,-1,'1.5 m'],['d',4.5,-1,6,-1,'1.5 m']])
+E Moments about A: R_B × 6 = 1000 × 3 + 400 × 4.5 = 4800
+S R_B = 800 N
+E ΣF_y = 0: R_A = 1400 - 800 = 600 N
+S Check, moments about B: 600 × 6 = 1000 × 3 + 400 × 1.5 = 3600. Correct.
+= R_A = 600 N, R_B = 800 N
+
+#b-pard25 | B | 2 | par | d25/13a:8
+Q A 1.2 m bar AB carries 15 N up at A, 60 N down at 0.4 m, 10 N up at 0.7 m and 25 N down at B. Reduce it to (i) a single force, (ii) a force and moment at A, (iii) a force and moment at B.
+F geo([['l',0,0,6,0],['a',0,-1.4,0,0,'15 N'],['a',2,1.4,2,0,'60 N'],['a',3.5,-1.4,3.5,0,'10 N'],['a',6,1.4,6,0,'25 N'],['k',0,0,'A','w'],['k',6,0,'B','e'],['d',0,-2,2,-2,'0.4'],['d',2,-2,3.5,-2,'0.3'],['d',3.5,-2,6,-2,'0.5 m']])
+E R = 15 - 60 + 10 - 25 = -60 N (downwards)
+E Moment about A: -60 × 0.4 + 10 × 0.7 - 25 × 1.2 = -24 + 7 - 30 = -47 N m (clockwise)
+S (i) Distance from A = 47/60 = 0.783 m
+E Moment about B: -15 × 1.2 + 60 × 0.8 - 10 × 0.5 = -18 + 48 - 5 = 25 N m (anticlockwise)
+= (i) 60 N down at 0.783 m from A. (ii) At A: 60 N down and 47 N m clockwise. (iii) At B: 60 N down and 25 N m anticlockwise.
+
+#b-beamd25 | B | 2 | beam | d25/13b:6
+Q A 6 m simply supported beam carries 10 kN at 2 m and 20 kN at 4 m, plus a clockwise couple of 40 kN m at 4 m. Find the reactions.
+F geo([['l',0,0,6,0],['p',[0,0,-0.22,-0.44,0.22,-0.44],'body'],['c',6,-0.22,0.22,''],['a',2,1.2,2,0,'10 kN'],['a',4,1.4,4,0,'20 kN'],['t',4.9,0.55,'40 kN m ↻'],['k',0,0,'A','n'],['k',6,0,'B','n'],['d',0,-1,2,-1,'2 m'],['d',2,-1,4,-1,'2 m'],['d',4,-1,6,-1,'2 m']])
+E Moments about A: R_B × 6 = 10 × 2 + 20 × 4 + 40 = 140
+S R_B = 23.33 kN
+E ΣF_y = 0: R_A = 30 - 23.33
+= R_A = 6.67 kN, R_B = 23.33 kN
+
+#b-ladd25 | B | 2 | lad | d25/14a:10
+Q A uniform 6 m ladder weighing 18 N leans at 60° to the floor. µ = 0.35 at the floor and 0.25 at the wall. How far can a 250 N man climb before it slips?
+F geo([['w',3,6,3,0],['w',-1.6,0,3,0],['l',0,0,3,5.2],['a',1.5,2.6,1.5,1.4,'18 N'],['a',1.94,3.37,1.94,0.95,'250 N'],['g',0,0,0.9,0,60,'60°'],['k',0,0,'A','w'],['k',3,5.2,'B','w']])
+E Horizontal: N_B = 0.35N_A. Vertical: N_A + 0.25N_B = 268
+S N_A = 268/1.0875 = 246.4 N and N_B = 86.25 N
+E Moments about A: N_B × 6 sin 60° + 0.25N_B × 6 cos 60° = 18 × 3 cos 60° + 250 × x cos 60°
+S 448.2 + 64.7 = 27 + 125x
+S x = 485.9/125 = 3.89 m
+= The man can climb 3.89 m along the ladder
+
+#b-repose4 | B | 2 | claw | d21/13b:7 d25/14b:4
+Q Define angle of friction and angle of repose. Prove that they are equal.
+F geo([['w',0,0,10,5.77],['p',[4.1,2.37,6.3,3.64,5.4,5.2,3.2,3.93],'body',''],['a',4.75,3.78,4.75,0.7,'W'],['a',4.75,3.78,3.25,6.38,'N'],['a',6.25,3.9,8.4,5.14,'F'],['l',0,0,5,0],['g',0,0,2.2,0,30,'α']])
+S **Angle of friction φ:** the angle between the normal reaction and the resultant of normal reaction and limiting friction. tan φ = F/N = µ.
+S **Angle of repose α:** the steepest angle at which a body stays on an inclined plane by itself.
+S **Proof:** let the plane be at the angle of repose, so the block is just about to slide.
+E Along the plane: F = W sin α. Perpendicular: N = W cos α.
+S F/N = tan α. Also F/N = µ = tan φ.
+= α = φ
+
+#b-ladd21 | B | 2 | lad | d21/13a:7
+Q A uniform 4 m ladder weighing 300 N leans on a smooth wall with its foot 1.5 m from the wall. µ at the floor is 0.25. Find the friction at the floor and show that the ladder is in equilibrium.
+F geo([['w',1.5,4.3,1.5,0],['w',-1,0,1.5,0],['l',0,0,1.5,3.71],['a',0.75,1.85,0.75,0.6,'300 N'],['a',0,-1.1,0,-0.05,'N_A'],['a',-1.1,0.12,-0.05,0.12,'F_A'],['a',2.7,3.71,1.8,3.71,'N_B'],['k',0,0,'A','e'],['k',1.5,3.71,'B','w']])
+D Height of the top = √(4^2 - 1.5^2) = 3.708 m.
+E Vertical: N_A = 300 N. Horizontal: F_A = N_B.
+E Moments about A: N_B × 3.708 = 300 × 0.75
+S N_B = 60.7 N, so F_A = 60.7 N
+E Limiting friction = 0.25 × 300 = 75 N
+S 60.7 N is less than 75 N, so the ladder does not slip.
+= F_A = 60.7 N, less than 75 N, so the ladder is in equilibrium
+
+#b-blkP | B | 2 | fblk | d21/14:14
+Q Block A (6 kN) on a 50° incline is joined by a wire over a smooth pulley to block B (3.5 kN) on the horizontal top. µ = 0.2. Find the least force P on B, at 25° above the horizontal, that will move the blocks.
+F geo([['w',0,0,6,7.15],['w',6,7.15,14,7.15],['p',[2.4,2.86,3.9,4.65,2.5,5.8,1,4.03],'body','A'],['p',[8.6,7.15,11,7.15,11,9,8.6,9],'body2','B'],['l',3.2,5.2,5.6,8.05],['l',6,8.2,8.6,8.2],['o',6,7.75,0.45],['a',11,8.2,13.6,9.4,'P'],['g',0,0,1.8,0,50,'50°'],['l',0,0,4,0]])
+D P pulls B to the right, so A moves up the incline. Friction opposes both.
+E Block A: N_A = 6 cos 50° = 3.857 kN. T = 6 sin 50° + 0.2 × 3.857
+S T = 4.596 + 0.771 = 5.368 kN
+E Block B: N_B = 3.5 - P sin 25°, and P cos 25° = T + 0.2N_B
+S 0.9063P = 5.368 + 0.7 - 0.0845P, so 0.9908P = 6.068
+= P = 6.12 kN, T = 5.37 kN
+
+#b-beamm26 | B | 2 | beam | m26/13:14
+Q A 6 m beam is hinged at A and has a roller at B. Loads: 4 kN at 1 m acting down to the right at 30°, 6 kN at 2.5 m acting down to the left at 45°, and 8 kN at 4.5 m acting down to the right at 60° (angles with the beam). Find the reactions.
+F geo([['l',0,0,6,0],['p',[0,0,-0.22,-0.44,0.22,-0.44],'body'],['c',6,-0.22,0.22,''],['w',5.4,-0.44,6.6,-0.44],['a',-0.2,0.7,1,0,'4 kN'],['a',3.45,0.95,2.5,0,'6 kN'],['a',3.8,1.21,4.5,0,'8 kN'],['k',0,0,'A','w'],['k',6,0,'B','n'],['d',0,-1.1,1,-1.1,'1 m'],['d',1,-1.1,2.5,-1.1,'1.5 m'],['d',2.5,-1.1,4.5,-1.1,'2 m'],['d',4.5,-1.1,6,-1.1,'1.5 m']])
+D Split every load. 4 kN: 2 down, 3.464 right. 6 kN: 4.243 down, 4.243 left. 8 kN: 6.928 down, 4 right.
+E Moments about A: R_B × 6 = 2 × 1 + 4.243 × 2.5 + 6.928 × 4.5 = 43.78
+S R_B = 7.3 kN
+E ΣF_y = 0: V_A = 2 + 4.243 + 6.928 - 7.297 = 5.87 kN
+E ΣF_x = 0: H_A = 3.464 - 4.243 + 4 = 3.22 kN, acting to the left
+S R_A = √(5.87^2 + 3.22^2) = 6.7 kN, tan θ = 5.87/3.22, θ = 61.3°
+= R_B = 7.3 kN up, R_A = 6.7 kN at 61.3° to the horizontal (up and to the left)
+
+#b-ladm26 | B | 2 | lad | m26/14a:9
+Q A uniform 25 m ladder of weight W leans at 45° between a wall (µ = 0.25) and the floor (µ = 0.3). A man weighing 0.6W climbs it. Where is he when the ladder slips?
+F geo([['w',17.7,21,17.7,0],['w',-7,0,17.7,0],['l',0,0,17.7,17.7],['a',8.85,8.85,8.85,3,'W'],['a',1.71,1.71,1.71,-3.6,'0.6W'],['g',0,0,5,0,45,'45°'],['k',0,0,'A','w'],['k',17.7,17.7,'B','w']])
+E Horizontal: N_B = 0.3N_A. Vertical: N_A + 0.25N_B = 1.6W
+S N_A = 1.6W/1.075 = 1.488W and N_B = 0.4465W
+E Moments about A (45° ladder, so cos 45° cancels everywhere): N_B × 25 + 0.25N_B × 25 = W × 12.5 + 0.6W × x
+S 11.163 + 2.791 = 12.5 + 0.6x, so 0.6x = 1.454
+= x = 2.42 m from the foot of the ladder
+
+#b-sq2 | B | 2 | par | m26/14b:5
+Q ABCD is a 2 m square. Forces 10, 20, 80 and 50 N act along AB, BC, CD and DA, 50√2 N along AC and 20√2 N along DB. Show that they form a couple and find its moment.
+F geo([['p',[0,0,4,0,4,4,0,4],'body'],['a',1,-0.45,3,-0.45,'10'],['a',4.45,1,4.45,3,'20'],['a',3,4.45,1,4.45,'80'],['a',-0.45,3,-0.45,1,'50'],['a',0,0,2.6,2.6,'50√2'],['a',0,4,2.9,1.1,'20√2'],['l',0,0,4,4],['l',0,4,4,0],['k',0,0,'A','s'],['k',4,0,'B','s'],['k',4,4,'C','n'],['k',0,4,'D','n']])
+D 50√2 along AC = 50 right and 50 up. 20√2 along DB = 20 right and 20 down.
+E ΣF_x = 10 - 80 + 50 + 20 = 0. ΣF_y = 20 - 50 + 50 - 20 = 0.
+S The resultant force is zero.
+E Moments about A: BC gives 20 × 2 = 40, CD gives 80 × 2 = 160, DB gives -20 × 2 = -40 (its horizontal part at D)
+S Total = 40 + 160 - 40 = 160 N m. It is not zero, so the system is a couple.
+= Couple of 160 N m, anticlockwise

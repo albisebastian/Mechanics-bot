@@ -1,0 +1,26 @@
+/* diagrams */
+.fig { --fig-a: color-mix(in srgb, var(--m, var(--m4)) var(--mix-a), var(--card)); --fig-b: color-mix(in srgb, var(--m, var(--m4)) var(--mix-b), var(--card)); display: block; width: 100%; height: auto; margin-inline: auto; overflow: visible; }
+.fig path, .fig line { fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.fig .fb { fill: var(--fig-a); stroke: var(--fig-line); stroke-width: 2; }
+.fig .fb2 { fill: var(--fig-b); stroke: var(--fig-line); stroke-width: 2; }
+.fig .fp { fill: var(--fig-paper); stroke: var(--fig-line); stroke-width: 2; }
+.fig .fh { fill: var(--fig-paper); stroke: var(--fig-line); stroke-width: 1.8; stroke-dasharray: 5 4; }
+.fig .fl, .fig .fw, .fig .fs { stroke: var(--fig-line); stroke-width: 2.4; }
+.fig .fl.thin { stroke-width: 1.4; }
+.fig .fs { stroke-width: 2; }
+.fig .fd { stroke: var(--fig-soft); stroke-width: 1.4; stroke-dasharray: 5 5; }
+.fig .fhatch { stroke: var(--fig-soft); stroke-width: 1.4; }
+.fig .fc { stroke: var(--fig-curve); stroke-width: 2.4; }
+.fig .fch { fill: var(--fig-curve); }
+.fig .fa { stroke: var(--fig-force); stroke-width: 2.8; }
+.fig .fah { fill: var(--fig-force); }
+.fig .fax { stroke: var(--fig-soft); stroke-width: 1.4; }
+.fig .faxh { fill: var(--fig-soft); }
+.fig .fdim { stroke: var(--fig-soft); stroke-width: 1.2; }
+.fig .fdimh { fill: var(--fig-soft); }
+.fig .fg { stroke: var(--fig-curve); stroke-width: 1.8; }
+.fig .fk, .fig .fdot { fill: var(--fig-line); }
+.fig .ft { fill: var(--fig-line); font: 600 13px/1 var(--body); text-anchor: middle; paint-order: stroke; stroke: var(--fig-paper); stroke-width: 4px; stroke-linejoin: round; }
+.fig .fat { fill: var(--fig-force-ink); }
+.fig .fdt { font-weight: 500; }
+.fig .fgt { fill: var(--fig-curve-ink); }

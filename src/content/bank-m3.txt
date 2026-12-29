@@ -1,0 +1,544 @@
+#a-rog | A | 3 | midef | n23/6:3 m26/5:3
+Q Define radius of gyration.
+S **Radius of gyration (k):** the distance from an axis at which the whole area (or mass) can be imagined to be concentrated so that its moment of inertia about that axis stays the same.
+S For an area: I = Ak^2, so $k=\sqrt{\dfrac{I}{A}}$. For a mass: I = mk^2, so $k=\sqrt{\dfrac{I}{m}}$.
+S Unit: metre. Example: for a solid disc about its own axis, I = mr^2/2, so k = r/√2.
+
+#a-rogprod | A | 3 | midef | m24/5:3
+Q Define moment of inertia, radius of gyration and product of inertia.
+S **Moment of inertia:** the second moment of an area about an axis, I_x = ∫y^2 dA. It shows how strongly the section resists bending. Unit m^4.
+S **Radius of gyration:** the distance k at which the whole area can be assumed to be concentrated to give the same I. k = √(I/A).
+S **Product of inertia:** I_{xy} = ∫xy dA. It can be positive, negative or zero. It is zero if either axis is an axis of symmetry.
+
+#a-first2 | A | 3 | midef | d25/5:3
+Q Distinguish between (i) first and second moment of area, (ii) axis of reference and axis of symmetry.
+S **First moment of area** = ∫y dA (area × distance). It is used to find the centroid. Unit m^3.
+S **Second moment of area** = ∫y^2 dA (area × distance squared). It is the moment of inertia, used in bending. Unit m^4.
+S **Axis of reference:** any line we choose for measuring distances, usually the bottom or left edge.
+S **Axis of symmetry:** a line that divides the figure into two mirror halves. The centroid always lies on it.
+
+#a-cgcent | A | 3 | midef | n24/5:3
+Q Distinguish between centroid and centre of gravity.
+S **Centre of gravity:** the point through which the whole weight of a body acts, whatever its position. It is for bodies that have weight.
+S **Centroid:** the geometric centre of a line, area or volume. It is for plane figures, which have no weight.
+S If a body is uniform in density and thickness, both points are the same.
+
+#a-pax | A | 3 | axes | d21/6:3 d23/5:3 d25/6:3
+Q State and prove the parallel axis theorem.
+F geo([['c',5,5,3.4,''],['dl',0,5,10,5],['l',0,0,10,0],['k',5,5,'G','n'],['d',9.2,0,9.2,5,'h'],['p',[5.6,6.6,6.2,6.6,6.2,7.1,5.6,7.1],'body2'],['d',7.6,5,7.6,6.85,'y'],['t',10.7,5,'GG'],['t',10.7,0,'AB']])
+S **Statement:** the moment of inertia of an area about any axis is equal to its moment of inertia about a parallel axis through the centroid, plus the area times the square of the distance between the axes: I_{AB} = I_{GG} + Ah^2.
+S **Proof:** take a small area dA at distance y from the centroidal axis GG. Its distance from AB is (y + h).
+S I_{AB} = ∫(y + h)^2 dA = ∫y^2 dA + 2h∫y dA + h^2∫dA
+S Here ∫y^2 dA = I_{GG} and ∫dA = A. Also ∫y dA = 0, because y is measured from the centroid.
+S So I_{AB} = I_{GG} + Ah^2. Proved.
+
+#a-perp | A | 3 | axes | n22/5:3 d24/5:3 mod/3:3
+Q State and prove the perpendicular axis theorem.
+F geo([['a',0,0,8,0,'X'],['a',0,0,0,6,'Y'],['a',0,0,-3,-2.6,'Z'],['p',[1,1,6,1,6.6,3,4.4,5,1.6,4.4],'body'],['p',[4,3,4.6,3,4.6,3.6,4,3.6],'body2'],['l',0,0,4.3,3.3],['t',2,2.1,'r'],['dl',4.3,3.3,4.3,0],['dl',4.3,3.3,0,3.3],['t',5.3,3.4,'dA']])
+S **Statement:** the moment of inertia of a plane area about an axis perpendicular to its plane is equal to the sum of its moments of inertia about two perpendicular axes in the plane, meeting at the same point: I_{ZZ} = I_{XX} + I_{YY}.
+S **Proof:** take a small area dA at (x, y), at distance r from the Z axis. Then r^2 = x^2 + y^2.
+S I_{ZZ} = ∫r^2 dA = ∫x^2 dA + ∫y^2 dA = I_{YY} + I_{XX}. Proved.
+S I_{ZZ} is also called the polar moment of inertia.
+
+#a-pappus | A | 3 | papp | l21/5:3 a24/6:3
+Q State and explain the Pappus-Guldinus theorems.
+F geo([['dl',0,-1,0,5],['l',3,0.5,3,4],['k',3,2.25,'G','e'],['d',0,-0.4,3,-0.4,'x̄'],['t',3,4.6,'L'],['dl',8,-1,8,5],['p',[10,1,12.4,1,12.4,3.4,10,3.4],'body','A'],['d',8,-0.4,11.2,-0.4,'x̄']])
+S **First theorem (surface area):** when a plane curve of length L is rotated about an axis in its plane that does not cut it, the area of the surface made = L × distance moved by its centroid = L × θx̄. For a full turn, S = 2πx̄L.
+S **Second theorem (volume):** when a plane area A is rotated about an axis in its plane that does not cut it, the volume made = A × distance moved by its centroid = A × θx̄. For a full turn, V = 2πx̄A.
+S **Example:** a semicircle area πr^2/2 turned about its diameter gives a sphere: V = 2π × (4r/3π) × πr^2/2 = 4πr^3/3.
+
+#a-papp1 | A | 3 | papp | d21/5:3 m25/5:3 m26/6:3
+Q State and prove the Pappus theorem for generating a surface area.
+F geo([['dl',0,-1,0,6],['l',3,0.5,4.2,2.4],['l',4.2,2.4,3.6,5],['k',4.2,2.4,'dL','e'],['d',0,2.4,4.2,2.4,'x']])
+S **Statement:** the area of the surface made by rotating a plane curve about a non-intersecting axis in its plane is equal to the length of the curve times the distance travelled by its centroid.
+S **Proof:** take a small piece dL of the curve at distance x from the axis. In one full turn it makes a thin ring of area dS = 2πx dL.
+S Total area S = ∫2πx dL = 2π∫x dL. But ∫x dL = x̄L, where x̄ is the centroid distance.
+S So S = 2πx̄L = L × (path of the centroid). Proved.
+
+#a-misemi | A | 3 | midef | d22/5:3
+Q Find the moment of inertia of a semicircle of radius r about its base and about the parallel centroidal axis.
+F geo([['s',0,0,4,0,180,''],['dl',-5,1.7,5,1.7],['l',-5,0,5,0],['k',0,1.7,'G','n'],['d',2.4,0,2.4,1.7,'4r/3π']])
+E About the diameter (base): half of a full circle, I_{base} = ½ × πr^4/4 = πr^4/8 = 0.393r^4
+E Parallel axis theorem: I_G = I_{base} - Ah^2, with A = πr^2/2 and h = 4r/3π
+S I_G = 0.393r^4 - 1.571r^2 × (0.4244r)^2 = 0.393r^4 - 0.283r^4
+= I_{base} = 0.393r^4, I_G = 0.11r^4
+
+#a-mirect | A | 3 | midef | d19/6:3 n23/4:3
+Q Derive the moment of inertia of a rectangle b × d about its centroidal axis.
+F geo([['p',[0,0,4,0,4,6,0,6],'body'],['p',[0,4,4,4,4,4.4,0,4.4],'body2'],['dl',-1,3,5,3],['d',4.6,3,4.6,4.2,'y'],['d',0,-0.7,4,-0.7,'b'],['d',-0.8,0,-0.8,6,'d'],['t',5.4,4.3,'dy']])
+S Take a thin strip of thickness dy at distance y from the centroidal axis. Its area dA = b dy.
+E I_{xx} = ∫y^2 dA = ∫ b y^2 dy, from -d/2 to +d/2
+S = b[y^3/3] = (b/3)(d^3/8 + d^3/8) = bd^3/12
+= I_{xx} = bd^3/12, and in the same way I_{yy} = db^3/12
+
+#a-mitri | A | 3 | midef | a24/5:3
+Q Show that the moment of inertia of a triangle (base B, height H) about an axis through its vertex parallel to the base is BH³/4.
+F geo([['p',[0,0,6,0,3.6,5],'body'],['p',[1.44,2,5.04,2,4.85,2.4,1.73,2.4],'body2'],['l',0,5,7,5],['d',6.4,2.2,6.4,5,'y'],['d',0,-0.7,6,-0.7,'B'],['d',-0.8,0,-0.8,5,'H']])
+S Take a thin strip at distance y from the vertex, with thickness dy. By similar triangles its width is b_y = By/H.
+E I = ∫y^2 dA = ∫ y^2 (By/H) dy, from 0 to H
+S = (B/H)[y^4/4] = (B/H) × H^4/4
+= I = BH^3/4
+
+#a-tri200 | A | 3 | midef | m25/6:3
+Q Find the moment of inertia of a triangle with base 100 mm and height 200 mm about its centroidal axis parallel to the base.
+E I_G = bh^3/36
+S I_G = 100 × 200^3/36 = 2.22 × 10^7 mm^4
+= I_G = 2.22 × 10^7 mm^4
+
+#a-disc | A | 3 | massmi | d24/6:3
+Q Find the mass moment of inertia of a thin circular disc of mass m and radius r about its centroidal axis.
+F geo([['c',0,0,4,''],['c',0,0,2.5,''],['c',0,0,2.9,''],['k',0,0,'O','s'],['d',0,0,2.5,0,'x'],['t',0,3.2,'dx']])
+S Take a thin ring of radius x and width dx. Mass per unit area = m/(πr^2).
+E Mass of the ring dm = (m/πr^2) × 2πx dx = 2mx dx/r^2
+E I_{zz} = ∫x^2 dm = (2m/r^2)∫x^3 dx, from 0 to r
+S = (2m/r^2)(r^4/4) = mr^2/2
+= I_{zz} = mr^2/2. By the perpendicular axis theorem, about a diameter I = mr^2/4.
+
+#a-ring | A | 3 | massmi | d23/6:3
+Q Find the mass moment of inertia of a thin ring of mass m and radius r about the axis ZZ perpendicular to its plane.
+F geo([['c',0,0,4,''],['l',0,0,2.83,2.83],['t',1.1,1.9,'r'],['k',0,0,'O','s'],['k',2.83,2.83,'dm','e']])
+S Every small piece dm of the ring is at the same distance r from the centre.
+E I_{zz} = ∫r^2 dm = r^2∫dm
+= I_{zz} = mr^2. About a diameter, I_{xx} = I_{yy} = mr^2/2.
+
+#a-crect | A | 3 | cent | j21/5:3
+Q Find the centroid of a rectangle of width b and depth d from its base by integration.
+F geo([['p',[0,0,4,0,4,6,0,6],'body'],['p',[0,2,4,2,4,2.4,0,2.4],'body2'],['d',4.6,0,4.6,2.2,'y'],['d',0,-0.7,4,-0.7,'b'],['d',-0.8,0,-0.8,6,'d'],['t',5.4,2.4,'dy']])
+S Take a strip of thickness dy at height y from the base: dA = b dy.
+E ȳ = ∫y dA/∫dA = (b∫y dy)/(bd), from 0 to d
+S = (bd^2/2)/(bd) = d/2
+= ȳ = d/2 from the base
+
+#a-tsec | A | 3 | cent | l21/6:3
+Q Find the centroid of a T-section with a 200 × 20 mm flange on top and a web 20 × 300 mm.
+F geo([['p',[0,300,200,300,200,320,0,320],'body'],['p',[90,0,110,0,110,300,90,300],'body'],['d',0,350,200,350,'200'],['d',140,0,140,300,'300'],['d',230,300,230,320,'20']])
+E Flange: a_1 = 200 × 20 = 4000 mm^2 at y_1 = 310 mm. Web: a_2 = 20 × 300 = 6000 mm^2 at y_2 = 150 mm (from the bottom).
+E ȳ = (4000 × 310 + 6000 × 150)/10000
+S = 2140000/10000 = 214 mm
+= Centroid is on the vertical axis of symmetry, 214 mm from the bottom
+
+#a-sector | A | 3 | cent | d20/6:3
+Q Find the centre of gravity of a 60° circular sector of radius 220 mm, measured from its centre O.
+E For a sector of half-angle α: x̄ = 2R sin α/(3α), α in radians
+S α = 30° = 0.5236 rad, so x̄ = 2 × 220 × 0.5/(3 × 0.5236) = 220/1.571
+= x̄ = 140 mm from O, on the line of symmetry
+
+#a-mom1 | A | 3 | vec | n24/6:3 j21/6:3
+Q A force F = 2i + 3j - 4k acts at B(1, -1, 2). Find its moment about A(2, -1, 3).
+E r = B - A = (1 - 2)i + (-1 + 1)j + (2 - 3)k = -i - k
+E M = r × F = | i j k ; -1 0 -1 ; 2 3 -4 |
+S i: (0)(-4) - (-1)(3) = 3. j: -[(-1)(-4) - (-1)(2)] = -6. k: (-1)(3) - (0)(2) = -3.
+= M = 3i - 6j - 3k, |M| = 7.35 units
+! In January 2021 the paper forgot to give point A. Write "assume A is (2, -1, 3)" or any stated point and show the method.
+
+#a-mom2 | A | 3 | vec | d19/5:3 d22/6:3
+Q A force F = 2i + 4j - 3k acts at A(1, 1, -2). Find its moment about B(2, -1, 2).
+E r = A - B = -i + 2j - 4k
+E M = r × F = | i j k ; -1 2 -4 ; 2 4 -3 |
+S i: (2)(-3) - (-4)(4) = 10. j: -[(-1)(-3) - (-4)(2)] = -11. k: (-1)(4) - (2)(2) = -8.
+= M = 10i - 11j - 8k, |M| = 16.9 units
+T r always goes from the moment point to the force. Getting this backwards changes every sign.
+
+#a-mom3 | A | 3 | vec | d20/5:3
+Q A force F = 4i + 4j - k acts through A(1, -2, 4). Find its moment about C(-2, 3, 5).
+E r = A - C = 3i - 5j - k
+E M = r × F = | i j k ; 3 -5 -1 ; 4 4 -1 |
+S i: (-5)(-1) - (-1)(4) = 9. j: -[(3)(-1) - (-1)(4)] = -1. k: (3)(4) - (-5)(4) = 32.
+= M = 9i - j + 32k, |M| = 33.3 units
+
+#a-mom4 | A | 3 | vec | n22/6:3
+Q A 44 N force acts through A(4, -1, 7) along the vector 9i + 6j - 2k. Find its moment about B(1, -3, 2).
+E Length of the vector = √(81 + 36 + 4) = 11. So F = (44/11)(9i + 6j - 2k) = 36i + 24j - 8k
+E r = A - B = 3i + 2j + 5k
+S i: (2)(-8) - (5)(24) = -136. j: -[(3)(-8) - (5)(36)] = 204. k: (3)(24) - (2)(36) = 0.
+= M = -136i + 204j, |M| = 245.2 units
+
+#a-eqspace | A | 3 | vec | m24/6:3
+Q State the conditions for the equilibrium of a particle in space.
+S A particle in space is in equilibrium when the resultant of all the forces on it is zero: ΣF = 0.
+S In components: ΣF_x = 0, ΣF_y = 0 and ΣF_z = 0.
+S Three equations, so we can find at most three unknowns, such as the tensions in three cables. No moment equation is needed, because all the forces meet at the particle.
+S (For a rigid body in space, ΣM_x = 0, ΣM_y = 0 and ΣM_z = 0 are also needed.)
+
+#b-ad19 | B | 3 | mi | d19/15:14
+Q A symmetric section (in cm) has a triangle on top (base 6, height 6), a web 2 wide × 10 high in the middle, and a semicircle of radius 4 below with its flat side up. Find its moment of inertia about the centroidal axes.
+F geo([['p',[-3,14,3,14,0,20],'body'],['p',[-1,4,1,4,1,14,-1,14],'body'],['s',0,4,4,180,360,''],['d',5,14,5,20,'6'],['d',5,4,5,14,'10'],['d',5,0,5,4,'r 4'],['d',-3,21,3,21,'6 cm']])
+D Take the lowest point as the reference. The figure is symmetric about Y, so x̄ is on that axis.
+G Part | a (cm²) | y (cm) | ay | I_x own ;; Triangle | 18 | 16 | 288 | 36 ;; Web | 20 | 9 | 180 | 166.7 ;; Semicircle | 25.13 | 2.30 | 57.9 | 28.1 ;; Total | 63.13 |  | 525.9 |
+D Semicircle centroid is 4r/3π = 1.70 cm below its flat side: y = 4 - 1.70 = 2.30. Own values: triangle bh^3/36, web bd^3/12, semicircle 0.11r^4.
+E ȳ = 525.9/63.13
+S ȳ = 8.33 cm from the bottom
+E I_{XX} = Σ(I_{own} + a h^2) = (36 + 18 × 7.67^2) + (166.7 + 20 × 0.67^2) + (28.1 + 25.13 × 6.03^2)
+S = 1095 + 176 + 941 = 2212 cm^4
+E I_{YY} = hb^3/48 + db^3/12 + πr^4/8 = 27 + 6.7 + 100.5
+= ȳ = 8.33 cm, I_{XX} = 2212 cm^4, I_{YY} = 134.2 cm^4
+
+#b-mz1000 | B | 3 | sp | d19/16:14 n22/16:14
+Q A force acts from A(4, 1, 4) towards B(-3, 4, 1), distances in metres. Its moment about the z axis is 1000 N m. Find its moments about the x and y axes.
+F iso([['X',5],['a',4,1,4,-3,4,1,'F'],['k',4,1,4,'A','s'],['k',-3,4,1,'B','n'],['dl',0,0,0,4,1,4]])
+D Direction from A to B: d = -7i + 3j - 3k, length = √(49 + 9 + 9) = 8.185 m. Let F = f(-7i + 3j - 3k), where f = F/8.185.
+E M = r × F with r = OA = 4i + j + 4k
+E M = f × | i j k ; 4 1 4 ; -7 3 -3 |
+S i: (1)(-3) - (4)(3) = -15. j: -[(4)(-3) - (4)(-7)] = -16. k: (4)(3) - (1)(-7) = 19.
+S M = f(-15i - 16j + 19k)
+E M_z = 19f = 1000
+S f = 52.63, so F = 52.63 × 8.185 = 430.8 N
+S M_x = -15 × 52.63 = -789.5 N m and M_y = -16 × 52.63 = -842.1 N m
+= M_x = -789.5 N m, M_y = -842.1 N m (force = 430.8 N)
+
+#b-ad20 | B | 3 | cent | d20/15:14
+Q A 200 × 140 mm plate has its top left corner cut from (0, 60) to (30, 140), a 40 × 60 mm piece removed at the top right, and a 50 mm diameter hole centred at (100, 70). Find the centroid.
+F geo([['p',[0,0,200,0,200,80,160,80,160,140,30,140,0,60],'body'],['h',100,70,25],['d',0,-14,200,-14,'200'],['d',216,0,216,80,'80'],['d',160,154,200,154,'40'],['d',0,154,30,154,'30'],['d',-14,0,-14,60,'60']])
+D Full rectangle minus the corner triangle, the notch and the hole. Origin at the bottom left corner.
+G Part | a (mm²) | x | y | ax | ay ;; Rectangle | 28000 | 100 | 70 | 2800000 | 1960000 ;; Triangle | -1200 | 10 | 113.3 | -12000 | -136000 ;; Notch | -2400 | 180 | 110 | -432000 | -264000 ;; Hole | -1963.5 | 100 | 70 | -196350 | -137445 ;; Total | 22436.5 |  |  | 2159650 | 1422555
+D The triangle has base 30 and height 80. Its centroid is 1/3 of 30 = 10 mm from the left edge and 80/3 = 26.7 mm below the top edge.
+E x̄ = 2159650/22436.5 and ȳ = 1422555/22436.5
+= x̄ = 96.26 mm, ȳ = 63.4 mm from the bottom left corner
+! The "50 mm" on the hole is not clear in the paper. The drawing fits a diameter of 50. If you read it as the radius, the answer is x̄ = 94.92, ȳ = 61.06 mm.
+
+#b-sd20 | B | 3 | sp | d20/16:14
+Q At A(0, 12, 0), three forces act: P = 280 N towards C(-4, 0, 6), Q = 260 N towards B(-4, 0, -3) and R = 210 N towards D(6, 0, 4). Find the resultant.
+F iso([['X',7],['l',0,0,0,0,12,0],['a',0,12,0,-2,6,3,'P'],['a',0,12,0,-2,6,-1.5,'Q'],['a',0,12,0,3,6,2,'R'],['dl',0,12,0,-4,0,6],['dl',0,12,0,-4,0,-3],['dl',0,12,0,6,0,4],['k',0,12,0,'A','n'],['k',-4,0,6,'C','s'],['k',-4,0,-3,'B','w'],['k',6,0,4,'D','s']])
+D Write each force as magnitude × unit vector.
+E AC = -4i - 12j + 6k, length 14. P = 280/14 × AC = -80i - 240j + 120k
+E AB = -4i - 12j - 3k, length 13. Q = 260/13 × AB = -80i - 240j - 60k
+E AD = 6i - 12j + 4k, length 14. R = 210/14 × AD = 90i - 180j + 60k
+S Sum = -70i - 660j + 120k
+S Resultant = √(70^2 + 660^2 + 120^2) = 674.5 N
+E Angles: cos θ_x = -70/674.5, cos θ_y = -660/674.5, cos θ_z = 120/674.5
+= Resultant = 674.5 N, θ_x = 95.96°, θ_y = 168.1°, θ_z = 79.75°
+
+#b-slab | B | 3 | sp | j21/15:14
+Q A 4 m × 5 m slab lies in the xz plane. Loads at its corners are 125 kN at O, 250 kN at A(4, 0), 150 kN at B(4, 5) and 100 kN at C(0, 5), written as (x, z). Find the resultant and the point where it acts.
+F iso([['X',5],['pl',[0,0,0,4,0,0,4,0,5,0,0,5]],['a',0,2.2,0,0,0,0,'125'],['a',4,2.6,0,4,0,0,'250'],['a',4,2.2,5,4,0,5,'150'],['a',0,2.2,5,0,0,5,'100'],['k',0,0,0,'O','w'],['k',4,0,0,'A','e'],['k',4,0,5,'B','s'],['k',0,0,5,'C','s']])
+E R = 125 + 250 + 150 + 100 = 625 kN (down)
+E Moments about the z axis: 625x = 250 × 4 + 150 × 4 = 1600
+S x = 2.56 m
+E Moments about the x axis: 625z = 150 × 5 + 100 × 5 = 1250
+S z = 2 m
+= R = 625 kN downwards at x = 2.56 m, z = 2 m
+
+#b-aj21 | B | 3 | mi | j21/16:14
+Q A 400 × 600 mm plate has a 300 mm diameter hole on its vertical centre line, with the hole centre 200 mm from the top. Find the moment of inertia about both centroidal axes, and k_x.
+F geo([['p',[0,0,400,0,400,600,0,600],'body'],['h',200,400,150],['d',0,-40,400,-40,'400'],['d',440,0,440,600,'600'],['d',-40,400,-40,600,'200']])
+G Part | a (mm²) | y (mm) | ay ;; Rectangle | 240000 | 300 | 72 × 10^6 ;; Hole | -70686 | 400 | -28.27 × 10^6 ;; Total | 169314 |  | 43.73 × 10^6
+E ȳ = 43.73 × 10^6/169314
+S ȳ = 258.3 mm from the bottom
+E I_{XX} = [400 × 600^3/12 + 240000 × 41.75^2] - [π × 150^4/4 + 70686 × 141.75^2]
+S = (7.2 + 0.418) × 10^9 - (0.398 + 1.420) × 10^9 = 5.80 × 10^9 mm^4
+E I_{YY} = 600 × 400^3/12 - π × 150^4/4 = 3.2 × 10^9 - 0.398 × 10^9
+S = 2.80 × 10^9 mm^4
+E k_x = √(I_{XX}/A) = √(5.80 × 10^9/169314)
+= I_{XX} = 5.80 × 10^9 mm^4, I_{YY} = 2.80 × 10^9 mm^4, k_x = 185.1 mm
+
+#b-al21 | B | 3 | mi | l21/15:14
+Q A 120 mm wide × 150 mm high rectangle has a semicircle of radius 50 mm cut from the middle of its left side and another from its right side. Find the moment of inertia about the centroidal axes.
+F geo([['p',[0,0,120,0,120,150,0,150],'body'],['hs',0,75,50,-90,90],['hs',120,75,50,90,270],['d',0,-14,120,-14,'120'],['d',140,0,140,150,'150'],['t',22,75,'r 50']])
+D The figure is symmetric about both axes, so the centroid is at the centre (60, 75).
+E I_{XX} = bd^3/12 - 2 × πr^4/8 (both semicircles have their centres on the X axis, so each gives half of a full circle)
+S = 120 × 150^3/12 - 2 × π × 50^4/8 = 33.75 × 10^6 - 4.91 × 10^6 = 28.84 × 10^6 mm^4
+E I_{YY}: for each semicircle, I about its own centroid = 0.11r^4 = 0.686 × 10^6. Its centroid is 4r/3π = 21.22 mm from the side, which is 38.78 mm from the centre.
+E Each cut-out = 0.686 × 10^6 + 3927 × 38.78^2 = 6.59 × 10^6
+S I_{YY} = 150 × 120^3/12 - 2 × 6.59 × 10^6 = 21.6 × 10^6 - 13.18 × 10^6
+= I_{XX} = 28.84 × 10^6 mm^4, I_{YY} = 8.42 × 10^6 mm^4
+
+#b-post | B | 3 | sp | l21/16:14 n23/16:14
+Q A vertical post has its top at A(0, 48, 0). Three cables go to B(16, 0, 12), C(16, 0, -24) and D(-14, 0, 0). The tension in AB is 40 N and the resultant at A is vertical. Find the tensions in AC and AD.
+F iso([['X',26],['l',0,0,0,0,48,0],['l',0,48,0,16,0,12],['l',0,48,0,16,0,-24],['l',0,48,0,-14,0,0],['a',0,48,0,5.3,32,4,'40 N'],['k',0,48,0,'A','n'],['k',16,0,12,'B','s'],['k',16,0,-24,'C','e'],['k',-14,0,0,'D','w']])
+D Lengths: AB = √(16^2 + 48^2 + 12^2) = 52, AC = √(16^2 + 48^2 + 24^2) = 56, AD = √(14^2 + 48^2) = 50.
+E T_{AB} = 40/52 × (16i - 48j + 12k) = 12.31i - 36.92j + 9.23k
+E T_{AC} = T_{AC}/56 × (16i - 48j - 24k), T_{AD} = T_{AD}/50 × (-14i - 48j)
+D The resultant is vertical, so ΣF_x = 0 and ΣF_z = 0.
+E ΣF_z = 0: 9.23 - (24/56)T_{AC} = 0
+S T_{AC} = 21.54 N
+E ΣF_x = 0: 12.31 + (16/56)(21.54) - (14/50)T_{AD} = 0
+S 12.31 + 6.15 = 0.28T_{AD}, so T_{AD} = 65.93 N
+S (The resultant is 118.7 N downwards.)
+= T_{AC} = 21.54 N, T_{AD} = 65.93 N
+
+#b-ad21 | B | 3 | mi | d21/15:14
+Q From a circular area of 4 m diameter, three quarters of a concentric circle of 2 m diameter is removed. The top right quadrant of the small circle stays solid. Find the moment of inertia about the centroidal X axis.
+F geo([['c',0,0,2,''],['hs',0,0,1,90,360],['dl',-2.5,0,2.5,0],['dl',0,-2.5,0,2.5],['d',-2,-2.7,2,-2.7,'4 m'],['t',0,0.02,'']])
+D Treat it as big circle - small full circle + quarter circle. Origin at the centre.
+G Part | a (m²) | y (m) | ay | I_x own ;; Big circle r 2 | 12.566 | 0 | 0 | 12.566 ;; Small circle r 1 | -3.142 | 0 | 0 | -0.785 ;; Quarter circle r 1 | 0.785 | 0.424 | 0.333 | 0.055 ;; Total | 10.21 |  | 0.333 |
+E ȳ = 0.333/10.21
+S ȳ = 0.0326 m above the centre
+E I about the diameter = 12.566 - 0.785 + π × 1^4/16 = 12.566 - 0.785 + 0.196 = 11.977 m^4
+E Parallel axis theorem: I_{XX} = 11.977 - Aȳ^2 = 11.977 - 10.21 × 0.0326^2
+= I_{XX} = 11.97 m^4
+
+#b-cab500 | B | 3 | sp | d21/16:14
+Q A 500 N load hangs at A(0, -8, 0) from cables to B(4, 0, 0), C(0, 0, 2) and D(-1, 0, -3). Find the tensions.
+F iso([['X',5],['l',0,-8,0,4,0,0],['l',0,-8,0,0,0,2],['l',0,-8,0,-1,0,-3],['a',0,-8,0,0,-11,0,'500 N'],['k',0,-8,0,'A','w'],['k',4,0,0,'B','n'],['k',0,0,2,'C','w'],['k',-1,0,-3,'D','n']])
+D Lengths: AB = √(16 + 64) = 8.944, AC = √(64 + 4) = 8.246, AD = √(1 + 64 + 9) = 8.602.
+D Let p = T_{AB}/8.944, q = T_{AC}/8.246, r = T_{AD}/8.602.
+E ΣF_x = 0: 4p - r = 0, so r = 4p
+E ΣF_z = 0: 2q - 3r = 0, so q = 1.5r = 6p
+E ΣF_y = 0: 8p + 8q + 8r = 500, so 8(p + 6p + 4p) = 88p = 500
+S p = 5.682, q = 34.09, r = 22.73
+S T_{AB} = 5.682 × 8.944 = 50.8 N, T_{AC} = 34.09 × 8.246 = 281.1 N, T_{AD} = 22.73 × 8.602 = 195.5 N
+= T_{AB} = 50.8 N, T_{AC} = 281.1 N, T_{AD} = 195.5 N
+
+#b-an22 | B | 3 | cent | n22/15:14
+Q Find the centroid of a Z-section: top flange 10 × 2.5 cm, web 2.5 cm thick and 25 cm from the underside of the top flange to the bottom, bottom flange 25 × 2.5 cm. The top flange points left and the bottom flange points right.
+F geo([['p',[-7.5,25,2.5,25,2.5,27.5,-7.5,27.5],'body'],['p',[0,2.5,2.5,2.5,2.5,25,0,25],'body'],['p',[0,0,25,0,25,2.5,0,2.5],'body'],['d',-7.5,29.5,2.5,29.5,'10'],['d',5.5,0,5.5,25,'25'],['d',0,-2.4,25,-2.4,'25 cm']])
+D Take the origin at the bottom left corner of the web (left end of the bottom flange).
+G Part | a (cm²) | x | y | ax | ay ;; Top flange | 25 | -2.5 | 26.25 | -62.5 | 656.3 ;; Web 2.5 × 22.5 | 56.25 | 1.25 | 13.75 | 70.3 | 773.4 ;; Bottom flange | 62.5 | 12.5 | 1.25 | 781.3 | 78.1 ;; Total | 143.75 |  |  | 789.1 | 1507.8
+E x̄ = 789.1/143.75 and ȳ = 1507.8/143.75
+= x̄ = 5.49 cm to the right of the web's left face, ȳ = 10.49 cm above the bottom
+S (Measured from the extreme left end of the top flange, x̄ = 7.5 + 5.49 = 12.99 cm.)
+
+#b-ad22 | B | 3 | mi | d22/15:14
+Q A 15 × 10 cm rectangle has a triangular notch in the middle of its left side (6 cm along the side, 9 cm deep) and a semicircle of radius 5 cm added on its right side. Find I_{XX} and I_YY about the centroid.
+F geo([['p',[0,-5,15,-5,15,5,0,5,0,3,9,0,0,-3],'body'],['s',15,0,5,-90,90,''],['dl',-2,0,23,0],['d',0,-7,15,-7,'15'],['d',-2,-3,-2,3,'6'],['d',0,7,9,7,'9'],['d',22.5,-5,22.5,5,'10']])
+D Symmetric about X, so ȳ is on that axis. Measure x from the left edge.
+G Part | a (cm²) | x (cm) | ax | I_x own | I_y own ;; Rectangle | 150 | 7.5 | 1125 | 1250 | 2812.5 ;; Triangle | -27 | 3 | -81 | -40.5 | -121.5 ;; Semicircle | 39.27 | 17.12 | 672.4 | 245.4 | 68.6 ;; Total | 162.27 |  | 1716.4 |  |
+E x̄ = 1716.4/162.27
+S x̄ = 10.58 cm
+E I_{XX} = 1250 - 40.5 + 245.4 (all the centroids are on the X axis)
+S = 1454.9 cm^4
+E I_{YY} = [2812.5 + 150 × 3.08^2] - [121.5 + 27 × 7.58^2] + [68.6 + 39.27 × 6.55^2]
+S = 4233 - 1672 + 1751
+= I_{XX} = 1455 cm^4, I_{YY} = 4312 cm^4
+T Notch about X: two small triangles, 2 × (9 × 3^3/12) = 40.5. Semicircle: 0.393r^4 about X, 0.11r^4 about its own vertical axis.
+
+#b-sd22 | B | 3 | sp | d22/16:14
+Q A post has its top at P(0, 10, 0). Cables with tensions 15, 18 and 20 kN run to A(-3, 0, -4), B(1, -1, 5) and C(5, 0, -1). Find the resultant at P.
+F iso([['X',5],['l',0,0,0,0,10,0],['a',0,10,0,-1.5,5,-2,'15 kN'],['a',0,10,0,0.5,4.5,2.5,'18 kN'],['a',0,10,0,2.5,5,-0.5,'20 kN'],['dl',0,10,0,-3,0,-4],['dl',0,10,0,1,-1,5],['dl',0,10,0,5,0,-1],['k',0,10,0,'P','n'],['k',-3,0,-4,'A','w'],['k',1,-1,5,'B','s'],['k',5,0,-1,'C','e']])
+D Lengths: PA = √(9 + 100 + 16) = 11.18, PB = √(1 + 121 + 25) = 12.12, PC = √(25 + 100 + 1) = 11.22.
+E 15 kN: 15/11.18 × (-3i - 10j - 4k) = -4.02i - 13.42j - 5.37k
+E 18 kN: 18/12.12 × (i - 11j + 5k) = 1.48i - 16.33j + 7.42k
+E 20 kN: 20/11.22 × (5i - 10j - k) = 8.91i - 17.82j - 1.78k
+S Sum = 6.37i - 47.57j + 0.27k
+S R = √(6.37^2 + 47.57^2 + 0.27^2) = 48 kN
+= R = 48 kN, θ_x = 82.4°, θ_y = 172.4°, θ_z = 89.7°
+! The text says C is (5, 0, -1) but the figure shows (5, 0, 1). With z = +1, R = 48.1 kN and the k part is 3.84. State which one you used.
+
+#b-an23 | B | 3 | mi | n23/15:14
+Q A right triangle (base 40 cm, height 40 cm, vertical side on the right) sits on top of a semicircle of radius 20 cm. A circular hole of radius 10 cm is centred at the middle of the common line. Find the moment of inertia about the centroidal axes.
+F geo([['p',[0,0,40,0,40,40],'body'],['s',20,0,20,180,360,''],['h',20,0,10],['d',46,0,46,40,'40'],['d',0,-24,40,-24,'40 cm'],['t',20,0,'r 10']])
+D Origin at the left end of the common line, y upwards.
+G Part | a (cm²) | x | y | ax | ay ;; Triangle | 800 | 26.67 | 13.33 | 21333 | 10667 ;; Semicircle | 628.3 | 20 | -8.49 | 12566 | -5333 ;; Hole | -314.2 | 20 | 0 | -6283 | 0 ;; Total | 1114.2 |  |  | 27616 | 5334
+E x̄ = 27616/1114.2 = 24.79 cm, ȳ = 5334/1114.2 = 4.79 cm
+E Own values: triangle bh^3/36 = 71111 (both axes). Semicircle 0.11r^4 = 17561 and 0.393r^4 = 62832. Hole πr^4/4 = 7854.
+E I_{XX} = [71111 + 800 × 8.55^2] + [17561 + 628.3 × 13.28^2] - [7854 + 314.2 × 4.79^2]
+S = 129544 + 128312 - 15053 = 2.43 × 10^5 cm^4
+E I_{YY} = [71111 + 800 × 1.88^2] + [62832 + 628.3 × 4.79^2] - [7854 + 314.2 × 4.79^2]
+S = 73938 + 77229 - 15053 = 1.36 × 10^5 cm^4
+= I_{XX} = 2.43 × 10^5 cm^4, I_{YY} = 1.36 × 10^5 cm^4
+
+#b-ad23 | B | 3 | mi | d23/15:14
+Q A right triangular plate is 50 cm wide at the top and 70 cm deep, with the right angle at the top right. A 15 cm diameter hole is centred 25 cm from the left and 25 cm below the top. Find the moment of inertia about the centroidal axes.
+F geo([['p',[0,70,50,70,50,0],'body'],['h',25,45,7.5],['d',0,76,50,76,'50 cm'],['d',56,0,56,70,'70'],['d',-6,45,-6,70,'25']])
+D Origin at the bottom of the vertical side's level, x from the left end, y from the bottom tip.
+G Part | a (cm²) | x | y | ax | ay ;; Triangle | 1750 | 33.33 | 46.67 | 58333 | 81667 ;; Hole | -176.7 | 25 | 45 | -4418 | -7952 ;; Total | 1573.3 |  |  | 53915 | 73715
+E x̄ = 34.27 cm, ȳ = 46.85 cm (23.15 cm below the top edge)
+E I_{XX} = [50 × 70^3/36 + 1750 × 0.19^2] - [π × 7.5^4/4 + 176.7 × 1.85^2]
+S = 476450 - 3092 = 4.73 × 10^5 cm^4
+E I_{YY} = [70 × 50^3/36 + 1750 × 0.94^2] - [2485 + 176.7 × 9.27^2]
+S = 244589 - 17669 = 2.27 × 10^5 cm^4
+= I_{XX} = 4.73 × 10^5 cm^4, I_{YY} = 2.27 × 10^5 cm^4
+! With the printed sizes the hole slightly crosses the sloping edge. Use the printed dimensions as they are.
+
+#b-wall200 | B | 3 | sp | d23/16:14
+Q A 200 kg cylinder hangs from cables AB and AC fixed to the top of a wall at B(0, 12, 8) and C(0, 12, -10). A horizontal force P along x holds it at A(1.2, 2, 0). Find P and the cable tensions.
+F iso([['X',5],['l',1.2,2,0,0,12,8],['l',1.2,2,0,0,12,-10],['a',1.2,2,0,5,2,0,'P'],['a',1.2,2,0,1.2,-2,0,'200 kg'],['k',1.2,2,0,'A','s'],['k',0,12,8,'B','n'],['k',0,12,-10,'C','n'],['l',0,12,8,0,12,-10]])
+D W = 200 × 9.81 = 1962 N. AB = -1.2i + 10j + 8k, length 12.862. AC = -1.2i + 10j - 10k, length 14.193.
+D Let p = T_{AB}/12.862 and q = T_{AC}/14.193.
+E ΣF_z = 0: 8p - 10q = 0, so p = 1.25q
+E ΣF_y = 0: 10p + 10q = 1962, so 2.25q = 196.2
+S q = 87.2 and p = 109
+S T_{AB} = 109 × 12.862 = 1402 N and T_{AC} = 87.2 × 14.193 = 1238 N
+E ΣF_x = 0: P = 1.2(p + q) = 1.2 × 196.2
+= P = 235.4 N, T_{AB} = 1402 N, T_{AC} = 1238 N
+
+#b-aa24 | B | 3 | mi | a24/15:14
+Q An I-section has a top flange 24 × 6 cm, a web 6 × 48 cm and a bottom flange 48 × 6 cm. Find the moment of inertia about the x axis marked at mid-height of the web, and about the y axis of symmetry.
+F geo([['p',[-12,24,12,24,12,30,-12,30],'body'],['p',[-3,-24,3,-24,3,24,-3,24],'body'],['p',[-24,-30,24,-30,24,-24,-24,-24],'body'],['dl',-30,0,30,0],['dl',0,-34,0,34],['d',-12,36,12,36,'24'],['d',30,-24,30,24,'48'],['d',-24,-36,24,-36,'48 cm'],['t',33,1.6,'x']])
+D The x axis is at the middle of the web, so each flange centre is 24 + 3 = 27 cm away.
+E Top flange: 24 × 6^3/12 + 144 × 27^2 = 432 + 104976 = 105408
+E Web: 6 × 48^3/12 = 55296
+E Bottom flange: 48 × 6^3/12 + 288 × 27^2 = 864 + 209952 = 210816
+S I_{XX} = 105408 + 55296 + 210816 = 371520 cm^4
+E I_{YY} = 6 × 24^3/12 + 48 × 6^3/12 + 6 × 48^3/12 = 6912 + 864 + 55296
+S = 63072 cm^4
+= I_{XX} = 3.715 × 10^5 cm^4 (about the marked axis), I_{YY} = 6.31 × 10^4 cm^4
+! The marked x axis is not the centroid. The centroid is 5.4 cm below it. If the question asks for the centroidal axis: I = 371520 - 720 × 5.4^2 = 3.505 × 10^5 cm^4.
+
+#b-tria24 | B | 3 | sp | a24/16:14
+Q A tripod has its top at P(0, 10, 0) and feet at A(-4, 0, 0), B(5, 0, 2) and C(-2, 0, -3), in metres. Forces 8 kN along +x and 16 kN downwards act at P. Find the forces in the legs.
+F iso([['X',6],['l',0,10,0,-4,0,0],['l',0,10,0,5,0,2],['l',0,10,0,-2,0,-3],['a',0,10,0,4,10,0,'8 kN'],['a',0,10,0,0,5.6,0,'16 kN'],['k',0,10,0,'P','n'],['k',-4,0,0,'A','s'],['k',5,0,2,'B','s'],['k',-2,0,-3,'C','n']])
+D Assume all the legs pull at P (tension). Lengths: PA = √116 = 10.77, PB = √129 = 11.36, PC = √113 = 10.63.
+D Let a, b, c = force/length for the three legs.
+E ΣF_x: -4a + 5b - 2c + 8 = 0
+E ΣF_z: 2b - 3c = 0, so b = 1.5c
+E ΣF_y: -10(a + b + c) - 16 = 0, so a = -1.6 - 2.5c
+S Put in ΣF_x: 6.4 + 10c + 7.5c - 2c + 8 = 0, so 15.5c = -14.4
+S c = -0.929, b = -1.394, a = 0.723
+S F_A = 0.723 × 10.77 = 7.78 kN, F_B = -1.394 × 11.36 = -15.83 kN, F_C = -0.929 × 10.63 = -9.88 kN
+= Leg PA: 7.78 kN tension. Leg PB: 15.83 kN compression. Leg PC: 9.88 kN compression.
+
+#b-am24 | B | 3 | mi | m24/15:14
+Q From an 80 × 40 mm rectangle, a quarter circle of radius 20 mm is cut at the top left corner and a right triangle 40 × 40 mm at the bottom right corner (its sloping side goes from (40, 0) to (80, 40)). Find the moment of inertia about the centroidal axes.
+F geo([['p',[0,0,40,0,80,40,0,40],'body'],['hs',0,40,20,-90,0],['d',0,-6,40,-6,'40'],['d',40,-6,80,-6,'40'],['d',88,0,88,40,'40'],['t',6,33,'r 20'],['dl',40,0,80,0],['dl',80,0,80,40]])
+G Part | a (mm²) | x | y | ax | ay ;; Rectangle | 3200 | 40 | 20 | 128000 | 64000 ;; Quarter circle | -314.2 | 8.49 | 31.51 | -2667 | -9900 ;; Triangle | -800 | 66.67 | 13.33 | -53333 | -10667 ;; Total | 2085.8 |  |  | 72000 | 43433
+E x̄ = 72000/2085.8 = 34.52 mm, ȳ = 43433/2085.8 = 20.82 mm
+E Own values: rectangle 426667 and 1706667. Quarter circle 0.055r^4 = 8781. Triangle bh^3/36 = 71111.
+E I_{XX} = [426667 + 3200 × 0.82^2] - [8781 + 314.2 × 10.69^2] - [71111 + 800 × 7.49^2]
+S = 428835 - 44672 - 115988 = 2.68 × 10^5 mm^4
+E I_{YY} = [1706667 + 3200 × 5.48^2] - [8781 + 314.2 × 26.03^2] - [71111 + 800 × 32.15^2]
+S = 1802818 - 221639 - 897920 = 6.83 × 10^5 mm^4
+= I_{XX} = 2.68 × 10^5 mm^4, I_{YY} = 6.83 × 10^5 mm^4
+
+#b-sm24 | B | 3 | sp | m24/16:14
+Q Cable tensions at A(50, 0, 0) mm are 2000 N towards B(0, 50, 40) and 1500 N towards C(0, 62, -50). Find the resultant force at A.
+F iso([['X',70],['a',50,0,0,20,30,24,'2000 N'],['a',50,0,0,20,37.2,-30,'1500 N'],['dl',50,0,0,0,50,40],['dl',50,0,0,0,62,-50],['k',50,0,0,'A','s'],['k',0,50,40,'B','w'],['k',0,62,-50,'C','n']])
+D AB = -50i + 50j + 40k, length = √(2500 + 2500 + 1600) = 81.24 mm. AC = -50i + 62j - 50k, length = √(2500 + 3844 + 2500) = 94.04 mm.
+E T_{AB} = 2000/81.24 × AB = -1230.9i + 1230.9j + 984.7k
+E T_{AC} = 1500/94.04 × AC = -797.5i + 988.9j - 797.5k
+S R = -2028.4i + 2219.8j + 187.2k
+S |R| = √(2028.4^2 + 2219.8^2 + 187.2^2) = 3012.8 N
+E cos θ_x = -2028.4/3012.8, cos θ_y = 2219.8/3012.8, cos θ_z = 187.2/3012.8
+= R = 3013 N, θ_x = 132.3°, θ_y = 42.5°, θ_z = 86.4°
+
+#b-an24 | B | 3 | mi | n24/15:14
+Q Find the centroidal moments of inertia of a semicircular ring with outer radius 20 cm and inner radius 16 cm.
+F geo([['s',0,0,20,0,180,''],['hs',0,0,16,0,180],['l',-24,0,24,0],['dl',0,-2,0,24],['a',0,0,14.14,14.14,'20'],['a',0,0,-13.1,9.2,'16']])
+D Outer semicircle minus inner semicircle. Symmetric about Y.
+E Areas: a_1 = π × 20^2/2 = 628.3, a_2 = π × 16^2/2 = 402.1, A = 226.2 cm^2
+E Centroids from the base (4r/3π): y_1 = 8.49, y_2 = 6.79 cm
+E ȳ = (628.3 × 8.49 - 402.1 × 6.79)/226.2 = 2602.7/226.2
+S ȳ = 11.51 cm from the base
+E About the base: I = π(20^4 - 16^4)/8 = 62832 - 25736 = 37096 cm^4
+E I_{XX} = 37096 - 226.2 × 11.51^2
+S = 37096 - 29947 = 7149 cm^4
+E I_{YY} = π(20^4 - 16^4)/8 = 37096 cm^4
+= ȳ = 11.51 cm, I_{XX} = 7149 cm^4, I_{YY} = 37096 cm^4
+
+#b-trin24 | B | 3 | sp | n24/16:14
+Q A tripod top is at D(0, 1.8, 0) and the feet are at A(1.2, 0, 0), B(0, 0, 1.2) and C(-1, 0, -0.8), in metres. It carries 2 kN downwards. Find the forces in the legs.
+F iso([['X',1.6],['l',0,1.8,0,1.2,0,0],['l',0,1.8,0,0,0,1.2],['l',0,1.8,0,-1,0,-0.8],['a',0,2.6,0,0,1.8,0,'2 kN'],['k',0,1.8,0,'D','e'],['k',1.2,0,0,'A','s'],['k',0,0,1.2,'B','s'],['k',-1,0,-0.8,'C','w']])
+D The legs push up at D (compression). Lengths: DA = DB = √(1.44 + 3.24) = 2.163, DC = √(1 + 3.24 + 0.64) = 2.209.
+D Let a, b, c = force/length.
+E ΣF_x = 0: 1.2a = 1.0c, so a = 0.833c
+E ΣF_z = 0: 1.2b = 0.8c, so b = 0.667c
+E ΣF_y = 0: 1.8(a + b + c) = 2, so 2.5c = 1.111
+S c = 0.444, a = 0.370, b = 0.296
+S F_A = 0.370 × 2.163 = 0.801 kN, F_B = 0.296 × 2.163 = 0.641 kN, F_C = 0.444 × 2.209 = 0.982 kN
+= F_A = 0.80 kN, F_B = 0.64 kN, F_C = 0.98 kN, all compression
+
+#b-ad24 | B | 3 | mi | d24/15:14
+Q A 200 × 150 mm rectangle has a right triangle on its left (100 mm wide at the top, 150 mm deep, narrowing to a point at the bottom), and a semicircle of radius 50 mm cut from the middle of its base. Find the moment of inertia about the horizontal centroidal axis.
+F geo([['p',[100,0,300,0,300,150,0,150],'body'],['hs',200,0,50,0,180],['d',0,166,100,166,'100'],['d',100,166,300,166,'200'],['d',318,0,318,150,'150'],['d',150,-14,250,-14,'100 mm']])
+G Part | a (mm²) | y (mm) | ay | I_x own ;; Rectangle | 30000 | 75 | 2250000 | 56.25 × 10^6 ;; Triangle | 7500 | 100 | 750000 | 9.375 × 10^6 ;; Semicircle | -3927 | 21.22 | -83333 | -0.686 × 10^6 ;; Total | 33573 |  | 2916667 |
+E ȳ = 2916667/33573
+S ȳ = 86.9 mm from the base
+E I_{XX} = [56.25 × 10^6 + 30000 × 11.88^2] + [9.375 × 10^6 + 7500 × 13.13^2] - [0.686 × 10^6 + 3927 × 65.65^2]
+S = (60.48 + 10.67 - 17.61) × 10^6
+= I_{XX} = 53.5 × 10^6 mm^4
+
+#b-sd24 | B | 3 | sp | d24/16:14
+Q Three forces act at the corner O of a 2 m cube along face diagonals: 500 N towards A(2, 0, 2), 700 N towards B(2, 2, 0) and 800 N towards C(0, 2, 2). Find the resultant.
+F iso([['X',3],['bx',2,2,2],['a',0,0,0,2,0,2,'500 N'],['a',0,0,0,2,2,0,'700 N'],['a',0,0,0,0,2,2,'800 N'],['k',2,0,2,'A','s'],['k',2,2,0,'B','n'],['k',0,2,2,'C','n'],['k',0,0,0,'O','w']])
+D Every face diagonal has unit vector components 1/√2 = 0.7071.
+E 500 N: 353.6i + 353.6k. 700 N: 495i + 495j. 800 N: 565.7j + 565.7k.
+S R = 848.5i + 1060.7j + 919.2k
+S |R| = √(848.5^2 + 1060.7^2 + 919.2^2) = 1640 N
+E cos θ_x = 848.5/1640, cos θ_y = 1060.7/1640, cos θ_z = 919.2/1640
+= R = 1640 N, θ_x = 58.8°, θ_y = 49.7°, θ_z = 55.9°
+
+#b-am25 | B | 3 | mi | m25/15:14
+Q A quarter circle of radius 60 mm is cut from the top right corner of a 100 × 100 mm square. Find the moment of inertia about the centroidal axes.
+F geo([['p',[0,0,100,0,100,100,0,100],'body'],['hs',100,100,60,180,270],['d',0,-10,100,-10,'100 mm'],['t',84,84,'r 60'],['d',-10,0,-10,100,'100']])
+D Origin at the bottom left. The figure is symmetric about the diagonal, so x̄ = ȳ and I_{XX} = I_{YY}.
+G Part | a (mm²) | y (mm) | ay | I own ;; Square | 10000 | 50 | 500000 | 8.333 × 10^6 ;; Quarter circle | -2827.4 | 74.54 | -210744 | -0.711 × 10^6 ;; Total | 7172.6 |  | 289256 |
+D Quarter circle centroid is 4r/3π = 25.46 mm from its straight edges: 100 - 25.46 = 74.54. Own I = 0.055r^4.
+E ȳ = 289256/7172.6
+S x̄ = ȳ = 40.33 mm
+E I = [8.333 × 10^6 + 10000 × 9.67^2] - [0.711 × 10^6 + 2827.4 × 34.21^2]
+S = 9.269 × 10^6 - 4.020 × 10^6
+= I_{XX} = I_{YY} = 5.25 × 10^6 mm^4
+
+#b-par423 | B | 3 | sp | m25/16:14
+Q Forces act on a 4 × 2 × 3 cm box: P along E(4, 0, 3) to O, Q along A(4, 0, 0) to D(4, 2, 3) and R along F(0, 0, 3) to B(4, 2, 0). 2P = 2Q = R = 1000 N. Replace them with a single force and couple at O.
+F iso([['X',5],['bx',4,2,3],['a',4,0,3,0,0,0,'P'],['a',4,0,0,4,2,3,'Q'],['a',0,0,3,4,2,0,'R'],['k',0,0,0,'O','w'],['k',4,0,0,'A','e'],['k',4,0,3,'E','s'],['k',4,2,3,'D','n'],['k',0,0,3,'F','s'],['k',4,2,0,'B','n']])
+D P = Q = 500 N, R = 1000 N. Write each as a vector.
+E P: EO = -4i - 3k, length 5. P = 100(-4i - 3k) = -400i - 300k
+E Q: AD = 2j + 3k, length √13. Q = 277.4j + 416k
+E R: FB = 4i + 2j - 3k, length √29. R = 742.8i + 371.4j - 557.1k
+S Resultant force = 342.8i + 648.7j - 441.1k, size = 856 N
+E Moments about O: P passes through O, so zero.
+E Q acts at A: (4i) × (277.4j + 416k) = -1664j + 1109.4k
+E R acts at F: (3k) × (742.8i + 371.4j - 557.1k) = -1114.2i + 2228.3j
+S Total M = -1114.2i + 564.2j + 1109.4k N cm, size = 1670.5 N cm
+= Force = 342.8i + 648.7j - 441.1k N (856 N), couple = -1114.2i + 564.2j + 1109.4k N cm (16.7 N m)
+
+#b-ad25 | B | 3 | mi | d25/15:14
+Q A section has a 6 × 4 cm rectangle, a semicircle of radius 2 cm on its left side, and a right triangle on its right side (base 3 cm, height 4 cm, vertical side on the rectangle). Find the moment of inertia about the centroidal X and Y axes.
+F geo([['p',[0,0,6,0,6,4,0,4],'body'],['s',0,2,2,90,270,''],['p',[6,0,9,0,6,4],'body'],['d',0,-0.7,6,-0.7,'6'],['d',6,-0.7,9,-0.7,'3 cm'],['d',-2.7,0,-2.7,4,'4']])
+D Origin at the bottom left corner of the rectangle.
+G Part | a (cm²) | x | y | ax | ay | I_x own | I_y own ;; Rectangle | 24 | 3 | 2 | 72 | 48 | 32 | 72 ;; Semicircle | 6.28 | -0.85 | 2 | -5.33 | 12.57 | 6.28 | 1.76 ;; Triangle | 6 | 7 | 1.33 | 42 | 8 | 5.33 | 3 ;; Total | 36.28 |  |  | 108.67 | 68.57 |  |
+E x̄ = 108.67/36.28 = 3.0 cm, ȳ = 68.57/36.28 = 1.89 cm
+E I_{XX} = [32 + 24 × 0.11^2] + [6.28 + 6.28 × 0.11^2] + [5.33 + 6 × 0.557^2]
+S = 32.29 + 6.36 + 7.19 = 45.8 cm^4
+E I_{YY} = [72 + 24 × 0.005^2] + [1.76 + 6.28 × 3.84^2] + [3 + 6 × 4.005^2]
+S = 72 + 94.6 + 99.2 = 265.8 cm^4
+= I_{XX} = 45.8 cm^4, I_{YY} = 265.8 cm^4
+
+#b-sd25 | B | 3 | sp | d25/16:14
+Q Forces 35, 25, 25 and 125 N act at the origin towards P(2, 2, 6), Q(5, -3, 5), R(-4, -3, 2) and S(6, 2, -3). Find the resultant.
+F iso([['X',6],['a',0,0,0,2,2,6,'35 N'],['a',0,0,0,5,-3,5,'25 N'],['a',0,0,0,-4,-3,2,'25 N'],['a',0,0,0,6,2,-3,'125 N'],['k',0,0,0,'O','n']])
+D Lengths: OP = √44 = 6.633, OQ = √59 = 7.681, OR = √29 = 5.385, OS = 7.
+E 35 N: 10.55i + 10.55j + 31.66k
+E 25 N (Q): 16.27i - 9.76j + 16.27k
+E 25 N (R): -18.57i - 13.93j + 9.28k
+E 125 N: 107.14i + 35.71j - 53.57k
+S R = 115.4i + 22.58j + 3.65k
+S |R| = √(115.4^2 + 22.58^2 + 3.65^2) = 117.6 N
+= R = 117.6 N, θ_x = 11.2°, θ_y = 78.9°, θ_z = 88.2°
+
+#b-am26 | B | 3 | mi | m26/15:14
+Q A 10 cm diameter hole is cut in a circle of 20 cm diameter. The hole centre is 5 cm to the right of the centre on the horizontal diameter. Find the moment of inertia about the centroidal axes.
+F geo([['c',0,0,10,''],['h',5,0,5],['dl',-12,0,12,0],['dl',0,-12,0,12],['d',-10,-12.5,10,-12.5,'20 cm'],['t',5,1.2,'dia 10']])
+D Origin at the centre of the big circle. The figure is symmetric about X, so ȳ = 0.
+E Areas: a_1 = π × 10^2 = 314.16, a_2 = π × 5^2 = 78.54, A = 235.62 cm^2
+E x̄ = (314.16 × 0 - 78.54 × 5)/235.62
+S x̄ = -1.67 cm (to the left of the centre)
+E I_{XX} = π × 10^4/4 - π × 5^4/4 = 7854 - 490.9
+S = 7363 cm^4
+E I_{YY} = [7854 + 314.16 × 1.67^2] - [490.9 + 78.54 × 6.67^2]
+S = 8726.6 - 3981.5 = 4745 cm^4
+= I_{XX} = 7363 cm^4, I_{YY} = 4745 cm^4
+
+#b-sm26 | B | 3 | sp | m26/16:14
+Q Forces 40, 10 and 30 N act at the origin through A(-1, 2, 4), B(3, 0, -3) and C(2, -2, 4). Find the resultant and its direction.
+F iso([['X',5],['a',0,0,0,-1,2,4,'40 N'],['a',0,0,0,3,0,-3,'10 N'],['a',0,0,0,2,-2,4,'30 N'],['k',0,0,0,'O','n'],['k',-1,2,4,'A','w'],['k',3,0,-3,'B','e'],['k',2,-2,4,'C','s']])
+D Lengths: OA = √21 = 4.583, OB = √18 = 4.243, OC = √24 = 4.899.
+E 40 N: 40/4.583 × (-i + 2j + 4k) = -8.73i + 17.46j + 34.91k
+E 10 N: 10/4.243 × (3i - 3k) = 7.07i - 7.07k
+E 30 N: 30/4.899 × (2i - 2j + 4k) = 12.25i - 12.25j + 24.49k
+S R = 10.59i + 5.21j + 52.34k
+S |R| = √(10.59^2 + 5.21^2 + 52.34^2) = 53.65 N
+E cos θ_x = 10.59/53.65, cos θ_y = 5.21/53.65, cos θ_z = 52.34/53.65
+= R = 53.65 N, θ_x = 78.6°, θ_y = 84.4°, θ_z = 12.7°
+
+#b-amod | B | 3 | mi | mod/15:14
+Q A triangle of base 10 cm and height 9 cm has a rectangular hole 2 cm wide × 3 cm high, lying from 3 cm to 6 cm above the base on the centre line. Find the moment of inertia about the centroidal axis parallel to the base.
+F geo([['p',[-5,0,5,0,0,9],'body'],['hr',-1,3,2,3],['d',-5,-1,5,-1,'10 cm'],['d',6,0,6,9,'9'],['d',2.6,3,2.6,6,'3']])
+E Triangle: a_1 = 45 cm^2, y_1 = 3 cm. Hole: a_2 = 6 cm^2, y_2 = 4.5 cm. A = 39 cm^2.
+E ȳ = (45 × 3 - 6 × 4.5)/39 = 108/39
+S ȳ = 2.77 cm from the base
+E I_{XX} = [10 × 9^3/36 + 45 × 0.23^2] - [2 × 3^3/12 + 6 × 1.73^2]
+S = 204.9 - 22.5
+= I_{XX} = 182.4 cm^4
+
+#b-mod16 | B | 3 | sp | mod/16:14
+Q A light triangular plate lies in the xy plane, held by three vertical ropes: at the corner C (origin), at (4, 0) and at (0, 3). It carries 400 N at (2, 0) and 300 N at (0, 2), in metres. Find the rope tensions.
+F iso([['X',5],['pl',[0,0,0,4,0,0,0,0,3]],['a',0,0,0,0,2.4,0,'T_C'],['a',4,0,0,4,2.4,0,'T_1'],['a',0,0,3,0,2.4,3,'T_2'],['a',2,0,0,2,-2,0,'400 N'],['a',0,0,2,0,-2,2,'300 N'],['k',0,0,0,'C','w']])
+E Moments about the y axis (through C and the y rope): T_1 × 4 = 400 × 2
+S T_1 = 200 N
+E Moments about the x axis: T_2 × 3 = 300 × 2
+S T_2 = 200 N
+E Vertical: T_C + T_1 + T_2 = 700
+S T_C = 300 N
+= Rope at (4, 0): 200 N. Rope at (0, 3): 200 N. Rope at C: 300 N.

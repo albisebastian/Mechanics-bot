@@ -1,0 +1,251 @@
+#k-1 | A | 1 | trans | mock/1:3
+P Transmissibility alone came four times, three of them since June 2024. It was skipped in May 2026, so it is due again.
+Q State and explain the principle of transmissibility of a force with a sketch.
+= See the model answer.
+R a-trans
+
+#k-2 | A | 1 | plaw | mock/2:3
+P A small sum on two forces came in four of the last five papers.
+Q Two forces of 80 N and 50 N act at a point with 60° between them. Find the size and direction of the resultant.
+F star([['80 N',0],['50 N',60,'60°'],['R',22.4]],{})
+E R = √(P^2 + Q^2 + 2PQ cos θ) = √(80^2 + 50^2 + 2 × 80 × 50 × 0.5)
+S R = √12900 = 113.6 N
+E tan α = Q sin θ/(P + Q cos θ) = 43.3/105 = 0.412
+= R = 113.6 N at 22.4° to the 80 N force
+
+#k-3 | A | 2 | claw | mock/3:3
+P A friction theory question came in {A:claw} of 17 papers. Coulomb's laws were asked in the last May papers, so the other favourite, angle of repose, is more likely now. Prepare both.
+Q Define angle of friction and angle of repose. Show that they are equal.
+= See the model answer.
+R a-repose
+
+#k-4 | A | 2 | beam | mock/4:3
+P A short beam sum came in Part A of {A:beam} papers. It is easy marks.
+Q A simply supported beam AB of 8 m span carries 12 kN at 2 m and 20 kN at 5 m from A. Find the reactions.
+F geo([['l',0,0,8,0],['a',2,1.8,2,0.05,'12 kN'],['a',5,1.8,5,0.05,'20 kN'],['a',0,-1.8,0,-0.05,'R_A'],['a',8,-1.8,8,-0.05,'R_B'],['k',0,0,'A','w'],['k',8,0,'B','e'],['d',0,-2.6,2,-2.6,'2 m'],['d',2,-2.6,5,-2.6,'3 m'],['d',5,-2.6,8,-2.6,'3 m']])
+E Moments about A: R_B × 8 = 12 × 2 + 20 × 5 = 124
+S R_B = 15.5 kN
+E R_A = 12 + 20 - 15.5
+= R_A = 16.5 kN, R_B = 15.5 kN
+
+#k-5 | A | 3 | axes | mock/5:3
+P One of the two axis theorems came in {A:axes} papers. Parallel axis was asked in December 2025, so the perpendicular axis theorem is the better guess.
+Q State and prove the perpendicular axis theorem.
+= See the model answer.
+R a-perp
+
+#k-6 | A | 3 | vec | mock/6:3
+P Moment of a force in space came in many earlier papers but not in the last four. It is due.
+Q A force F = 3i + 5j - 4k (N) acts at A(2, -1, 3) m. Find its moment about B(1, 1, -1) m.
+E r = A - B = (2 - 1)i + (-1 - 1)j + (3 + 1)k = i - 2j + 4k
+E M = r × F = | i j k ; 1 -2 4 ; 3 5 -4 |
+S i part: (-2)(-4) - (4)(5) = 8 - 20 = -12
+S j part: -[(1)(-4) - (4)(3)] = 16
+S k part: (1)(5) - (-2)(3) = 11
+= M = -12i + 16j + 11k N m (size 22.8 N m)
+
+#k-7 | A | 4 | dal | mock/7:3
+P D'Alembert's principle came {id:a-dalem} times in 17 papers, but not in the last three. This is the strongest guess in Part A.
+Q State and explain D'Alembert's principle.
+= See the model answer.
+R a-dalem
+
+#k-8 | A | 4 | proj | mock/8:3
+P "Range is so many times the height" came {idn:a-range3,a-range2} times with different numbers.
+Q The horizontal range of a projectile is 4√3 times its maximum height. Find the angle of projection.
+E R = u^2 × 2 sin α cos α/g and h = u^2 sin^2α/2g
+E R/h = 4 cos α/sin α = 4√3
+S tan α = 1/√3
+= α = 30°
+
+#k-9 | A | 5 | ic | mock/9:3
+P Instantaneous centre is the most repeated question in the whole subject: {id:a-ic} times. It was missing in May 2026.
+Q What is the instantaneous centre of rotation? How is it located?
+= See the model answer.
+R a-ic
+
+#k-10 | A | 5 | vib | mock/10:3
+P A question on types of vibration came in {A:vib} papers.
+Q Differentiate between damped and undamped free vibrations.
+= See the model answer.
+R a-damp
+
+#k-11a | B | 1 | str | mock/11a:8
+P Strings with loads came in {B:str} of 17 papers, usually joined with a resultant sum just like this.
+Q A string ABCD is fixed at A and D. It carries 600 N at B and a weight W at C. AB is at 50° to the horizontal, BC slopes down from B to C at 20°, and CD is at 40° to the horizontal. Find the three tensions and W.
+F geo([['w',-1,5,1,5],['w',9,5,11,5],['l',0,5,3,1.42],['l',3,1.42,6,0.33],['l',6,0.33,11.5,4.95],['a',3,1.42,3,-1.4,'600 N'],['a',6,0.33,6,-2.4,'W'],['k',0,5,'A','w'],['k',3,1.42,'B','w'],['k',6,0.33,'C','e'],['k',11.5,4.95,'D','e'],['g',0,5,1.4,-50,0,'50°']])
+D FBD of joint B: T_{AB} pulls up-left at 50°, T_{BC} pulls down-right at 20°, and 600 N acts down.
+E ΣF_x = 0: T_{AB} cos 50° = T_{BC} cos 20°, so T_{AB} = 1.462 T_{BC}
+E ΣF_y = 0: T_{AB} sin 50° - T_{BC} sin 20° = 600
+S (1.120 - 0.342)T_{BC} = 600, so T_{BC} = 771.3 N and T_{AB} = 1127.6 N
+D FBD of joint C: T_{BC} pulls up-left at 20°, T_{CD} pulls up-right at 40°, and W acts down.
+E ΣF_x = 0: T_{CD} cos 40° = 771.3 cos 20°
+S T_{CD} = 946.2 N
+E ΣF_y = 0: W = 771.3 sin 20° + 946.2 sin 40° = 263.8 + 608.2
+= T_{AB} = 1127.6 N, T_{BC} = 771.3 N, T_{CD} = 946.2 N, W = 872 N
+
+#k-11b | B | 1 | res | mock/11b:6
+P A resultant of several forces came in {B:res} papers.
+Q Forces at a point: 100 N at 30° above +x, 150 N at 60° above -x, 80 N along -x and 200 N at 45° below +x. Find the resultant.
+F star([['100 N',30,'30°'],['150 N',120,'60°'],['80 N',180],['200 N',315,'45°']],{})
+E ΣF_x = 100 cos 30° - 150 cos 60° - 80 + 200 cos 45° = 86.6 - 75 - 80 + 141.4 = 73 N
+E ΣF_y = 100 sin 30° + 150 sin 60° - 200 sin 45° = 50 + 129.9 - 141.4 = 38.5 N
+S R = √(73.0^2 + 38.5^2) = 82.5 N, tan θ = 38.5/73.0
+= R = 82.5 N at 27.8° above +x (up and to the right)
+
+#k-12 | B | 1 | cyl | mock/12:14
+P Cylinders in contact came in {B:cyl} of 17 papers, mostly as a full 14-mark question. This is the safest Module 1 question to prepare.
+Q Two smooth cylinders lie in a channel 300 mm wide with vertical walls and a flat floor. The lower cylinder P weighs 300 N (diameter 200 mm). The upper cylinder Q weighs 200 N (diameter 160 mm). Find the reactions at all contact points.
+F geo([['w',0,6.4,0,0],['w',0,0,6,0],['w',6,0,6,6.4],['c',2,2,2,'P'],['c',4.4,4.68,1.6,'Q'],['dl',2,2,4.4,4.68],['dl',2,2,4.4,2],['g',2,2,1,0,48.2,'θ'],['d',0,-1,6,-1,'300 mm']])
+D Triangle of centres: distance PQ = 100 + 80 = 180 mm. Horizontal gap = 300 - 100 - 80 = 120 mm.
+S cos θ = 120/180 = 0.667, so θ = 48.19° and sin θ = 0.745
+D FBD of Q (top): weight 200 N down, R_C from the right wall (to the left), and R_{PQ} from P along the line of centres (up-right).
+E ΣF_y = 0: R_{PQ} sin 48.19° = 200
+S R_{PQ} = 268.3 N
+E ΣF_x = 0: R_C = 268.3 cos 48.19°
+S R_C = 178.9 N
+D FBD of P (bottom): weight 300 N down, R_{PQ} from Q (down-left), R_A from the left wall (to the right), and R_B from the floor (up).
+E ΣF_x = 0: R_A = 268.3 cos 48.19° = 178.9 N
+E ΣF_y = 0: R_B = 300 + 268.3 sin 48.19° = 300 + 200
+= Left wall 178.9 N, right wall 178.9 N, floor 500 N, between the cylinders 268.3 N
+
+#k-13 | B | 2 | beam | mock/13:14
+P Beam reactions came in Part B of {B:beam} of 17 papers. A roller on a sloping plane is the usual twist.
+Q A 6 m beam is hinged at A. Its roller at B rests on a plane at 30° to the horizontal (rising to the right). Loads: 4 kN down at 1 m, 6 kN at 3 m acting down to the left at 60° to the beam, and 3 kN down at 5 m. Find the reactions at A and B.
+F geo([['l',0,0,6,0],['a',1,2,1,0.05,'4 kN'],['a',4.1,1.9,3,0.05,'6 kN'],['a',5,2,5,0.05,'3 kN'],['g',3,0,0.7,0,60,'60°'],['o',6,-0.35,0.3],['w',5,-1.22,7.4,0.16],['k',0,0,'A','w'],['k',6,0,'B','n'],['a',0,-1.8,0,-0.05,'V_A'],['a',-1.9,0,-0.6,0,'H_A'],['d',0,-2.4,6,-2.4,'6 m']])
+D The roller reaction R_B is perpendicular to the plane. So it is at 30° to the vertical, leaning to the left.
+S Split the 6 kN: 6 sin 60° = 5.196 kN down and 6 cos 60° = 3 kN to the left.
+E ΣM about A = 0: R_B cos 30° × 6 = 4 × 1 + 5.196 × 3 + 3 × 5 = 34.59
+S R_B = 6.66 kN
+E ΣF_y = 0: V_A = 4 + 5.196 + 3 - 6.657 cos 30° = 12.196 - 5.765
+S V_A = 6.43 kN
+E ΣF_x = 0: H_A = 3 + 6.657 sin 30° = 6.33 kN (to the right)
+S R_A = √(6.33^2 + 6.43^2) = 9.02 kN, tan θ = 6.43/6.33
+= R_B = 6.66 kN at 30° to the vertical, R_A = 9.02 kN at 45.5° to the horizontal
+
+#k-14a | B | 2 | lad | mock/14a:9
+P A ladder came in {B:lad} of 17 papers. A man climbing it is the most common version.
+Q A uniform 5 m ladder weighing 200 N leans at 60° to the floor. µ = 0.4 at the floor and 0.2 at the wall. How far up the ladder can a 700 N man climb before it slips?
+F geo([['w',0,7.4,0,0],['w',0,0,6,0],['l',0,6.4,3.7,0],['a',0,6.4,2,6.4,'N_w'],['a',0.1,6.4,0.1,8.2,'0.2N_w'],['a',3.7,-2,3.7,-0.05,'N_f'],['a',3.7,0.1,1.9,0.1,'0.4N_f'],['a',1.85,3.2,1.85,1.5,'200 N'],['a',0.95,4.75,0.95,3,'700 N'],['g',3.7,0,1,120,180,'60°']])
+E ΣF_x = 0: N_w = 0.4N_f
+E ΣF_y = 0: N_f + 0.2N_w = 900, so 1.08N_f = 900
+S N_f = 833.3 N, N_w = 333.3 N
+E ΣM about the foot = 0: N_w × 5 sin 60° + 0.2N_w × 5 cos 60° = 200 × 2.5 cos 60° + 700 × x cos 60°
+S 1443.4 + 166.7 = 250 + 350x
+S x = 1360/350
+= The man can climb 3.89 m along the ladder
+
+#k-14b | B | 2 | par | mock/14b:5
+P Parallel forces came as a small part in {B:par} papers.
+Q A bar AB carries 20 N up at A, 50 N down at 0.3 m, 30 N up at 0.8 m and 40 N down at 1.2 m from A. Find the resultant and its position.
+F geo([['l',0,0,12,0],['a',0,-2,0,-0.05,'20 N'],['a',3,2,3,0.05,'50 N'],['a',8,-2,8,-0.05,'30 N'],['a',12,2,12,0.05,'40 N'],['k',0,0,'A','w'],['d',0,-3,3,-3,'0.3 m'],['d',3,-3,8,-3,'0.5 m'],['d',8,-3,12,-3,'0.4 m']])
+E R = 20 - 50 + 30 - 40 = -40 N, so 40 N downwards
+E Moments about A (clockwise positive): 50 × 0.3 - 30 × 0.8 + 40 × 1.2 = 39 N m
+S x = 39/40
+= R = 40 N downwards, at 0.975 m from A
+
+#k-15 | B | 3 | mi | mock/15:14
+P A centroid or moment of inertia question came in **all 17** papers. The shape changes, the method does not.
+Q A plate has a 100 mm wide × 120 mm high rectangle with an isosceles triangle (base 100 mm, height 60 mm) on top. A 40 mm diameter hole is cut on the vertical centre line, with its centre 50 mm above the base. Find the moment of inertia about the horizontal centroidal axis.
+F geo([['p',[0,0,10,0,10,12,0,12],'body',''],['p',[0,12,10,12,5,18],'body2',''],['h',5,5,2],['dl',-1.5,7.45,11.5,7.45],['t',12.2,7.45,'X'],['d',0,-1.4,10,-1.4,'100 mm'],['d',12.8,0,12.8,12,'120'],['d',12.8,12,12.8,18,'60'],['t',5,5,'Ø40']])
+G Part | a (mm²) | y (mm) | ay ;; Rectangle | 12000 | 60 | 720000 ;; Triangle | 3000 | 140 | 420000 ;; Hole | -1256.6 | 50 | -62832 ;; Total | 13743.4 |  | 1077168
+E ȳ = 1077168/13743.4
+S ȳ = 78.38 mm from the base
+D Now shift each part to the centroidal axis: h = distance of each centroid from 78.38 mm.
+E Rectangle: 100 × 120^3/12 + 12000 × 18.38^2 = (14.40 + 4.05) × 10^6 = 18.45 × 10^6
+E Triangle: 100 × 60^3/36 + 3000 × 61.62^2 = (0.60 + 11.39) × 10^6 = 11.99 × 10^6
+E Hole: π × 40^4/64 + 1256.6 × 28.38^2 = (0.126 + 1.012) × 10^6 = 1.138 × 10^6
+S I_{XX} = (18.45 + 11.99 - 1.14) × 10^6
+= I_{XX} = 29.3 × 10^6 mm^4 (ȳ = 78.4 mm)
+
+#k-16 | B | 3 | sp | mock/16:14
+P Forces in space came in **all 17** papers. The last few were resultants, so a tripod with three unknowns is due.
+Q A tripod has its top at D(0, 8, 0) m and its feet at A(4, 0, 3), B(-5, 0, 2) and C(0, 0, -6) m. The y-axis is vertical. A 10 kN load hangs from D. Find the force in each leg.
+F iso([['X',5],['l',0,8,0,4,0,3],['l',0,8,0,-5,0,2],['l',0,8,0,0,0,-6],['a',0,8,0,0,4.6,0,'10 kN'],['k',0,8,0,'D','n'],['k',4,0,3,'A','s'],['k',-5,0,2,'B','s'],['k',0,0,-6,'C','e']])
+D Leg lengths: DA = √(16 + 64 + 9) = 9.434 m, DB = √(25 + 64 + 4) = 9.644 m, DC = √(0 + 64 + 36) = 10 m.
+D The legs push on D, away from the feet. Let p = F_A/9.434, q = F_B/9.644, r = F_C/10.
+E ΣF_x = 0: 4p - 5q = 0, so q = 0.8p
+E ΣF_z = 0: 3p + 2q - 6r = 0, so r = (3p + 1.6p)/6 = 0.7667p
+E ΣF_y = 0: 8p + 8q + 8r = 10, so 8 × 2.5667p = 10
+S p = 0.487, q = 0.3896, r = 0.3734
+S F_A = 0.487 × 9.434 = 4.59 kN, F_B = 0.3896 × 9.644 = 3.76 kN, F_C = 3.73 kN
+= F_A = 4.59 kN, F_B = 3.76 kN, F_C = 3.73 kN (all in compression)
+
+#k-17 | B | 4 | mpul | mock/17:14
+P Connected bodies came in {U:conn,mpul} of 17 papers, and {B:mpul} of them had a movable pulley. The last movable pulley was in December 2024.
+Q Block A (100 kg) rests on a 30° plane (µ = 0.25). Its string goes over a fixed pulley at the top, then under a movable pulley carrying block B (40 kg), and is tied to the ceiling. Find the acceleration of each block and the tension.
+F geo([['w',0,0,8,4.62],['p',[3,1.73,5,2.89,4.1,4.45,2.1,3.3],'body','A'],['l',4.55,3.65,7.8,5.55],['o',8.1,5.1,0.5],['l',8.6,5.1,8.6,2.4],['o',9.1,2.4,0.5],['l',9.6,2.4,9.6,6.6],['w',8.6,6.6,10.6,6.6],['l',9.1,1.9,9.1,1.3],['p',[8.4,-0.2,9.8,-0.2,9.8,1.3,8.4,1.3],'body2','B'],['g',0,0,2,0,30,'30°'],['l',0,0,4,0]])
+D Direction: A pulls down the plane with 981 sin 30° = 490.5 N. Friction is 0.25 × 981 cos 30° = 212.4 N. The string needs 392.4/2 = 196.2 N to hold B.
+S 490.5 - 212.4 = 278.1 N is more than 196.2 N. So A slides down and B goes up.
+D If B moves with a, A moves with 2a.
+E Block A: 278.1 - T = 100 × 2a = 200a
+E Block B: 2T - 392.4 = 40a, so T = 196.2 + 20a
+S 278.1 - 196.2 = 220a, so a = 0.372 m/s^2
+S T = 196.2 + 20 × 0.372 = 203.6 N
+= B rises at 0.372 m/s^2, A slides down at 0.745 m/s^2, T = 203.6 N
+
+#k-18a | B | 4 | proj | mock/18a:8
+P Projectiles came in {B:proj} of 17 papers. "Just clears a wall" came in December 2023 and again in May 2026.
+Q A ball is thrown from the ground so that it just clears a 4 m high wall at a distance of 6 m, and lands 3 m beyond the wall. Find the velocity and angle of projection.
+F geo([['w',-0.6,0,10,0],['cv',0,0,9,4.5],['l',6,0,6,4],['a',0,0,1.1,2.2,'u'],['d',0,-0.9,6,-0.9,'6 m'],['d',6,-0.9,9,-0.9,'3 m'],['t',6.8,1.6,'4 m'],['g',0,0,0.8,0,63,'α']])
+D The range is R = 6 + 3 = 9 m. The top of the wall (6, 4) lies on the path.
+E y = x tan α (1 - x/R): 4 = 6 tan α (1 - 6/9) = 2 tan α
+S tan α = 2, so α = 63.43°
+E R = u^2 sin 2α/g: 9 = u^2 × 0.8/9.81
+S u^2 = 110.4
+= u = 10.5 m/s at 63.4° to the horizontal
+
+#k-18b | B | 4 | curv | mock/18b:6
+P A car on a curve came in {B:curv} papers with almost the same words each time.
+Q A car starts from rest on a curve of 300 m radius and reaches 36 km/h in 50 s with uniform tangential acceleration. Find its total acceleration 20 s after the start.
+E 36 km/h = 10 m/s, a_t = 10/50
+S a_t = 0.2 m/s^2
+E At 20 s: v = 0.2 × 20 = 4 m/s, a_n = v^2/r = 16/300
+S a_n = 0.0533 m/s^2
+E a = √(0.2^2 + 0.0533^2)
+= a = 0.207 m/s^2 (a_t = 0.2, a_n = 0.0533)
+
+#k-19a | B | 5 | rkin | mock/19a:7
+P Speeding up, steady run and stopping came in December 2022 and again in May 2026. Rotation sums came in {B:rkin} papers.
+Q A motor goes from rest to 1200 rpm in 6 s, runs at that speed for 10 s and then stops in 4 s. Find the total number of revolutions and the angular acceleration in the first part.
+F geo([['a',0,0,11,0,'t'],['a',0,0,0,4.6,'ω'],['l',0,0,3,3.4],['l',3,3.4,8,3.4],['l',8,3.4,10,0],['dl',3,0,3,3.4],['dl',8,0,8,3.4],['t',1.7,-0.6,'6 s'],['t',5.5,-0.6,'10 s'],['t',9.2,-0.6,'4 s'],['t',5.5,4,'1200 rpm']])
+D Draw the ω-t graph. The area under it is the angle turned. 1200 rpm = 20 rev/s.
+E Speeding up: ½ × 20 × 6 = 60 rev
+E Steady: 20 × 10 = 200 rev
+E Stopping: ½ × 20 × 4 = 40 rev
+S Total = 60 + 200 + 40 = 300 rev
+E α = ω/t = 125.66/6
+= 300 revolutions, α = 20.9 rad/s^2
+
+#k-19b | B | 5 | rotk | mock/19b:7
+P A pulley or disc with moment of inertia came in {B:rotk} of 17 papers.
+Q Masses of 12 kg and 20 kg hang from the two ends of a rope over a pulley of mass 10 kg, diameter 400 mm and radius of gyration 150 mm. Find the acceleration and the tensions.
+F geo([['c',0,0,2.5,'10 kg'],['w',-1.4,4,1.4,4],['l',0,2.5,0,4],['l',-2.5,0,-2.5,-3.4],['l',2.5,0,2.5,-3.4],['p',[-3.3,-4.8,-1.7,-4.8,-1.7,-3.4,-3.3,-3.4],'body','12'],['p',[1.6,-5.4,3.4,-5.4,3.4,-3.4,1.6,-3.4],'body2','20'],['t',-3.2,-1.8,'T_1'],['t',3.3,-1.8,'T_2']])
+E I = mk^2 = 10 × 0.15^2 = 0.225 kg m^2, r = 0.2 m
+E 20 kg (down): 196.2 - T_2 = 20a. 12 kg (up): T_1 - 117.72 = 12a.
+E Pulley: (T_2 - T_1) × 0.2 = 0.225 × a/0.2, so T_2 - T_1 = 5.625a
+S Add all: 196.2 - 117.72 = (20 + 12 + 5.625)a, so a = 78.48/37.625 = 2.086 m/s^2
+S T_1 = 117.72 + 12 × 2.086 = 142.8 N, T_2 = 196.2 - 20 × 2.086 = 154.5 N
+= a = 2.09 m/s^2, T_1 = 142.8 N, T_2 = 154.5 N
+
+#k-20a | B | 5 | shm | mock/20a:8
+P SHM came in Part B of {B:shm} papers, and "velocity at two distances" is its favourite form.
+Q A particle in SHM has velocity 6 m/s at 1 m and 3 m/s at 2 m from the centre. Find the amplitude, period, maximum velocity and maximum acceleration.
+E v^2 = ω^2(A^2 - x^2)
+E 36 = ω^2(A^2 - 1) and 9 = ω^2(A^2 - 4)
+S Subtract: 27 = 3ω^2, so ω = 3 rad/s
+S A^2 = 1 + 36/9 = 5, so A = 2.236 m
+S T = 2π/3 = 2.094 s
+S v_{max} = Aω = 2.236 × 3 = 6.71 m/s, a_{max} = Aω^2 = 2.236 × 9 = 20.1 m/s^2
+= A = 2.24 m, T = 2.09 s, v_{max} = 6.71 m/s, a_{max} = 20.1 m/s^2
+
+#k-20b | B | 5 | spr | mock/20b:6
+P Springs came in Part B of {B:spr} papers, often with series and parallel together.
+Q Springs of 3 kN/m and 1.5 kN/m are joined in series. Together they act in parallel with a 3.5 kN/m spring to hold an 18 kg block. The block is pulled down 40 mm and released. Find the frequency, maximum velocity and maximum acceleration.
+F geo([['w',-2.4,7,2.4,7],['sp',-1.2,7,-1.2,4.6],['k',-1.2,4.5,'','n'],['l',-1.2,4.6,-1.2,4.4],['sp',-1.2,4.4,-1.2,2],['sp',1.2,7,1.2,2],['p',[-1.8,0.4,1.8,0.4,1.8,2,-1.8,2],'body2','18 kg'],['t',-2.6,5.8,'3'],['t',-2.7,3.2,'1.5'],['t',2.6,4.6,'3.5']])
+E Series: k_1 = 3 × 1.5/(3 + 1.5) = 1 kN/m
+E Parallel: k = 1 + 3.5 = 4.5 kN/m = 4500 N/m
+E ω = √(k/m) = √(4500/18) = 15.81 rad/s
+S f = 15.81/(2π) = 2.52 Hz
+E v_{max} = Aω = 0.04 × 15.81, a_{max} = Aω^2 = 0.04 × 250
+= f = 2.52 Hz, v_{max} = 0.632 m/s, a_{max} = 10 m/s^2

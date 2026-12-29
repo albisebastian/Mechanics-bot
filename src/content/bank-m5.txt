@@ -1,0 +1,594 @@
+#a-ic | A | 5 | ic | l21/10:3 d21/9:3 d22/9:3 d23/9:3 n24/10:3 d24/9:3 d25/9:3 mod/9:3
+Q What is the instantaneous centre of rotation? Give its significance and explain how it is located.
+F geo([['p',[0,0,5,0.6,6,3.2,2.4,4.4,-0.6,2.6],'body'],['k',1,1,'A','w'],['k',4.6,1.8,'B','e'],['a',1,1,2.9,0.2,'v_A'],['a',4.6,1.8,5.9,3.4,'v_B'],['dl',1,1,2.45,4.44],['dl',4.6,1.8,1.6,4.24],['k',2.17,3.78,'I','n']])
+S **Definition:** when a body has plane motion (translation + rotation), at any instant there is one point about which the whole body seems to be only rotating. This point is the instantaneous centre (IC). Its velocity at that instant is zero.
+S **How to locate:** draw a line perpendicular to the velocity v_A at A, and another perpendicular to v_B at B. The point where they meet is the IC.
+S **Significance:** it changes a combined motion into simple rotation. The velocity of any point = ω × its distance from the IC. So v_A/IA = v_B/IB = ω.
+S **Example:** for a wheel rolling without slipping, the IC is the point touching the ground.
+
+#a-damp | A | 5 | vib | d19/10:3 n23/9:3 mod/7:3
+Q Differentiate between damped and undamped free vibrations.
+F geo([['a',0,0,8,0,'t'],['a',0,-1.6,0,2.2,'x'],['sw',0,0,7.6,1.4,3,0],['t',4,2.1,'Undamped'],['a',11,0,19,0,'t'],['a',11,-1.6,11,2.2,'x'],['sw',11,0,18.6,1.5,3,0.4],['t',15,2.1,'Damped']])
+S **Undamped free vibration:** there is no resistance such as friction or air drag. No energy is lost, so the amplitude stays the same and the motion goes on for ever. This is the ideal case.
+S **Damped free vibration:** a resisting (damping) force acts on the body and takes away energy. The amplitude gets smaller with each cycle and the body finally stops. This is the real case.
+S **Example:** a simple pendulum in vacuum is undamped. A car shock absorber is damped.
+
+#a-freeforced | A | 5 | vib | a24/10:3 m24/9:3
+Q Differentiate between free vibration and forced vibration.
+S **Free vibration:** the body is disturbed once and left alone. It vibrates by itself at its natural frequency. No outside force acts during the motion. Example: a plucked guitar string.
+S **Forced vibration:** an outside periodic force keeps acting on the body. It vibrates at the frequency of that force. Example: a machine floor shaken by a running engine.
+S If the forcing frequency is equal to the natural frequency, the amplitude becomes very large. This is **resonance**.
+
+#a-freedof | A | 5 | vib | d25/10:3
+Q Define free vibration, damped vibration and degrees of freedom.
+S **Free vibration:** vibration of a body under its own elastic forces after a first disturbance, with no external force.
+S **Damped vibration:** vibration in which the amplitude falls gradually, because a resisting force takes away energy.
+S **Degrees of freedom:** the number of independent coordinates needed to describe the position of a system completely. A block on one spring has 1. Two blocks on two springs have 2.
+
+#a-shmdef | A | 5 | shmd | n24/9:3
+Q Define simple harmonic motion. State the conditions for it.
+S **SHM:** a to-and-fro motion in which the acceleration is always proportional to the distance from the mean position and always points towards it. a = -ω^2x.
+S **Conditions:** (1) The motion must be periodic, about a fixed mean position. (2) The acceleration (or restoring force) must be proportional to the displacement. (3) It must always be directed towards the mean position.
+S **Example:** a mass on a spring, or a simple pendulum with small swings.
+
+#a-shmper | A | 5 | shmd | n22/10:3
+Q Distinguish between simple harmonic motion and periodic motion.
+S **Periodic motion:** any motion that repeats itself after equal intervals of time. Example: the hands of a clock, the earth going round the sun.
+S **SHM:** a special periodic motion that is to-and-fro about a mean position, with acceleration a = -ω^2x.
+S So every SHM is periodic, but every periodic motion is not SHM.
+
+#a-atf | A | 5 | shmd | m26/10:3
+Q Define (i) amplitude, (ii) time period, (iii) frequency.
+S (i) **Amplitude (A):** the greatest displacement of the body from its mean position. Unit m.
+S (ii) **Time period (T):** the time for one complete oscillation. T = 2π/ω. Unit s.
+S (iii) **Frequency (f):** the number of oscillations in one second. f = 1/T = ω/2π. Unit Hz.
+
+#a-gpm | A | 5 | ic | d21/10:3
+Q What is general plane motion? Give two examples.
+S **General plane motion:** a motion in which a body translates and rotates at the same time, with all its points moving in parallel planes.
+S It can be treated as a translation of any point A plus a rotation about A: v_B = v_A + v_{B/A}, where v_{B/A} = ω × AB.
+S **Examples:** (1) a wheel rolling along a road, (2) the connecting rod of an engine (also a ladder sliding down a wall).
+
+#a-rotmom | A | 5 | rotk | mod/8:3
+Q Develop the equation of motion of a rigid body rotating about a fixed axis under a constant moment.
+F geo([['c',0,0,3,''],['k',0,0,'O','s'],['k',1.6,1.2,'dm','e'],['l',0,0,1.6,1.2],['a',1.6,1.2,0.6,2.53,'r α dm'],['t',0.4,0.9,'r'],['t',-1.6,-1.2,'M']])
+S Take a small mass dm at distance r from the axis. Its tangential acceleration is a = rα.
+E Force on dm = dm × rα. Its moment about the axis = r × dm × rα = r^2α dm
+S Add for the whole body: M = α∫r^2 dm
+S ∫r^2 dm = I, the mass moment of inertia about the axis.
+= M = Iα (for rotation this is like F = ma)
+
+#a-theta | A | 5 | rkin | m26/9:3
+Q The angle turned by a body is θ = 2t³ - 5t² + 8t + 3. Find its angular velocity and angular acceleration at t = 0.
+E ω = dθ/dt = 6t^2 - 10t + 8, α = dω/dt = 12t - 10
+S Put t = 0
+= ω = 8 rad/s, α = -10 rad/s^2 (slowing down)
+
+#a-900 | A | 5 | rkin | m25/9:3
+Q A wheel at 900 rpm comes to rest in 360 revolutions. Find the retardation and the time.
+E ω_0 = 2π × 900/60 = 94.25 rad/s, θ = 360 × 2π = 2262 rad
+E 0 = ω_0^2 - 2αθ
+S α = 94.25^2/(2 × 2262) = 1.96 rad/s^2
+S t = ω_0/α = 94.25/1.963 = 48 s
+= Retardation = 1.96 rad/s^2, time = 48 s
+
+#a-wh20 | A | 5 | rkin | d22/10:3
+Q A wheel turning at 20 rpm speeds up uniformly for 70 s and makes 50 revolutions in this time. Find the final angular velocity.
+E ω_0 = 2π × 20/60 = 2.094 rad/s, θ = 50 × 2π = 314.2 rad
+E θ = ½(ω_0 + ω)t
+S 314.2 = 35(2.094 + ω), so ω = 6.88 rad/s
+= ω = 6.88 rad/s (65.7 rpm)
+
+#a-alpha5t | A | 5 | rkin | j21/7:3
+Q The angular acceleration of a flywheel is α = 5t. It starts from rest. Find its angular velocity.
+E ω = ∫α dt = ∫5t dt = 2.5t^2 + C
+S At t = 0, ω = 0, so C = 0
+= ω = 2.5t^2 rad/s (for example, 10 rad/s at t = 2 s)
+
+#a-carwheel | A | 5 | rkin | d20/9:3
+Q A car speeds up uniformly from 40 to 50 kmph in 300 m. The wheels are 1 m in diameter. Find their angular acceleration.
+E u = 11.11 m/s, v = 13.89 m/s. a = (v^2 - u^2)/2s = (192.9 - 123.5)/600
+S a = 0.1157 m/s^2
+E α = a/r = 0.1157/0.5
+= α = 0.23 rad/s^2
+
+#a-fly500 | A | 5 | rotk | d19/9:3
+Q A flywheel of weight 500 N and radius of gyration 0.4 m slows from 300 to 180 rpm in 1 minute. Find the retarding torque.
+E I = mk^2 = (500/9.81) × 0.4^2 = 8.155 kg m^2
+E α = (2π/60)(300 - 180)/60 = 0.209 rad/s^2
+S M = Iα = 8.155 × 0.2094
+= M = 1.71 N m
+
+#a-fly5t | A | 5 | rotk | n22/9:3
+Q A 5 tonne flywheel with radius of gyration 50 cm reaches 150 rpm from rest in 3 minutes. Find the torque.
+E I = mk^2 = 5000 × 0.5^2 = 1250 kg m^2
+E ω = 2π × 150/60 = 15.71 rad/s, α = 15.71/180 = 0.0873 rad/s^2
+S M = Iα = 1250 × 0.0873
+= M = 109.1 N m
+
+#a-disc10 | A | 5 | rotk | j21/10:3
+Q A 10 kg disc of radius 0.3 m has an angular acceleration of 10 rad/s². Find the torque.
+E I = ½mr^2 = ½ × 10 × 0.3^2 = 0.45 kg m^2
+E M = Iα = 0.45 × 10
+= M = 4.5 N m
+
+#a-spr80 | A | 5 | spr | d24/10:3
+Q An 80 N weight on a spring vibrates at 4 oscillations per second. Find the spring stiffness.
+E f = (1/2π)√(k/m), so k = m(2πf)^2
+S m = 80/9.81 = 8.155 kg, ω = 2π × 4 = 25.13 rad/s
+S k = 8.155 × 631.7
+= k = 5151 N/m (5.15 N/mm)
+
+#a-series | A | 5 | spr | d23/10:3
+Q Two springs of stiffness 4 kN/m and 6 kN/m are connected in series. Find the equivalent stiffness.
+E 1/k = 1/k_1 + 1/k_2 = 1/4 + 1/6 = 5/12
+S k = 12/5
+= k = 2.4 kN/m
+
+#a-shm75 | A | 5 | shm | m25/10:3
+Q A body in SHM has amplitude 0.75 m and period 1.2 s. Find its maximum velocity and maximum acceleration.
+E ω = 2π/T = 5.236 rad/s
+E v_{max} = Aω = 0.75 × 5.236, a_{max} = Aω^2 = 0.75 × 27.42
+= v_{max} = 3.93 m/s, a_{max} = 20.56 m/s^2
+
+#a-shm4 | A | 5 | shm | m24/10:3
+Q A body moves as x = 4 cos 3t (metres). Find its position at 1.25 s, its amplitude and frequency.
+E Compare with x = A cos ωt: A = 4 m, ω = 3 rad/s
+S At 1.25 s: x = 4 cos(3.75 rad) = -3.28 m
+S f = ω/2π = 3/6.283
+= x = -3.28 m, A = 4 m, f = 0.477 Hz
+
+#a-shm94 | A | 5 | shm | a24/9:3
+Q A particle in SHM has velocity 9 m/s at 2 m and 4 m/s at 3 m from the centre. Find the amplitude and period.
+E v^2 = ω^2(A^2 - x^2): 81 = ω^2(A^2 - 4) and 16 = ω^2(A^2 - 9)
+S Subtract: 65 = 5ω^2, so ω = 3.606 rad/s
+S A^2 = 4 + 81/13 = 10.23, so A = 3.2 m. T = 2π/3.606 = 1.74 s
+= A = 3.2 m, T = 1.74 s
+
+#a-shm1 | A | 5 | shm | l21/9:3
+Q A particle in SHM has amplitude 1 m and period 2 s. Find its velocity and acceleration 0.4 s after passing the mean position.
+E ω = 2π/2 = π rad/s. From the mean position x = A sin ωt.
+E v = Aω cos ωt = π cos 72°, a = ω^2x = π^2 sin 72°
+= v = 0.971 m/s, a = 9.39 m/s^2 (towards the centre)
+
+#a-shm205 | A | 5 | shm | j21/9:3
+Q A particle in SHM has amplitude 1 m and period 2.05 s. Find its velocity and acceleration 4 s after passing the mean position.
+E ω = 2π/2.05 = 3.065 rad/s, ωt = 12.26 rad
+E v = Aω cos ωt = 3.065 × 0.953
+S v = 2.92 m/s
+E x = A sin ωt = -0.302 m, a = ω^2x = 9.394 × 0.302
+= v = 2.92 m/s, a = 2.83 m/s^2 (towards the centre)
+
+#a-shmpq | A | 5 | shm | n23/10:3
+Q A particle in SHM passes two points P and Q, 20 cm apart, with the same velocity, taking 4 s from P to Q. It returns to Q after another 2 s. Find the period and amplitude.
+F geo([['l',-5,0,5,0],['k',-3.46,0,'P','n'],['k',3.46,0,'Q','n'],['k',0,0,'O','n'],['k',4,0,'','n'],['k',-4,0,'','n'],['d',-3.46,-0.9,3.46,-0.9,'20 cm']])
+D The velocities at P and Q are the same, so P and Q are at equal distances (10 cm) on either side of the centre O.
+E O to Q takes 2 s. Q to the end and back to Q takes 2 s, so Q to the end takes 1 s.
+S A quarter of the period = 2 + 1 = 3 s, so T = 12 s and ω = 2π/12 = π/6 rad/s
+E x = A sin ωt: 10 = A sin(π/6 × 2) = A sin 60°
+= T = 12 s, A = 11.55 cm
+
+#b-rot1800 | B | 5 | rkin | d19/19:14
+Q A rotor reaches 1800 rpm from rest in 5 s. The power is then cut and it slows down uniformly. The whole motion takes 12.5 s. Find the revolutions in each phase and the deceleration.
+F geo([['a',0,0,13.5,0,'t'],['a',0,0,0,5,'ω'],['l',0,0,5,4],['l',5,4,12.5,0],['dl',5,0,5,4],['d',0,-0.8,5,-0.8,'5 s'],['d',5,-0.8,12.5,-0.8,'7.5 s'],['t',6.8,4.4,'1800 rpm']])
+E ω = 2π × 1800/60 = 188.5 rad/s
+D Phase 1 (0 to 5 s): average speed × time. Phase 2 lasts 12.5 - 5 = 7.5 s.
+E Phase 1: θ_1 = ½ × 188.5 × 5 = 471.2 rad
+S = 471.2/2π = 75 rev
+E Phase 2: θ_2 = ½ × 188.5 × 7.5 = 706.9 rad
+S = 112.5 rev
+E Deceleration α = 188.5/7.5
+S α = 25.13 rad/s^2 (while speeding up, α = 37.7 rad/s^2)
+= 75 rev while speeding up, 112.5 rev while slowing down, deceleration = 25.13 rad/s^2
+
+#b-spr3hz | B | 5 | spr | d19/20a:5 j21/20a:7
+Q A spring stretches 0.015 m under a mass of 1.75 kg. What mass on this spring will vibrate at 3 Hz?
+E k = mg/δ = 1.75 × 9.81/0.015
+S k = 1144.5 N/m
+E ω = 2πf = 6π = 18.85 rad/s and ω^2 = k/m
+S m = 1144.5/355.3
+= m = 3.22 kg
+
+#b-shm84 | B | 5 | shm | d19/20b:9 d21/19a:7
+Q A particle in SHM has velocity 8 m/s at 1 m and 4 m/s at 2 m from the centre. Find the amplitude, period, maximum velocity and maximum acceleration.
+E v^2 = ω^2(A^2 - x^2)
+E 64 = ω^2(A^2 - 1) and 16 = ω^2(A^2 - 4)
+S Subtract: 48 = 3ω^2, so ω = 4 rad/s
+S A^2 = 1 + 64/16 = 5, so A = 2.236 m
+S T = 2π/4 = 1.571 s
+S v_{max} = Aω = 8.94 m/s, a_{max} = Aω^2 = 35.8 m/s^2
+= A = 2.24 m, T = 1.57 s, v_{max} = 8.94 m/s, a_{max} = 35.8 m/s^2
+
+#b-disc145 | B | 5 | rotk | d20/19:14
+Q A solid disc of radius 30 cm and weight 145 N turns on a fixed horizontal axis. A 45 N weight hangs from a cord wound on it. Find the time and the velocity when the weight has fallen 3 m from rest.
+F geo([['c',0,0,3,'145 N'],['k',0,0,'','n'],['l',3,0,3,-4.4],['p',[2.2,-6,3.8,-6,3.8,-4.4,2.2,-4.4],'body2','45 N'],['a',5,-3.6,5,-5.6,'a'],['t',-1.4,-1.4,'r 0.3 m']])
+D FBD 1: the weight, with T up and 45 N down. FBD 2: the disc, with T at the rim turning it.
+E Weight: 45 - T = (45/9.81)a
+E Disc: T × r = Iα = ½(145/9.81)r^2 × a/r, so T = (72.5/9.81)a
+S Add: 45 = (117.5/9.81)a, so a = 3.757 m/s^2 (T = 27.8 N)
+E s = ½at^2: 3 = ½ × 3.757t^2
+S t = 1.26 s
+E v = at = 3.757 × 1.264
+= t = 1.26 s, v = 4.75 m/s
+
+#b-per50 | B | 5 | spr | d20/20a:5
+Q A 50 N weight hangs from a spring of stiffness 8 N/cm. Find the period of vibration.
+E k = 8 N/cm = 800 N/m, m = 50/9.81 = 5.097 kg
+E T = 2π√(m/k) = 2π√(5.097/800)
+= T = 0.50 s
+
+#b-shm12 | B | 5 | shm | d20/20b:9
+Q A particle in SHM has velocity 1.2 m/s at 10 cm and 0.8 m/s at 20 cm from the centre. Find the amplitude, period, maximum velocity and maximum acceleration.
+E v^2 = ω^2(A^2 - x^2)
+E 1.44 = ω^2(A^2 - 0.01) and 0.64 = ω^2(A^2 - 0.04)
+S Subtract: 0.8 = 0.03ω^2, so ω = 5.164 rad/s
+S A^2 = 0.01 + 1.44/26.67 = 0.064, so A = 0.253 m
+S T = 2π/5.164 = 1.217 s
+S v_{max} = 0.253 × 5.164 = 1.31 m/s, a_{max} = 0.253 × 26.67 = 6.75 m/s^2
+= A = 25.3 cm, T = 1.22 s, v_{max} = 1.31 m/s, a_{max} = 6.75 m/s^2
+
+#b-fly300 | B | 5 | rkin | j21/19a:7 d23/19:14
+Q A flywheel is slowing down uniformly. It makes 300 revolutions in the first 10 s and its speed is 40π rad/s at 7.5 s. Find the initial speed, the retardation, the time to stop and the total revolutions.
+E θ = ω_0t - ½αt^2: 300 × 2π = 10ω_0 - 50α
+E ω = ω_0 - αt: 40π = ω_0 - 7.5α
+S From the second: ω_0 = 40π + 7.5α. Put in the first: 600π = 400π + 75α - 50α
+S 25α = 200π, so α = 8π = 25.13 rad/s^2
+S ω_0 = 40π + 60π = 100π = 314.2 rad/s (3000 rpm)
+E Time to stop = ω_0/α = 100π/8π
+S t = 12.5 s
+E Total θ = ½ × 100π × 12.5 = 625π rad
+S = 312.5 rev
+= ω_0 = 314.2 rad/s, α = 25.13 rad/s^2 (retardation), stops in 12.5 s after 312.5 rev
+
+#b-pul10 | B | 5 | rotk | j21/19b:7 a24/19:14
+Q Masses of 10 kg and 25 kg hang from the two sides of a rope over a pulley of diameter 500 mm, mass 7.5 kg and radius of gyration 200 mm. Find the acceleration and the tensions.
+F geo([['c',0,0,2.5,'7.5 kg'],['w',-1.4,4,1.4,4],['l',0,2.5,0,4],['l',-2.5,0,-2.5,-3.4],['l',2.5,0,2.5,-3.4],['p',[-3.3,-4.8,-1.7,-4.8,-1.7,-3.4,-3.3,-3.4],'body','10'],['p',[1.6,-5.4,3.4,-5.4,3.4,-3.4,1.6,-3.4],'body2','25'],['t',-3.2,-1.8,'T_1'],['t',3.3,-1.8,'T_2']])
+D The pulley has mass, so the two tensions are different. r = 0.25 m, I = mk^2 = 7.5 × 0.2^2 = 0.3 kg m^2.
+E 25 kg (down): 245.25 - T_2 = 25a
+E 10 kg (up): T_1 - 98.1 = 10a
+E Pulley: (T_2 - T_1) × 0.25 = 0.3 × a/0.25, so T_2 - T_1 = 4.8a
+S Add all three: 245.25 - 98.1 = (25 + 10 + 4.8)a
+S a = 147.15/39.8 = 3.70 m/s^2
+S T_1 = 98.1 + 36.97 = 135.1 N and T_2 = 245.25 - 92.43 = 152.8 N
+= a = 3.70 m/s^2, T_1 = 135.1 N, T_2 = 152.8 N
+
+#b-vm6 | B | 5 | shm | j21/20b:7
+Q A particle in SHM has maximum velocity 6 m/s and maximum acceleration 12 m/s². Find ω, the amplitude, and the velocity and acceleration at half the amplitude.
+E v_{max} = Aω = 6, a_{max} = Aω^2 = 12
+S Divide: ω = 2 rad/s, A = 3 m
+E At x = 1.5 m: v = ω√(A^2 - x^2) = 2√(9 - 2.25)
+S v = 5.2 m/s
+E a = ω^2x = 4 × 1.5
+= ω = 2 rad/s, A = 3 m, v = 5.2 m/s, a = 6 m/s^2
+
+#b-pul20 | B | 5 | rotk | l21/19:14
+Q Masses of 20 kg and 30 kg hang from a rope over a pulley of mass 10 kg with radius of gyration 0.3 m. Find the acceleration and tensions.
+F geo([['c',0,0,2.5,'10 kg'],['w',-1.4,4,1.4,4],['l',0,2.5,0,4],['l',-2.5,0,-2.5,-3.4],['l',2.5,0,2.5,-3.4],['p',[-3.3,-4.8,-1.7,-4.8,-1.7,-3.4,-3.3,-3.4],'body','20'],['p',[1.6,-5.4,3.4,-5.4,3.4,-3.4,1.6,-3.4],'body2','30'],['t',-3.2,-1.8,'T_1'],['t',3.3,-1.8,'T_2']])
+D Assume the rope runs at a radius equal to the radius of gyration, r = k = 0.3 m. Then I = 10 × 0.3^2 = 0.9 kg m^2.
+E 30 kg: 294.3 - T_2 = 30a. 20 kg: T_1 - 196.2 = 20a.
+E Pulley: (T_2 - T_1) × 0.3 = 0.9 × a/0.3, so T_2 - T_1 = 10a
+S Add: 294.3 - 196.2 = (30 + 20 + 10)a, so a = 1.635 m/s^2
+S T_1 = 196.2 + 32.7 = 228.9 N and T_2 = 294.3 - 49.05 = 245.25 N
+= a = 1.635 m/s^2, T_1 = 228.9 N, T_2 = 245.25 N
+! The paper does not give the pulley radius. Write your assumption in one line. If you use r, the pulley term is 10k^2/r^2 in place of 10.
+
+#b-shm157 | B | 5 | shm | l21/20:14
+Q A body in SHM has amplitude 1.57 m and period 5 s. Find (i) its velocity and acceleration at 0.53 m from the mean position, (ii) the maximum velocity and acceleration and where they occur, (iii) the time to move between 1.35 m and 0.53 m on the same side.
+E ω = 2π/5 = 1.257 rad/s
+E (i) v = ω√(A^2 - x^2) = 1.257√(1.57^2 - 0.53^2)
+S v = 1.257 × 1.478 = 1.86 m/s
+E a = ω^2x = 1.579 × 0.53
+S a = 0.837 m/s^2 (towards the mean position)
+E (ii) v_{max} = Aω = 1.57 × 1.257 = 1.97 m/s at the mean position
+E a_{max} = Aω^2 = 1.57 × 1.579 = 2.48 m/s^2 at the extreme positions
+E (iii) x = A sin ωt. At 1.35 m: sin ωt = 0.860, ωt = 1.035 rad. At 0.53 m: sin ωt = 0.338, ωt = 0.344 rad
+S t = (1.035 - 0.344)/1.257 = 0.55 s
+= (i) 1.86 m/s, 0.837 m/s^2 (ii) 1.97 m/s, 2.48 m/s^2 (iii) 0.55 s
+
+#b-spr50 | B | 5 | spr | d21/19b:7 d25/20a:7
+Q A 50 N weight hangs on a spring and vibrates with amplitude 7.5 cm at 1 oscillation per second. Find the spring stiffness, the maximum force in the spring and the maximum velocity.
+F geo([['w',-1.6,6,1.6,6],['sp',0,6,0,2.6],['p',[-1.1,1,1.1,1,1.1,2.6,-1.1,2.6],'body2','50 N'],['dl',-2.6,1.8,2.6,1.8],['d',2.4,0.4,2.4,1.8,'7.5 cm'],['t',-3,1.8,'mean']])
+E ω = 2πf = 6.283 rad/s, m = 50/9.81 = 5.097 kg
+E k = mω^2 = 5.097 × 39.48
+S k = 201.2 N/m
+E Maximum tension at the lowest point = weight + kA = 50 + 201.2 × 0.075
+S = 50 + 15.1 = 65.1 N
+E v_{max} = Aω = 0.075 × 6.283
+S = 0.471 m/s
+= k = 201.2 N/m, maximum spring force = 65.1 N, v_{max} = 0.471 m/s
+
+#b-pul4 | B | 5 | rotk | d21/20a:7
+Q A 4 N weight hangs from a rope wound on a pulley of weight 48 N and radius 25 cm. Find the acceleration of the weight and the tension. (g = 9.80 m/s²)
+F geo([['c',0,0,3,'48 N'],['k',0,0,'','n'],['l',3,0,3,-4.4],['p',[2.3,-5.8,3.7,-5.8,3.7,-4.4,2.3,-4.4],'body2','4 N'],['a',5,-3.4,5,-5.4,'a']])
+D Treat the pulley as a solid disc: I = ½mr^2.
+E Weight: 4 - T = (4/9.8)a
+E Pulley: T × r = ½(48/9.8)r^2 × a/r, so T = (24/9.8)a
+S Add: 4 = (28/9.8)a, so a = 1.4 m/s^2
+S T = 24 × 1.4/9.8 = 3.43 N
+= a = 1.4 m/s^2, T = 3.43 N
+
+#b-wh30 | B | 5 | rkin | d21/20b:7
+Q A wheel turning at 30 rpm speeds up uniformly for 50 s, making 40 revolutions. Find its angular velocity at the end and the time to reach 80 rpm.
+E ω_0 = 2π × 30/60 = 3.142 rad/s, θ = 40 × 2π = 251.3 rad
+E θ = ω_0t + ½αt^2: 251.3 = 157.1 + 1250α
+S α = 0.0754 rad/s^2
+E ω = ω_0 + αt = 3.142 + 0.0754 × 50
+S ω = 6.91 rad/s (66 rpm)
+E 80 rpm = 8.378 rad/s. t = (8.378 - 3.142)/0.0754
+= ω = 6.91 rad/s, time to 80 rpm = 69.4 s
+
+#b-fly100 | B | 5 | rkin | n22/19:14 d25/20b:7
+Q A wheel turns with constant angular acceleration for 5 s and covers 100 rad. For the next 5 s it turns at constant speed and covers 80 rad. Find the initial angular velocity and the angular acceleration.
+D In the second part the speed is constant, and equal to the final speed of the first part.
+E ω = 80/5
+S ω = 16 rad/s
+E First 5 s: θ = ½(ω_0 + ω)t, so 100 = 2.5(ω_0 + 16)
+S ω_0 = 24 rad/s
+E α = (ω - ω_0)/t = (16 - 24)/5
+= ω_0 = 24 rad/s, α = -1.6 rad/s^2 (retardation)
+
+#b-ring | B | 5 | rotk | n22/20:14
+Q A steel flywheel ring has mean diameter 1.5 m and cross-section 30 mm × 300 mm. It turns at 250 rpm. A braking couple of 150 N m acts on it. Find the time to stop. Density = 7900 kg/m³.
+E Volume = area × mean length = 0.03 × 0.3 × π × 1.5 = 0.0424 m^3
+E m = 7900 × 0.0424
+S m = 335 kg
+E I = mr^2 (ring) = 335 × 0.75^2
+S I = 188.5 kg m^2
+E ω = 2π × 250/60 = 26.18 rad/s
+E α = M/I = 150/188.5 = 0.796 rad/s^2
+S t = ω/α = 26.18/0.796
+= t = 32.9 s
+
+#b-wh180 | B | 5 | rkin | d22/19:14 m26/19a:9
+Q A wheel goes from rest to 180 rpm in 0.4 s, turns at this speed for 2 s, and is then stopped in 0.3 s. Find the total number of revolutions.
+F geo([['a',0,0,9.4,0,'t'],['a',0,0,0,4.6,'ω'],['l',0,0,1.6,3.4],['l',1.6,3.4,7.2,3.4],['l',7.2,3.4,8.4,0],['dl',1.6,0,1.6,3.4],['dl',7.2,0,7.2,3.4],['t',0.9,-0.6,'0.4 s'],['t',4.4,-0.6,'2 s'],['t',7.9,-0.6,'0.3 s'],['t',4.4,4,'180 rpm']])
+E 180 rpm = 3 rev/s (18.85 rad/s)
+E Phase 1: ½ × 3 × 0.4
+S = 0.6 rev
+E Phase 2: 3 × 2
+S = 6 rev
+E Phase 3: ½ × 3 × 0.3
+S = 0.45 rev
+S Total = 0.6 + 6 + 0.45
+= 7.05 revolutions
+T Draw the ω-t graph. The area under it is the angle turned.
+
+#b-shm83 | B | 5 | shm | d22/20a:9 d24/20a:7
+Q A particle in SHM has velocity 8 m/s at 1.5 m and 3 m/s at 2.5 m from the centre. Find the amplitude and period (also the maximum velocity and acceleration).
+E v^2 = ω^2(A^2 - x^2)
+E 64 = ω^2(A^2 - 2.25) and 9 = ω^2(A^2 - 6.25)
+S Subtract: 55 = 4ω^2, so ω = 3.708 rad/s
+S A^2 = 2.25 + 64/13.75 = 6.905, so A = 2.63 m
+S T = 2π/3.708 = 1.69 s
+S v_{max} = 2.628 × 3.708 = 9.74 m/s, a_{max} = 2.628 × 13.75 = 36.1 m/s^2
+= A = 2.63 m, T = 1.69 s
+
+#b-spr5 | B | 5 | spr | d22/20b:5
+Q A 5 kg body on a spring makes 2 oscillations per second. Find the stiffness of the spring.
+E ω = 2πf = 4π = 12.57 rad/s
+E k = mω^2 = 5 × 157.9
+= k = 789.6 N/m
+
+#b-crank | B | 5 | ic | n23/19:14
+Q In a slider-crank mechanism, crank OA = 10 cm and connecting rod AB = 25 cm. The crank turns at 1200 rpm. Find the angular velocity of the rod and the velocity of the piston when the crank is at 30° to the line of stroke.
+F geo([['l',0,0,3.46,2],['l',3.46,2,13.26,0],['p',[12.3,-0.9,14.6,-0.9,14.6,0.9,12.3,0.9],'body2',''],['dl',0,0,16,0],['k',0,0,'O','s'],['k',3.46,2,'A','n'],['k',13.26,0,'B','n'],['g',0,0,1.4,0,30,'30°'],['a',3.46,2,2.36,3.9,'v_A'],['g',13.26,0,3.6,168.5,180,'φ'],['w',11,-0.9,16,-0.9]])
+E Crank: ω = 2π × 1200/60 = 125.7 rad/s, v_A = ω × OA = 125.7 × 0.1 = 12.57 m/s (perpendicular to OA)
+E Sine rule for the rod angle: 10 sin 30° = 25 sin φ
+S sin φ = 0.2, φ = 11.54°
+E Components perpendicular to the line of stroke (piston B has none): v_A cos 30° = ω_{AB} × AB cos φ
+S ω_{AB} = 12.57 × 0.866/(0.25 × 0.9798) = 44.4 rad/s
+E Components along the line of stroke: v_B = v_A sin 30° + ω_{AB} × AB sin φ
+S v_B = 6.283 + 44.43 × 0.25 × 0.2 = 6.283 + 2.221
+= ω_{AB} = 44.4 rad/s, piston velocity = 8.5 m/s
+
+#b-spr632 | B | 5 | spr | n23/20a:6
+Q A 10 kg block is supported by springs of 6 kN/m and 3 kN/m in series, together in parallel with a 2 kN/m spring. Find the period of vibration.
+F geo([['w',-2.4,7,2.4,7],['sp',-1.2,7,-1.2,4.6],['k',-1.2,4.5,'','n'],['l',-1.2,4.6,-1.2,4.4],['sp',-1.2,4.4,-1.2,2],['sp',1.2,7,1.2,2],['p',[-1.8,0.4,1.8,0.4,1.8,2,-1.8,2],'body2','10 kg'],['t',-2.6,5.8,'6'],['t',-2.6,3.2,'3'],['t',2.5,4.6,'2']])
+E Series: k_1 = 6 × 3/(6 + 3) = 2 kN/m
+E Parallel: k = 2 + 2 = 4 kN/m = 4000 N/m
+E T = 2π√(m/k) = 2π√(10/4000)
+= T = 0.314 s
+
+#b-car65 | B | 5 | rkin | n23/20b:8
+Q A car moving at 65 kmph with wheels of 30 cm radius stops in 150 m. Find the angular velocity and the angular retardation of the wheels.
+E v = 65/3.6 = 18.06 m/s, ω = v/r = 18.06/0.3
+S ω = 60.2 rad/s
+E v^2 = 2as: a = 18.06^2/300
+S a = 1.087 m/s^2
+E α = a/r = 1.087/0.3
+= ω = 60.2 rad/s, α = 3.62 rad/s^2 (retardation)
+
+#b-pul800 | B | 5 | rotk | d23/20:14
+Q A pulley of mass 800 kg, radius of gyration 0.8 m and diameter 2 m is driven by a torque of 60 kN m to lift a load of 3 tonnes. Find the angular acceleration and the rope tension.
+F geo([['c',0,0,3,'800 kg'],['k',0,0,'','n'],['l',3,0,3,-4.4],['p',[2,-6.4,4,-6.4,4,-4.4,2,-4.4],'body2','3 t'],['a',5.2,-6,5.2,-4,'a'],['t',-1.4,-1.6,'60 kN m']])
+E I = mk^2 = 800 × 0.8^2 = 512 kg m^2, r = 1 m, a = 1 × α
+E Load: T - 3000 × 9.81 = 3000a
+E Pulley: 60000 - T × 1 = 512α
+S Add: 60000 - 29430 = 3512α
+S α = 8.70 rad/s^2, a = 8.70 m/s^2
+S T = 3000(9.81 + 8.704) = 55543 N
+= α = 8.70 rad/s^2, T = 55.5 kN
+
+#b-shmab | B | 5 | shm | a24/20:14
+Q A body in SHM starts from rest and moves a in the first second and b in the next second, in the same direction. Show that the amplitude is 2a²/(3a - b).
+F geo([['l',0,0,10,0],['k',0,0,'start','n'],['k',5,0,'O (mean)','n'],['k',1.6,0,'','n'],['k',4.4,0,'','n'],['d',0,-0.8,1.6,-0.8,'a'],['d',1.6,-0.8,4.4,-0.8,'b'],['d',0,-2,5,-2,'A']])
+D It starts from rest, so it starts at an extreme position. From there x = A cos ωt.
+E After 1 s: A - a = A cos ω, so cos ω = (A - a)/A
+E After 2 s: A - a - b = A cos 2ω = A(2cos^2ω - 1)
+S A - a - b = 2(A - a)^2/A - A
+S Multiply by A: A^2 - aA - bA = 2A^2 - 4aA + 2a^2 - A^2
+S -aA - bA = -4aA + 2a^2, so A(3a - b) = 2a^2
+= A = 2a^2/(3a - b)
+
+#b-stroke | B | 5 | shm | m24/19:14
+Q A piston moves in SHM with a stroke of 0.5 m, driven by a crank at 150 rpm. Find (i) its velocity and acceleration 0.15 m from the dead centre, (ii) the maximum velocity and acceleration, (iii) the maximum force if the piston is 10 kg.
+E Amplitude = half the stroke = 0.25 m. ω = 2π × 150/60 = 15.71 rad/s
+E (i) Distance from the mean position x = 0.25 - 0.15 = 0.1 m
+E v = ω√(A^2 - x^2) = 15.71√(0.0625 - 0.01)
+S v = 3.6 m/s
+E a = ω^2x = 246.7 × 0.1
+S a = 24.67 m/s^2
+E (ii) v_{max} = Aω = 0.25 × 15.71 = 3.93 m/s, a_{max} = Aω^2 = 0.25 × 246.7 = 61.7 m/s^2
+E (iii) F = ma_{max} = 10 × 61.69
+= (i) 3.6 m/s, 24.67 m/s^2 (ii) 3.93 m/s, 61.7 m/s^2 (iii) 616.9 N
+
+#b-grind | B | 5 | rkin | m24/20:14
+Q A grinding wheel reaches 1800 rpm from rest in 5 s. When the power is off it stops in 90 s. Find the revolutions in each stage and in total.
+F geo([['a',0,0,12,0,'t'],['a',0,0,0,4.8,'ω'],['l',0,0,2,3.6],['l',2,3.6,11,0],['dl',2,0,2,3.6],['t',1,-0.6,'5 s'],['t',6.4,-0.6,'90 s'],['t',3.9,4,'1800 rpm']])
+E 1800 rpm = 30 rev/s = 188.5 rad/s
+E Stage 1: α = 188.5/5 = 37.7 rad/s^2. Revolutions = ½ × 30 × 5
+S = 75 rev
+E Stage 2: retardation = 188.5/90 = 2.09 rad/s^2. Revolutions = ½ × 30 × 90
+S = 1350 rev
+= 75 + 1350 = 1425 revolutions
+
+#b-wagon | B | 5 | spr | n24/19:14
+Q An empty wagon weighs 24 kN. A load of 320 kN compresses its springs by 80 mm. Find the natural frequency (i) empty, (ii) loaded. (iii) Find the velocity of the empty wagon 40 mm from the mean position if the amplitude is 100 mm.
+F geo([['w',-4,0,4,0],['sp',-2.4,0,-2.4,2.4],['sp',2.4,0,2.4,2.4],['p',[-3.6,2.4,3.6,2.4,3.6,4.8,-3.6,4.8],'body2','wagon']])
+E k = 320/0.08 = 4000 kN/m = 4 × 10^6 N/m
+E (i) m = 24000/9.81 = 2446 kg, ω = √(k/m)
+S ω = 40.43 rad/s, f = 40.43/2π = 6.44 Hz
+E (ii) m = 344000/9.81 = 35066 kg
+S ω = 10.68 rad/s, f = 1.70 Hz
+E (iii) v = ω√(A^2 - x^2) = 40.43√(0.1^2 - 0.04^2)
+S v = 40.43 × 0.0917
+= (i) 6.44 Hz (ii) 1.70 Hz (iii) 3.71 m/s
+
+#b-comp800k | B | 5 | rotk | n24/20:14
+Q A composite pulley weighs 800 N and has radius of gyration 0.6 m. A 200 kg block hangs at 0.75 m radius on one side and a 400 kg block at 0.5 m radius on the other. Find the tensions and the angular acceleration.
+F geo([['c',0,0,3,''],['c',0,0,2,'800 N'],['l',-3,0,-3,-4.4],['l',2,0,2,-4.4],['p',[-3.9,-6,-2.1,-6,-2.1,-4.4,-3.9,-4.4],'body','200 kg'],['p',[0.9,-6.6,3.1,-6.6,3.1,-4.4,0.9,-4.4],'body2','400 kg'],['t',-3.9,-2,'T_1'],['t',2.8,-2,'T_2']])
+D Turning effect: 200 kg gives 1962 × 0.75 = 1471.5 N m, 400 kg gives 3924 × 0.5 = 1962 N m. So the 400 kg block goes down.
+E I = mk^2 = (800/9.81) × 0.36 = 29.36 kg m^2
+E 400 kg: 3924 - T_2 = 400 × 0.5α = 200α
+E 200 kg: T_1 - 1962 = 200 × 0.75α = 150α
+E Pulley: 0.5T_2 - 0.75T_1 = 29.36α
+S 1962 - 100α - 1471.5 - 112.5α = 29.36α
+S α = 490.5/241.9 = 2.03 rad/s^2
+S T_1 = 1962 + 150 × 2.028 = 2266 N and T_2 = 3924 - 200 × 2.028 = 3518 N
+= α = 2.03 rad/s^2, T_1 = 2266 N, T_2 = 3518 N
+
+#b-comp800n | B | 5 | rotk | m25/19:14
+Q A composite pulley weighs 800 N and has radius of gyration 0.6 m. A 2000 N block hangs at 0.75 m radius on one side and a 4000 N block at 0.5 m radius on the other. Find the tensions and the angular acceleration.
+F geo([['c',0,0,3,''],['c',0,0,2,'800 N'],['l',-3,0,-3,-4.4],['l',2,0,2,-4.4],['p',[-4,-6,-2,-6,-2,-4.4,-4,-4.4],'body','2000 N'],['p',[0.8,-6.6,3.2,-6.6,3.2,-4.4,0.8,-4.4],'body2','4000 N'],['t',-3.9,-2,'T_1'],['t',2.8,-2,'T_2']])
+D Turning effect: 2000 × 0.75 = 1500 N m, 4000 × 0.5 = 2000 N m. So the 4000 N block goes down.
+E I = mk^2 = (800/9.81) × 0.36 = 29.36 kg m^2
+E 4000 N: 4000 - T_2 = (4000/9.81) × 0.5α = 203.9α
+E 2000 N: T_1 - 2000 = (2000/9.81) × 0.75α = 152.9α
+E Pulley: 0.5T_2 - 0.75T_1 = 29.36α
+S 2000 - 101.9α - 1500 - 114.7α = 29.36α
+S α = 500/246 = 2.03 rad/s^2
+S T_1 = 2000 + 152.9 × 2.033 = 2311 N and T_2 = 4000 - 203.9 × 2.033 = 3586 N
+= α = 2.03 rad/s^2, T_1 = 2311 N, T_2 = 3586 N
+
+#b-shm45 | B | 5 | shm | m25/20:14
+Q A particle in SHM has amplitude 4.5 m and period 3.5 s. Find the time it takes to move between two points 3.5 m and 1.5 m from the centre, on the same side.
+F geo([['l',-5,0,5,0],['k',0,0,'O','n'],['k',4.5,0,'end','n'],['k',3.5,0,'Q','s'],['k',1.5,0,'P','n'],['d',0,-1.2,1.5,-1.2,'1.5'],['d',0,-2.2,3.5,-2.2,'3.5'],['d',0,-3.2,4.5,-3.2,'4.5 m']])
+E ω = 2π/3.5 = 1.795 rad/s
+E From the mean position x = A sin ωt
+E To 3.5 m: sin ωt_1 = 3.5/4.5 = 0.778, ωt_1 = 0.891 rad
+S t_1 = 0.496 s
+E To 1.5 m: sin ωt_2 = 1.5/4.5 = 0.333, ωt_2 = 0.340 rad
+S t_2 = 0.189 s
+S Time = t_1 - t_2 = 0.496 - 0.189
+= t = 0.307 s
+
+#b-rpm3060 | B | 5 | rkin | d24/19a:6
+Q A flywheel speeds up uniformly from 30 rpm to 60 rpm in 10 s. Find its angular acceleration and the number of revolutions.
+E ω_0 = 3.142 rad/s, ω = 6.283 rad/s
+E α = (6.283 - 3.142)/10
+S α = 0.314 rad/s^2
+E Revolutions = average speed × time = 45 rpm × (10/60) min
+= α = 0.314 rad/s^2, 7.5 revolutions
+
+#b-wt3 | B | 5 | rkin | d24/19b:8
+Q The angular velocity of a disc is ω = 3t² - 2t + 2 rad/s and θ = 4 rad at t = 1 s. Find θ, ω and α at t = 3 s.
+E θ = ∫ω dt = t^3 - t^2 + 2t + C
+S At t = 1: 1 - 1 + 2 + C = 4, so C = 2
+E At t = 3: θ = 27 - 9 + 6 + 2
+S θ = 26 rad
+E ω = 3 × 9 - 6 + 2
+S ω = 23 rad/s
+E α = dω/dt = 6t - 2 = 18 - 2
+= θ = 26 rad, ω = 23 rad/s, α = 16 rad/s^2
+
+#b-rot2500 | B | 5 | rotk | d24/20b:7
+Q A rotor weighing 2500 N has radius of gyration 250 mm and a shaft of radius 125 mm. A 450 N weight hangs from a rope on the shaft. Find the acceleration of the falling weight.
+F geo([['c',0,0,3.4,'2500 N'],['c',0,0,1.5,''],['l',1.5,0,1.5,-5],['p',[0.6,-6.6,2.4,-6.6,2.4,-5,0.6,-5],'body2','450 N'],['a',4,-4.6,4,-6.4,'a']])
+E I = mk^2 = (2500/9.81) × 0.25^2 = 15.93 kg m^2
+E Weight: 450 - T = (450/9.81)a = 45.87a
+E Rotor: T × 0.125 = 15.93 × a/0.125, so T = 1019.4a
+S Add: 450 = 1065.2a
+= a = 0.422 m/s^2 (T = 430.6 N)
+
+#b-disc100 | B | 5 | rotk | d25/19a:9
+Q A disc of weight 100 N and radius 0.25 m is turned by a moment of 6 N m and by a 50 N force on a cord round its rim, both clockwise. Find its angular velocity 2 s after starting from rest.
+F geo([['c',0,0,3,'100 N'],['k',0,0,'','n'],['a',3,0,3,-4,'50 N'],['ar',0,0,1.9,150,30],['t',-1.2,-1.6,'6 N m']])
+E I = ½mr^2 = ½(100/9.81) × 0.25^2 = 0.3186 kg m^2
+E Total moment M = 6 + 50 × 0.25 = 18.5 N m
+E M = Iα: α = 18.5/0.3186
+S α = 58.07 rad/s^2
+E ω = αt = 58.07 × 2
+= ω = 116.1 rad/s
+
+#b-shmderive | B | 5 | shmd | d25/19b:5
+Q Define simple harmonic motion and derive its equation of motion.
+F geo([['c',0,0,3,''],['dl',-3.8,0,3.8,0],['l',0,0,2.3,1.93],['dl',2.3,1.93,2.3,0],['k',2.3,1.93,'P','e'],['k',2.3,0,'N','s'],['k',0,0,'O','s'],['g',0,0,0.9,0,40,'ωt'],['t',1,1.4,'A']])
+S **SHM:** to-and-fro motion where the acceleration is proportional to the distance from the mean position and always points towards it.
+S **Derive:** a point P moves on a circle of radius A at constant ω. Its shadow N on the diameter moves in SHM.
+E Displacement: x = A cos ωt
+E Velocity: v = dx/dt = -Aω sin ωt, so v = ω√(A^2 - x^2) in size
+E Acceleration: a = dv/dt = -Aω^2 cos ωt = -ω^2x
+S So d^2x/dt^2 + ω^2x = 0. This is the equation of SHM.
+= T = 2π/ω, v_{max} = Aω (at the mean), a_{max} = Aω^2 (at the extremes)
+
+#b-tor1500 | B | 5 | rotk | m26/19b:5
+Q A disc of weight 1500 N and diameter 750 mm speeds up from rest to 300 rpm in 20 s. Find the torque.
+E I = ½mr^2 = ½(1500/9.81) × 0.375^2 = 10.75 kg m^2
+E ω = 2π × 300/60 = 31.42 rad/s, α = 31.42/20 = 1.571 rad/s^2
+E M = Iα = 10.75 × 1.571
+= M = 16.9 N m
+
+#b-shm1 | B | 5 | shm | m26/20a:8
+Q A particle in SHM has amplitude 1 m and period 2 s. Find its velocity and acceleration 0.4 s after passing (i) the mean position, (ii) an extreme position.
+E ω = 2π/2 = π rad/s, ωt = 0.4π = 72°
+D (i) From the mean position: x = A sin ωt.
+E v = Aω cos ωt = π cos 72° = 0.971 m/s
+E a = Aω^2 sin ωt = π^2 sin 72° = 9.39 m/s^2
+D (ii) From an extreme position: x = A cos ωt.
+E v = Aω sin ωt = π sin 72° = 2.99 m/s
+E a = Aω^2 cos ωt = π^2 cos 72° = 3.05 m/s^2
+= (i) 0.971 m/s, 9.39 m/s^2 (ii) 2.99 m/s, 3.05 m/s^2 (acceleration is towards the mean position)
+
+#b-spr64 | B | 5 | spr | m26/20b:6
+Q A 50 kg block is held between two springs, 6 kN/m above and 4 kN/m below. It is pulled down 50 mm and released. Find the frequency, maximum velocity and maximum acceleration.
+F geo([['w',-2,8,2,8],['sp',0,8,0,5.2],['p',[-1.4,3.4,1.4,3.4,1.4,5.2,-1.4,5.2],'body2','50 kg'],['sp',0,3.4,0,0.6],['w',-2,0.6,2,0.6],['t',1.6,6.6,'6 kN/m'],['t',1.6,2,'4 kN/m']])
+D When the block moves down, the top spring pulls and the bottom spring pushes, both upwards. So they act in parallel.
+E k = 6 + 4 = 10 kN/m = 10000 N/m
+E ω = √(k/m) = √(10000/50)
+S ω = 14.14 rad/s
+S f = 14.14/2π = 2.25 Hz
+E v_{max} = Aω = 0.05 × 14.14, a_{max} = Aω^2 = 0.05 × 200
+= f = 2.25 Hz, v_{max} = 0.707 m/s, a_{max} = 10 m/s^2
+
+#b-conv | B | 5 | rotk | mod/19:14
+Q A cylindrical disc, 50 cm diameter and 10 kg, touches a horizontal conveyor belt running at 5 m/s. Find its angular velocity. The belt then speeds up to 8 m/s in 10 s. Find the angular acceleration, and the moment on the disc in both cases.
+F geo([['w',-5,0,5,0],['c',0,2.5,2.5,'10 kg'],['k',0,2.5,'','n'],['a',-4.6,0.5,-2.2,0.5,'belt']])
+E (i) ω = v/r = 5/0.25
+S ω = 20 rad/s
+E At 8 m/s: ω = 8/0.25 = 32 rad/s
+E (ii) α = (32 - 20)/10
+S α = 1.2 rad/s^2
+E I = ½mr^2 = ½ × 10 × 0.25^2 = 0.3125 kg m^2
+S (iii) At constant speed α = 0, so M = 0
+E When speeding up: M = Iα = 0.3125 × 1.2
+= ω = 20 rad/s, α = 1.2 rad/s^2, moment = 0 at constant speed and 0.375 N m while speeding up
+
+#b-wh20 | B | 5 | rkin | mod/20:14
+Q A wheel turning at 20 rpm speeds up uniformly for 70 s, making 50 revolutions. Find its angular velocity at the end and the time to reach 100 rpm.
+E ω_0 = 2.094 rad/s, θ = 50 × 2π = 314.2 rad
+E θ = ω_0t + ½αt^2: 314.2 = 146.6 + 2450α
+S α = 0.0684 rad/s^2
+E ω = 2.094 + 0.0684 × 70
+S ω = 6.88 rad/s (65.7 rpm)
+E 100 rpm = 10.47 rad/s: t = (10.47 - 2.094)/0.0684
+= ω = 6.88 rad/s, time to 100 rpm = 122.5 s

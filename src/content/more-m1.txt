@@ -1,0 +1,982 @@
+#a-trans
+T Write it in this order: statement, sketch with points A and B, three lines of explanation, one line of limitation. The word "rigid" and the words "external effect" must be in your answer. Teachers look for them.
+L **What it means in simple words.** Think of pushing a stalled car from behind, or pulling it from the front with a rope on the same line. The car moves in the same way. So for the motion of the whole body, the exact point on the line does not matter. Only the line of action matters.
+L **Statement.** The condition of rest or motion of a rigid body does not change if the point of application of a force is moved to any other point on the same line of action, with the size and direction kept the same.
+L **Proof, step by step.** (1) A force F acts at point A of a rigid body. (2) Choose another point B on the line of action of F. (3) At B add two forces, each equal to F, along the same line but in opposite directions. These two balance each other, so by the principle of superposition the body feels no change. (4) Now look at the force F at A and the opposite force F at B. They are equal, opposite and on the same line, so they cancel. (5) Only the force F at B in the original direction is left. So the force has moved from A to B with no change in effect.
+L **Where we use it.** When three forces act on a ladder or a beam, we slide them along their lines till they meet at one point. We also use it to put the resultant at any easy point on its line.
+L **Limitations.** (a) It is true only for rigid bodies. (b) It is true only for external effects such as rest, motion and support reactions. It is not true for internal effects such as stress. Two forces pulling the ends of a bar stretch it. If each force is slid to the opposite end, the same bar is compressed. The outside equilibrium is the same, but the inside is not.
+
+#a-super
+T Two statements need two small sketches. One extra line saying "transmissibility is proved using superposition" makes the answer complete.
+L **Superposition in simple words.** If many forces act together, you can study them one by one and add the effects. Also, a set of forces that already balance can be added or removed freely, because their total effect is zero.
+L **Example of superposition.** A book is on a table with two equal and opposite pushes on its two sides. Take both pushes away together. Nothing changes for the book. In a beam with two loads, the reaction at a support is the reaction due to the first load plus the reaction due to the second load.
+L **Transmissibility in simple words.** A force can slide along its own line. A rope tied to a box gives the same motion whether you hold it near the box or far from it.
+L **How one gives the other.** Take F acting at A. Add a balanced pair F and F at B on the same line (allowed by superposition). The force at A and the opposite one at B cancel (also allowed by superposition). What remains is F at B. That is transmissibility.
+L **Limits.** Superposition needs a rigid body, or a body where the effect grows in proportion to the force. Transmissibility works only for rigid bodies and only for external effects.
+
+#a-varig
+T Draw the sketch first and name the point O, the forces and the angles. The proof is only one idea: the x-part of the resultant is the sum of the x-parts. KTU's 2019 valuation gave 2 marks for the statement and 1 mark for the figure.
+L **Meaning in simple words.** A moment is the turning effect of a force. Varignon says you may find the turning effect of the total force directly, or add up the turning effects of its parts. Both give the same number.
+L **Statement.** The algebraic sum of the moments of a system of coplanar forces about any point in their plane is equal to the moment of their resultant about the same point.
+L **Setting up the proof.** Let two forces P and Q act at A, and let R be their resultant. Take any moment centre O. Join OA and take it as the y-axis. The x-axis is perpendicular to OA. P, Q and R make angles θ_1, θ_2 and θ with the x-axis.
+L **Moment of one force.** The perpendicular distance from O to the line of P is OA cos θ_1. So the moment of P is P × OA cos θ_1. But P cos θ_1 is the x-part of P, called P_x. So the moment of P = OA × P_x. In the same way, the moment of Q = OA × Q_x and the moment of R = OA × R_x.
+L **Adding.** The sum of the moments of P and Q = OA (P_x + Q_x). From resolution of forces, R_x = P_x + Q_x. So the sum = OA × R_x, which is the moment of R. The theorem is proved. If there are more forces, combine them two at a time and the same result holds.
+L **Why it is useful.** For a slanting force it is hard to find the perpendicular distance. So split the force into a horizontal part and a vertical part, find two easy moments and add them. We use this in beams, ladders and square or hexagon questions.
+L **Small example.** A 100 N force at 30° to the horizontal acts at the end of a 2 m horizontal bar. Only the vertical part, 100 sin 30° = 50 N, turns the bar. Moment = 50 × 2 = 100 N m. The horizontal part passes through the other end, so its moment there is zero.
+
+#a-fbd
+T Draw two pictures side by side: the real body on the left and the FBD on the right. The picture is the main part of this answer.
+L **Meaning in simple words.** Imagine cutting the body out of the picture with scissors. Everything that was touching it is gone. In place of each thing you removed, draw the force it was giving. That sketch is the free body diagram.
+L **How to draw one.** (1) Choose the body. (2) Draw only its outline, without floor, wall, string or support. (3) Draw the weight downwards through the centre of gravity. (4) At each place where something was removed, draw its force. (5) Write names, angles and distances.
+L **Which force for which contact.** A smooth surface gives one reaction perpendicular to the surface. A rough surface gives a normal reaction and friction along the surface. A string or cable gives a pull along itself, always away from the body. A roller gives one reaction perpendicular to its base. A hinge gives two parts, horizontal and vertical. A fixed end gives two parts and a moment.
+L **Why it is important.** All equilibrium equations are written from the FBD. If one force is missing, every answer after it is wrong. It also shows how many unknowns there are, so you know if two or three equations are enough.
+L **What not to draw.** Do not show internal forces, forces that the body gives to others, or the supports themselves. Do not show both the full force and its two parts in the same diagram, because then it is counted twice.
+
+#a-fbdladder
+N Ladder 30 kg, man 72 kg, load at the top 100 kg. P is 10 m high, Q is 5 m from the wall. Both surfaces are smooth. **To find:** the free body diagram.
+D Draw only the ladder as a line from Q (floor) to P (wall). Do not draw the wall and the floor.
+Y A free body diagram shows one body alone. The wall and the floor are replaced by the forces they give.
+D At P draw R_P, horizontal, pointing away from the wall.
+Y A smooth surface can only push at right angles to itself. The wall is vertical, so its push is horizontal.
+D At Q draw R_Q vertically upwards, and H horizontally towards the wall.
+Y The smooth floor gives only a vertical push. The small step stops the foot, so it gives the horizontal push H. Without H nothing would balance R_P.
+D Draw the loads downwards: 100 kgf at P, 72 kgf at a height of 8 m, which is 4 m from Q horizontally, and 30 kgf at the middle, which is 2.5 m from Q.
+Y The ladder rises 10 m in 5 m, so at 8 m height the man is 8 × 5/10 = 4 m from Q. A uniform ladder has its weight at the middle.
+S In newtons: 100 kgf = 981 N, 72 kgf = 706.3 N and 30 kgf = 294.3 N.
+T For every contact ask two questions. Is it smooth or rough? Which way is the surface? A smooth contact gives one arrow at right angles to the surface. Mark all the distances also, because they carry marks.
+
+#a-fbdsphere
+T The three arrows must meet at the centre of the ball. If your lines do not meet, the drawing is wrong.
+L **Definition.** A free body diagram is a sketch of a body alone, cut free from all supports, with every external force acting on it shown by an arrow.
+L **What touches the ball.** The Earth pulls it, the string holds it and the wall stops it. So there are exactly three forces.
+L **Weight W.** It acts vertically down through the centre.
+L **Tension T.** A string can only pull. So the arrow starts at the ball and goes along the string towards the wall hook. For a ball at rest on a smooth wall the line of the string passes through the centre.
+L **Reaction R.** The wall is smooth, so it pushes at right angles to itself. The arrow is horizontal, away from the wall, and passes through the centre.
+L **What you can do next.** If the string makes an angle θ with the wall, then T cos θ = W and T sin θ = R. So T = W/cos θ and R = W tan θ. Writing these two lines under the diagram shows that you know why the FBD is drawn.
+
+#a-fbdtwo
+T Draw the line joining the two centres first. The force between the spheres is always on this line. Give the same name to it in both diagrams, but opposite arrows.
+L **Why two diagrams.** Each sphere is a separate body. The push between them is internal if you take both together, so it appears only when you draw them one by one.
+L **Upper sphere.** Three forces act: its weight W_2 down, the wall reaction R_C at right angles to the wall and pointing inwards, and the push R_D from the lower sphere. R_D acts along the line of centres and points up towards the centre of the upper sphere.
+L **Lower sphere.** Four forces act: its weight W_1 down, R_D from the upper sphere now pointing down along the line of centres, the wall reaction R_A pointing inwards, and the floor reaction R_B upwards.
+L **Why the reactions pass through the centres.** The surfaces are smooth. The reaction is at right angles to the surface at the contact point. For a sphere this line is the radius, so it goes through the centre.
+L **Check.** The two wall reactions must be equal, because they are the only outside horizontal forces: R_A = R_C. The floor carries both weights: R_B = W_1 + W_2.
+
+#a-fbdwedge
+T Say one sentence before you draw: "The wedge moves in, so the block moves up." Then every friction arrow is just opposite to the sliding at that surface.
+L **How the bodies move.** The push P moves the wedge under the block. The block cannot go sideways because of the wall, so it slides up along the wall.
+L **Block, five forces.** (1) Weight 1500 N down. (2) Wall normal N_1, horizontal, away from the wall. (3) Wall friction µN_1 downwards, because the block slides up. (4) Wedge normal N_2, at 10° to the vertical, pushing the block up and towards the wall. (5) Friction µN_2 along the sloping face, towards the wall side, because the wedge tries to drag the block along with it.
+L **Wedge, five forces.** (1) The push P. (2) N_2, the same size as before but reversed. (3) µN_2 along the slope, also reversed. (4) Floor normal N_3 upwards. (5) Floor friction µN_3 against the motion of the wedge, so opposite to P.
+L **Why N_2 is at 10° to the vertical.** The face of the wedge is at 10° to the horizontal. A normal is at right angles to its face, so it is at 10° to the vertical.
+L **Weight of the wedge.** It is not given, so it is neglected. Write this as one line in your answer.
+
+#a-lami
+T Draw three arrows going out from one point and mark α, β, γ opposite to P, Q, R. Each force goes with the angle that it does not touch.
+L **Meaning in simple words.** When three pulls at a point balance, the biggest pull is the one whose opposite angle has the biggest sine. So if you know one force and the angles, you can find the other two in one line.
+L **Statement.** If three coplanar forces acting at a point are in equilibrium, each force is proportional to the sine of the angle between the other two forces.
+L **Proof.** (1) Let P, Q and R act at O and be in equilibrium. (2) Because they balance, they can be drawn head to tail as the three sides of a closed triangle. (3) The angle between Q and R at O is α. When the two arrows are drawn head to tail, the inside angle between these sides is 180° - α. In the same way the other two inside angles are 180° - β and 180° - γ. (4) Sine rule: P/sin(180° - α) = Q/sin(180° - β) = R/sin(180° - γ). (5) Since sin(180° - x) = sin x, we get P/sin α = Q/sin β = R/sin γ.
+L **When you can use it.** Exactly three forces. All in one plane. All through one point. The body is at rest. All arrows must point away from the point, or all towards it.
+L **If there are four or more forces,** do not use Lami. Use ΣF_x = 0 and ΣF_y = 0.
+L **Small example.** A 100 N lamp hangs from two strings, each at 45° to the ceiling. The angle between the strings is 90° and each string makes 135° with the load. So T = 100 × sin 135°/sin 90° = 70.7 N in each string.
+
+#a-signal
+N Load 500 N down at P. PQ is at 65° to the horizontal (right side), PR is at 40° to the horizontal (left side). **To find:** T_{PQ} and T_{PR}.
+D FBD of P: draw T_{PQ} up along PQ, T_{PR} up along PR, and 500 N down.
+Y Three forces meet at one point and balance. This is exactly the case for Lami's theorem.
+E Angle between the two strings = 180 - 65 - 40 = 75°. Angle between T_{PR} and the load = 90 + 40 = 130°. Angle between T_{PQ} and the load = 90 + 65 = 155°.
+Y The load points straight down, which is 90° below the horizontal. So add 90° to the angle of each string. Check: 75 + 130 + 155 = 360°.
+E T_{PQ}/sin 130° = T_{PR}/sin 155° = 500/sin 75°
+Y Each force goes with the angle between the other two. T_{PQ} goes with 130°, the angle between T_{PR} and the load.
+S T_{PQ} = 500 × 0.766/0.966 = 396.5 N
+S T_{PR} = 500 × 0.4226/0.966 = 218.8 N
+T Always check that the three angles add up to 360° before using Lami. The steeper string always carries more load. Here PQ is steeper, so T_{PQ} must be the bigger one.
+
+#a-equil
+T Write both answers, the equations and the closed polygon. Add one line on why the moment equation is not needed. That line shows you know the reason.
+L **Meaning in simple words.** Equilibrium means nothing is left over. The body has no reason to move, because all pushes and pulls cancel.
+L **Why two equations are enough.** The resultant of the forces is R = √((ΣF_x)^2 + (ΣF_y)^2). A sum of two squares can be zero only if both are zero. So R = 0 means ΣF_x = 0 and also ΣF_y = 0.
+L **Why no moment equation.** All the lines of action pass through one point. About that point every force has zero distance, so zero moment. The body can never start turning.
+L **Graphical condition.** Draw the forces one after another, head to tail, to scale. If the last arrow ends at the starting point, the polygon is closed and there is no gap for a resultant.
+L **How many unknowns.** Two equations can give two unknowns. So at one joint you can find two tensions, or one force and one angle.
+L **Another form.** You can also use one force equation and one moment equation, or two moment equations about two points that are not in line with the meeting point.
+
+#a-23force
+T Draw both sketches. For two forces: equal, opposite, collinear. For three forces: concurrent, or all parallel. The word "parallel" is the part most students forget.
+L **Two-force body.** Let two forces F_1 and F_2 act at two points of a body. For ΣF = 0 they must be equal and opposite. If their lines are different, they make a couple and the body turns. So they must also lie on one line, the line joining the two points.
+L **Examples.** A cable, a hanging lamp, and a straight bar pinned at both ends with no load in between. In such a bar the force is always along the bar.
+L **Three-force body.** Let P, Q and R keep a body at rest and let P and Q meet at O. Take moments about O. P and Q give zero. For equilibrium R must also give zero moment, so the line of R must pass through O. Hence the three forces are concurrent.
+L **If the three forces are parallel,** they never meet, but the body can still be in equilibrium. A beam with one load and two supports is an example.
+L **Use.** In a ladder on a smooth wall, or a rod with one hinge, first find where two known lines meet. The third reaction must pass through the same point. This gives its direction without any calculation.
+
+#a-systems
+T Make a tree diagram: forces, then coplanar and non-coplanar, then the types under each. Give one real example for each type. That is a full 3-mark answer.
+L **System of forces.** When two or more forces act on a body together, they are called a force system.
+L **Coplanar collinear.** All forces are on the same line. Example: tug of war.
+L **Coplanar concurrent.** All forces are in one plane and meet at one point, but have different directions. Example: a lamp hanging from two strings. Equations: ΣF_x = 0, ΣF_y = 0.
+L **Coplanar parallel.** All lines are parallel. If they act in the same direction they are like parallel forces, and if not they are unlike parallel forces. Example: weights on a beam. Equations: ΣF_y = 0, ΣM = 0.
+L **Coplanar general.** The forces are in one plane, but they do not all meet and are not all parallel. Example: a ladder against a wall. Equations: ΣF_x = 0, ΣF_y = 0, ΣM = 0.
+L **Non-coplanar.** The forces are in different planes. Concurrent: the legs of a tripod with a load on top. Parallel: loads on a table top with four legs. General: the forces on a moving car.
+
+#a-plaw
+T The proof stands on one construction: drop a perpendicular from C to the line of P. After that it is only Pythagoras. Learn to draw that one figure fast.
+L **Meaning in simple words.** Two people pull a box with two ropes in different directions. The box moves somewhere in between. The diagonal of the parallelogram tells the direction and the size of the single pull that would do the same work.
+L **Statement.** If two forces acting at a point are represented in size and direction by the two adjacent sides of a parallelogram, then the diagonal passing through that point represents their resultant in size and direction.
+L **Construction.** OA = P and OB = Q with angle θ between them. Complete the parallelogram OACB and join OC. OC = R. From C drop a perpendicular CD to OA produced. AC is parallel and equal to OB, so AC = Q and it makes angle θ with OD. So AD = Q cos θ and CD = Q sin θ.
+L **Size.** In the right triangle ODC: OC^2 = OD^2 + CD^2 = (P + Q cos θ)^2 + (Q sin θ)^2 = P^2 + 2PQ cos θ + Q^2 (cos²θ + sin²θ). Since cos²θ + sin²θ = 1, we get R^2 = P^2 + Q^2 + 2PQ cos θ.
+L **Direction.** If R makes angle α with P, then tan α = CD/OD = Q sin θ/(P + Q cos θ).
+L **Special cases worth remembering.** θ = 0°: R = P + Q, the greatest value. θ = 180°: R = P - Q, the least value. θ = 90°: R = √(P^2 + Q^2). When P = Q: R = 2P cos(θ/2), and it bisects the angle. When P = Q and θ = 120°: R = P.
+
+#a-1512
+N P = 15 N, Q = 12 N, angle between them θ = 60°. **To find:** the size and direction of R.
+E R = √(P^2 + Q^2 + 2PQ cos θ)
+Y Two forces and the angle between them are given. The parallelogram law is made for exactly this case.
+S R = √(225 + 144 + 2 × 15 × 12 × 0.5) = √(225 + 144 + 180) = √549 = 23.43 N
+E tan α = Q sin θ/(P + Q cos θ), where α is measured from P (the 15 N force).
+Y A force needs a direction too. The word "resultant" always means size and direction.
+S tan α = 12 sin 60°/(15 + 12 cos 60°) = 10.39/21 = 0.495, so α = 26.3°
+T Quick check: R must be less than 15 + 12 = 27 N and more than 15 - 12 = 3 N. For an acute angle R is also bigger than each force. 23.43 N passes both checks.
+
+#a-129
+N P = 12 N, Q = 9 N, θ = 30°. **To find:** the size and direction of R.
+E R = √(P^2 + Q^2 + 2PQ cos θ)
+Y Two forces at a known angle: use the parallelogram law.
+S R = √(144 + 81 + 2 × 12 × 9 × cos 30°) = √(225 + 187.1) = √412.1 = 20.3 N
+E tan α = Q sin θ/(P + Q cos θ)
+Y This gives the angle from the 12 N force, because we took it as P.
+S tan α = 9 sin 30°/(12 + 9 cos 30°) = 4.5/19.79 = 0.227, so α = 12.8°
+T Say from which force you measured the angle. "12.8°" alone is not a full direction. "12.8° to the 12 N force" is.
+
+#a-405
+N Greatest resultant = 40 kN, least resultant = 5 kN. **To find:** the two forces P and Q.
+D The resultant is greatest when both forces act in the same direction (θ = 0°), and least when they act opposite to each other (θ = 180°).
+Y In R^2 = P^2 + Q^2 + 2PQ cos θ, cos θ can go only from +1 to -1. These two ends give (P + Q)^2 and (P - Q)^2.
+E P + Q = 40 and P - Q = 5
+S Add the two equations: 2P = 45, so P = 22.5 kN
+S Put it back: Q = 40 - 22.5 = 17.5 kN
+T Greatest means add, least means subtract. After that it is only two small equations. Check: 22.5 - 17.5 = 5.
+
+#a-600875
+N P = 600 N, Q = 875 N, R = 1350 N. **To find:** the angle θ between P and Q.
+E R^2 = P^2 + Q^2 + 2PQ cos θ
+Y All three sizes are known and only the angle is missing. So use the same parallelogram law and solve it for cos θ.
+S 1350^2 = 600^2 + 875^2 + 2 × 600 × 875 cos θ
+S 1822500 = 360000 + 765625 + 1050000 cos θ
+S cos θ = 696875/1050000 = 0.6637
+S θ = cos^{-1}(0.6637) = 48.4°
+T A positive cos θ means an acute angle, and a negative one means more than 90°. Here R is close to P + Q = 1475 N, so a small angle is expected.
+
+#a-120
+N The angle between the forces is 120°. The bigger force is 40 N. The resultant is at 90° to the smaller force Q. **To find:** Q.
+D Take the x-axis along the smaller force Q. The resultant is then along the y-axis.
+Y If R is perpendicular to Q, then R has no part along Q. So the x-parts of the two forces must add up to zero. That gives one easy equation.
+E ΣF_x = Q + 40 cos 120° = 0
+S cos 120° = -0.5, so Q - 20 = 0
+S Q = 40 × 0.5 = 20 N
+S Extra: the resultant is R = 40 sin 120° = 34.6 N.
+T When you read "the resultant is perpendicular to a force", take the axis along that force and put the sum of the parts equal to zero. You do not need the big formula.
+
+#a-root
+N R = √10 N when θ = 90°, and R = √13 N when θ = 60°. **To find:** P and Q.
+E R^2 = P^2 + Q^2 + 2PQ cos θ
+Y The same two forces are used at two angles. Writing the law twice gives two equations for two unknowns.
+S At 90°, cos 90° = 0, so P^2 + Q^2 = 10
+S At 60°, cos 60° = 0.5, so P^2 + Q^2 + PQ = 13
+S Subtract: PQ = 3
+E (P + Q)^2 = P^2 + Q^2 + 2PQ and (P - Q)^2 = P^2 + Q^2 - 2PQ
+Y We know the sum of the squares and the product. These two identities give P + Q and P - Q without a quadratic equation.
+S (P + Q)^2 = 10 + 6 = 16, so P + Q = 4. (P - Q)^2 = 10 - 6 = 4, so P - Q = 2.
+S Add: 2P = 6, so P = 3 N. Then Q = 1 N.
+T Square the resultants first. The roots go away and the equations become simple whole numbers.
+
+#a-ball10
+N W = 10 N. The string is at 20° to the wall. The wall is smooth and vertical. **To find:** tension T and wall reaction R.
+D FBD of the ball: 10 N down, T up along the string, R horizontal and away from the wall. All three pass through the centre.
+Y The wall is smooth, so it pushes only at right angles to itself. The string can only pull.
+E ΣF_y = 0: T cos 20° = 10. ΣF_x = 0: R = T sin 20°.
+Y The angle is measured from the wall, which is vertical. So the vertical part of T has the cos and the horizontal part has the sin.
+S T = 10/0.9397 = 10.64 N
+S R = 10.64 × 0.342 = 3.64 N
+T Check from where the angle is measured. The part next to the angle takes cos and the part opposite takes sin. T must be bigger than W, because it also has to pull the ball to the wall.
+
+#a-tri345
+N AB = 40 mm horizontal, BC = 30 mm vertical, so CA = 50 mm. Forces: 40 N along AB, 50 N along BC, 30 N along CA. **To find:** the resultant.
+D Directions: AB is to the right, BC is up, CA is down and to the left. For CA, cos θ = 40/50 = 0.8 and sin θ = 30/50 = 0.6.
+Y The letters give the direction of the arrow. "Along CA" means from C to A.
+E ΣF_x = 40 - 30 × 0.8 = 16 N and ΣF_y = 50 - 30 × 0.6 = 32 N
+Y The 30 N force is slanting, so split it into two parts. Both parts are negative because it points left and down.
+S R = √(16^2 + 32^2) = √1280 = 35.8 N
+S tan θ = 32/16 = 2, so θ = 63.4° above AB
+E Position: R × d = sum of the moments about A
+Y These forces do not meet at one point, so we also need the place where R acts. The forces along AB and CA pass through A, so only the 50 N force has a moment.
+S d = 50 × 40/35.8 = 2000/35.8 = 55.9 mm from A
+T For forces along the sides of a figure, give three things: size, direction and position. Take moments about a corner where two forces pass, and only one is left.
+
+#a-gymnast
+N A gymnast hangs at rest from a bar. The bar is held by two ropes. **To find:** the free body diagram of the gymnast and the bar together.
+D Take the gymnast and the bar as one body. Cut the two ropes.
+Y The question asks for both together. Only things that cross the boundary of the chosen body are shown.
+D Draw T_1 up at the left end, T_2 up at the right end, and the total weight W_g + W_b down.
+Y A rope can only pull, so both arrows go up along the ropes.
+S The force between the hands and the bar is internal. It comes in an equal and opposite pair, so it is not drawn.
+S Equilibrium: ΣF_y = 0 gives T_1 + T_2 = W_g + W_b. If the gymnast is at the middle, T_1 = T_2.
+= The FBD has only three forces: T_1 up, T_2 up and the total weight W_g + W_b down.
+T First draw a dotted line around the chosen body. Every rope or support that the dotted line cuts gives one force. Anything fully inside is not drawn.
+
+#b-rope9
+N Rope length = 9 m, AB = 8 m (same level), AC = 3 m, DB = 2 m, load at C = 300 N. CD is horizontal. **To find:** the load W at D.
+D Length of CD = 9 - 3 - 2 = 4 m. Since CD is horizontal, C and D are at the same depth y below AB. Let C be x to the right of A, and D be z to the left of B.
+Y We need the slopes of AC and DB. They are not given, so we first find them from the lengths. This is the main trick of the question.
+E x + 4 + z = 8, so x + z = 4
+E In triangle AC: x^2 + y^2 = 3^2. In triangle DB: z^2 + y^2 = 2^2.
+Y Both triangles have the same height y. If we subtract, y goes away.
+S Subtract: x^2 - z^2 = 9 - 4 = 5. So (x - z)(x + z) = 5, and x - z = 5/4 = 1.25.
+S x = (4 + 1.25)/2 = 2.625 m, z = 4 - 2.625 = 1.375 m
+S y = √(9 - 2.625^2) = √2.109 = 1.452 m
+E Joint C: let T be the tension in CD. The rope AC has slope y in x, so T/300 = x/y.
+Y At C there are only three forces: T_{AC}, T and 300 N. The horizontal part of T_{AC} is equal to T, and the vertical part is equal to 300. Their ratio is the slope of AC.
+S T = 300 × 2.625/1.452 = 542.2 N
+E Joint D: in the same way, T/W = z/y
+Y The tension in CD is the same at both ends, so T carries the answer from C to D.
+S W = T × y/z = 542.2 × 1.452/1.375 = 572.7 N
+T Do the geometry first, and forces after that. When a string part is horizontal, its tension is the link between the two joints. Check: W is a little more than 300 N because DB is steeper than AC. That makes sense.
+
+#b-hex135
+N Forces 1, 3, 5, 7, 9 and 11 N from the centre of a regular hexagon to its corners, clockwise from the top left corner. **To find:** the size and direction of the resultant.
+D Draw the hexagon with the centre as origin. Take the x-axis along the 5 N force. The corners are 60° apart, so the angles from +x are: 1 N at 120°, 3 N at 60°, 5 N at 0°, 7 N at 300°, 9 N at 240°, 11 N at 180°.
+Y A regular hexagon has six equal angles at its centre: 360/6 = 60°. Going clockwise makes the angle smaller by 60° each time.
+E ΣF_x = 1 cos 120° + 3 cos 60° + 5 + 7 cos 300° + 9 cos 240° + 11 cos 180°
+Y More than three forces meet at one point. So Lami cannot be used. Split every force into x and y parts and add.
+S ΣF_x = -0.5 + 1.5 + 5 + 3.5 - 4.5 - 11 = -6 N
+E ΣF_y = 1 sin 120° + 3 sin 60° + 7 sin 300° + 9 sin 240°
+Y The 5 N and 11 N forces are horizontal, so they have no y-part.
+S ΣF_y = (1 + 3 - 7 - 9) × 0.866 = -12 × 0.866 = -10.39 N
+E R = √((ΣF_x)^2 + (ΣF_y)^2) and tan θ = ΣF_y/ΣF_x
+S R = √(6^2 + 10.39^2) = √144 = 12 N
+S tan θ = 10.39/6 = 1.732, so θ = 60°
+S Both sums are negative, so R is in the third quadrant, down and to the left. This is the line of the 9 N force.
+Y tan θ alone cannot tell the quadrant. The signs of ΣF_x and ΣF_y tell it.
+T Make a small table with four columns: force, angle, x-part, y-part. It is fast, it shows your method, and you get step marks even if one number is wrong.
+
+#b-wheel60
+N Diameter = 60 cm, so r = 30 cm. W = 1000 N, block height = 15 cm. **To find:** the least force P through the centre C, and the reaction R_A of the corner A.
+D FBD of the wheel when it is just about to turn: weight 1000 N down at C, force P at C, and reaction R_A from the corner A towards C.
+Y At the moment of lifting, the wheel loses contact with the floor. So the floor reaction is zero and it is not drawn.
+D Height of C above A = 30 - 15 = 15 cm, and CA = 30 cm (a radius). So cos θ = 15/30 = 0.5 and θ = 60°, where θ is the angle between CA and the vertical.
+Y We need the direction of CA for the moment of the weight. The right triangle with the radius gives it.
+E Take moments about A: P × d = 1000 × 30 sin 60°
+Y R_A passes through A, so it drops out. The only unknown left is P. The distance of the weight from A is 30 sin 60° = 25.98 cm.
+D For P to be least, d must be greatest. The greatest distance from A to a line through C is CA itself, 30 cm. It happens when P is perpendicular to CA.
+Y Moment = force × distance. The needed moment is fixed, so a longer distance needs a smaller force.
+S P = 1000 × 25.98/30 = 866 N
+D Direction: CA is at 60° to the vertical, so P (perpendicular to it) is at 60° above the horizontal.
+E Reaction: resolve along CA. P is perpendicular to CA, so it has no part here. R_A = 1000 cos 60°
+S R_A = 1000 × 0.5 = 500 N
+S Check: √(866^2 + 500^2) = 1000 N, equal to the weight. Correct.
+T Write "floor reaction = 0" and "least force is perpendicular to the line joining the centre and the corner" in words. These two sentences carry marks. For a horizontal pull, the distance is only 15 cm and the force becomes 1732 N.
+
+#b-cable550
+N Loads: 550 N at B, 600 N at D. AB is horizontal. BC is at 30° to the vertical, BD at 60° to the vertical, DE at 45° to the vertical. **To find:** the tensions in AB, BC, BD and DE.
+D Look for a joint with only two unknowns. B has three unknown cables (AB, BC, BD). D has only two (BD, DE). So start at D.
+Y At one joint we have two equations, ΣF_x = 0 and ΣF_y = 0. So we can find only two unknowns at a time.
+D Angles with the horizontal: BD = 90 - 60 = 30°, DE = 90 - 45 = 45°.
+D FBD of D: T_{BD} up-left at 30°, T_{DE} up-right at 45°, 600 N down.
+E ΣF_x = 0 at D: T_{DE} cos 45° = T_{BD} cos 30°
+E ΣF_y = 0 at D: T_{DE} sin 45° + T_{BD} sin 30° = 600
+Y sin 45° = cos 45°. So the first equation can be put directly into the second.
+S T_{BD} (0.866 + 0.5) = 600, so T_{BD} = 600/1.366 = 439.2 N
+S T_{DE} = 439.2 × 0.866/0.7071 = 537.9 N
+D FBD of B: T_{AB} to the left, T_{BC} up-right at 60° to the horizontal, T_{BD} down-right at 30°, 550 N down.
+Y A cable pulls both its ends. At D the cable BD pulled up. At B the same cable pulls down.
+E ΣF_y = 0 at B: T_{BC} cos 30° = 550 + T_{BD} sin 30°
+S T_{BC} = (550 + 219.6)/0.866 = 769.6/0.866 = 888.7 N
+E ΣF_x = 0 at B: T_{AB} = T_{BC} sin 30° + T_{BD} cos 30°
+S T_{AB} = 444.3 + 380.4 = 824.7 N
+T Start where only two unknowns meet. Then carry the answer to the next joint. Change all angles to "with the horizontal" before you begin, and you will not mix sin and cos. KTU gave step marks for each tension, so show all four separately.
+
+#b-fourP
+N Forces at O: 2 kN at 45° above +x, 5 kN at 20° below -x, 2 kN down, and P at angle φ above -x. Resultant = 5 kN along +x. **To find:** P and φ.
+D Let P_x and P_y be the parts of P, both taken as positive along +x and +y.
+Y We do not know the size or the direction of P. Two parts are easier to find than one size and one angle.
+E ΣF_x = R_x = 5: 2 cos 45° - 5 cos 20° + P_x = 5
+Y The resultant is given, so the sums are not zero. ΣF_x must be equal to the x-part of the resultant, which is 5 kN.
+S 1.414 - 4.698 + P_x = 5, so P_x = 5 - 1.414 + 4.698 = 8.284 kN
+E ΣF_y = R_y = 0: 2 sin 45° - 5 sin 20° - 2 + P_y = 0
+Y The resultant is along the x-axis, so it has no y-part.
+S 1.414 - 1.710 - 2 + P_y = 0, so P_y = 2 + 1.710 - 1.414 = 2.296 kN
+E P = √(P_x^2 + P_y^2) and tan θ = P_y/P_x
+S P = √(8.284^2 + 2.296^2) = √73.9 = 8.6 kN
+S tan θ = 2.296/8.284 = 0.277, so θ = 15.5° above +x
+S Both parts are positive, so P points up and to the right.
+T Read the question once more: is it "equilibrium" or "resultant = something"? For equilibrium the sums are zero. For a given resultant the sums are equal to its parts. This is the only difference.
+
+#b-ditch360
+N Width = 360 mm. A: 30 N, r = 80 mm (bottom left). B: 80 N, r = 120 mm (right wall). C: 40 N, r = 100 mm (top left). All smooth. **To find:** the reaction between A and the vertical wall.
+D Every contact is smooth. So the reaction at a wall is horizontal, at the floor it is vertical, and between two cylinders it is along the line of centres.
+Y A smooth surface cannot give friction. Only the push at right angles to the surface is left, and for a cylinder this passes through the centre.
+D Geometry of A and B: horizontal gap of the centres = 360 - 80 - 120 = 160 mm, distance of the centres = 80 + 120 = 200 mm. So cos α = 160/200 = 0.8 and sin α = 0.6.
+Y A touches the left wall and B touches the right wall. So take each radius away from the full width to get the gap between centres.
+D Geometry of B and C: horizontal gap = 360 - 120 - 100 = 140 mm, distance = 120 + 100 = 220 mm. So cos β = 140/220 = 0.636 and sin β = 0.771.
+D Order of solving: C first, then B, then A.
+Y C is on the top and has only two unknowns: the left wall and the push from B. A lower cylinder also carries the ones above it.
+E Cylinder C, ΣF_y = 0: R_{BC} sin β = 40
+S R_{BC} = 40/0.771 = 51.85 N
+E Cylinder B, ΣF_y = 0: R_{AB} sin α = 80 + R_{BC} sin β
+Y The wall force on B is horizontal, so it is not in the vertical equation. The vertical part of the push from C is just the weight of C, 40 N.
+S R_{AB} = (80 + 40)/0.6 = 200 N
+E Cylinder A, ΣF_x = 0: R_{wall} = R_{AB} cos α
+Y B pushes A down and to the left. The left wall must stop the horizontal part.
+S R_{wall} = 200 × 0.8 = 160 N
+T Draw three separate FBDs and write the triangle of centres next to them. In the KTU pattern this sketch part has 4 marks. The vertical part of each contact force is the total weight above it. So R_{AB} sin α = 80 + 40 can be written at once.
+
+#b-ditch18
+N Width = 18 cm. A: 150 N, r = 4 cm (bottom left). B: 400 N, r = 6 cm (right wall). C: 200 N, r = 5 cm (top left). All smooth. **To find:** the reaction between A and the vertical wall.
+D Reactions: walls give horizontal forces, the floor gives a vertical force, and two cylinders push each other along the line of centres.
+Y All surfaces are smooth, so each force is at right angles to the surface and goes through the centre.
+D A and B: horizontal gap = 18 - 4 - 6 = 8 cm, distance = 4 + 6 = 10 cm. So cos α = 0.8 and sin α = 0.6.
+D B and C: horizontal gap = 18 - 6 - 5 = 7 cm, distance = 6 + 5 = 11 cm. So cos β = 7/11 = 0.636 and sin β = 0.771.
+Y The angle is not given in the question. The width and the radii are given so that you can find it.
+E Cylinder C, ΣF_y = 0: R_{BC} sin β = 200
+Y Start from the top cylinder because it has only two unknown forces.
+S R_{BC} = 200/0.771 = 259.3 N
+E Cylinder B, ΣF_y = 0: R_{AB} sin α = 400 + R_{BC} sin β = 400 + 200
+Y R_{BC} sin β is exactly 200 N, from the line before. So use 200 and not the rounded value.
+S R_{AB} = 600/0.6 = 1000 N
+E Cylinder A, ΣF_x = 0: R_{wall} = R_{AB} cos α
+S R_{wall} = 1000 × 0.8 = 800 N
+S Extra check: floor reaction at A = 150 + 400 + 200 = 750 N. All the weight goes to the floor under A.
+T This figure has come more than once with new numbers. Remember the path: triangle of centres, top cylinder, middle cylinder, bottom cylinder. Draw all three FBDs even though only one force is asked.
+
+#b-roll75
+N Two smooth rollers of 75 N each. Incline 45°, vertical wall at the lower end. **To find:** R_A (wall), R_B (plane, lower roller), R_C (plane, upper roller).
+D FBD of the upper roller: 75 N down, R_C at right angles to the plane, and Q from the lower roller up along the slope.
+Y Both rollers have the same size. So the line joining their centres is parallel to the plane, and the push Q is along the slope.
+D Take the x-axis along the plane and the y-axis at right angles to it.
+Y R_C and Q are then on the axes. Only the weight has to be split.
+E Upper roller, at right angles to the plane: R_C = 75 cos 45°
+S R_C = 53.03 N
+E Upper roller, along the plane: Q = 75 sin 45°
+S Q = 53.03 N
+D FBD of the lower roller: 75 N down, Q down the slope, R_B at right angles to the plane, R_A horizontal from the wall.
+Y The upper roller pushes the lower one down the slope with the same force Q. This is action and reaction.
+E Lower roller, along the plane: R_A cos 45° = 75 sin 45° + Q
+Y R_B is at right angles to the plane, so it is not in this equation. R_A is the only unknown. That is why we write this one first.
+S R_A = (53.03 + 53.03)/0.7071 = 150 N
+E Lower roller, at right angles to the plane: R_B = 75 cos 45° + R_A sin 45°
+Y The horizontal push of the wall also presses the roller into the plane.
+S R_B = 53.03 + 106.07 = 159.1 N
+T For rollers on a slope, always tilt the axes along the slope. Do the upper roller first. Check: R_A sin of the slope adds to R_B, it never reduces it. So R_B must be bigger than R_C.
+
+#b-roll50
+N Two smooth rollers of 50 N each. Incline 30°, vertical wall. **To find:** R_A (wall), R_B (plane, lower roller), R_C (plane, upper roller).
+D FBD of the upper roller: 50 N down, R_C at right angles to the plane, Q up along the slope from the lower roller.
+Y The rollers are equal, so the line of centres is parallel to the slope. Smooth contact means Q acts along this line.
+D Take the x-axis along the plane and the y-axis at right angles to it.
+E Upper roller, at right angles to the plane: R_C = 50 cos 30°
+Y The part of the weight that presses on a plane is W cos θ, and the part that slides down is W sin θ.
+S R_C = 50 × 0.866 = 43.3 N
+E Upper roller, along the plane: Q = 50 sin 30°
+S Q = 25 N
+D FBD of the lower roller: 50 N down, Q = 25 N down the slope, R_A horizontal away from the wall, R_B at right angles to the plane.
+E Lower roller, along the plane: R_A cos 30° = 50 sin 30° + Q
+Y Along the plane R_B has no part, so R_A comes out directly.
+S R_A = (25 + 25)/0.866 = 57.74 N
+E Lower roller, at right angles to the plane: R_B = 50 cos 30° + R_A sin 30°
+S R_B = 43.3 + 57.74 × 0.5 = 43.3 + 28.87 = 72.17 N
+S Check with the whole system, vertical: R_B cos 30° + R_C cos 30° = (72.17 + 43.3) × 0.866 = 100 N, which is the total weight. Correct.
+T End with the check of the whole system. It takes one line and shows that your answer is right.
+
+#b-roll100
+N Two smooth rollers of 100 N each. The plane is at 30° with the vertical. **To find:** R_A (wall), R_B and R_C (plane).
+D Slope of the plane with the horizontal = 90 - 30 = 60°.
+Y The formulas W cos θ and W sin θ need the angle with the horizontal. The question gives it with the vertical, so change it first.
+D FBD of the upper roller: 100 N down, R_C at right angles to the plane, Q up along the slope from the lower roller.
+E Upper roller, at right angles to the plane: R_C = 100 cos 60°
+S R_C = 50 N
+E Upper roller, along the plane: Q = 100 sin 60°
+S Q = 86.6 N
+D FBD of the lower roller: 100 N down, Q down the slope, R_A horizontal from the wall, R_B at right angles to the plane.
+E Lower roller, along the plane: R_A cos 60° = 100 sin 60° + Q
+Y R_B drops out when we resolve along the plane. So only R_A is unknown.
+S R_A = (86.6 + 86.6)/0.5 = 173.2/0.5 = 346.4 N
+E Lower roller, at right angles to the plane: R_B = 100 cos 60° + R_A sin 60°
+S R_B = 50 + 346.4 × 0.866 = 50 + 300 = 350 N
+T Underline the words "with the vertical" or "with the horizontal" in the question. One wrong reading here changes every number. A steep plane gives a big wall reaction and a small plane reaction on the upper roller.
+
+#b-roll400
+N Two identical smooth rollers of 400 N each. Incline 30°. The end wall is at right angles to the incline. **To find:** R_A (plane, upper roller), R_B (plane, lower roller), R_C (wall).
+D The wall is at right angles to the plane. So its reaction R_C acts along the slope.
+Y A smooth wall pushes at right angles to itself. The wall is at right angles to the slope, so its push is parallel to the slope.
+D Take the x-axis along the slope and the y-axis at right angles to it. FBD of the upper roller: 400 N down, R_A along y, Q up the slope.
+E Upper roller, y: R_A = 400 cos 30°
+S R_A = 346.4 N
+E Upper roller, x: Q = 400 sin 30°
+S Q = 200 N
+D FBD of the lower roller: 400 N down, Q down the slope, R_B along y, R_C up the slope.
+E Lower roller, x: R_C = 400 sin 30° + Q
+Y The wall must stop the sliding part of both rollers. So it is the sum of two equal parts.
+S R_C = 200 + 200 = 400 N
+E Lower roller, y: R_B = 400 cos 30°
+Y Q and R_C are both along the slope. They have no part in the y direction.
+S R_B = 346.4 N
+T Read how the wall stands. A vertical wall gives a horizontal push, which also changes R_B. A wall at right angles to the plane gives a push along the plane, and then R_A = R_B. This version is the easier one.
+
+#b-sq6
+N Square of side 6 m, A top left, B top right, C bottom right, D bottom left. Forces in kN: AB 1.5, BC 3, CD 12, DA 7.5, AC 7.5√2, DB 3√2. **To find:** the resultant force and the moment about D.
+D Directions: AB right, BC down, CD left, DA up, AC down-right at 45°, DB up-right at 45°.
+Y The first letter is where the arrow starts. So read each pair of letters in order and draw the arrow.
+E Diagonal forces: 7.5√2 cos 45° = 7.5, so AC gives 7.5 right and 7.5 down. 3√2 cos 45° = 3, so DB gives 3 right and 3 up.
+Y The √2 in the question is there so that the parts become whole numbers.
+E ΣF_x = 1.5 - 12 + 7.5 + 3
+S ΣF_x = 0
+E ΣF_y = -3 + 7.5 - 7.5 + 3
+S ΣF_y = 0
+S So the resultant force R = 0. But the body may still turn, so find the moment.
+Y Zero force means no pushing. It does not mean no turning. Equal and opposite forces on different lines make a couple.
+E Moments about D: the forces along CD, DA and DB pass through D, so they give zero. The others are AB: 1.5 × 6, BC: 3 × 6, AC: 7.5 × 6 (its right part acts at A, 6 m above D).
+Y For AC use Varignon at point A. The down part, 7.5, acts along the line DA and passes through D. Only the right part has a distance, 6 m.
+S All three turn clockwise: 9 + 18 + 45 = 72 kN m
+T If both ΣF_x and ΣF_y are zero, never stop there. Write "R = 0, so the system is a couple" and give its moment and sense. The moment of a couple is the same about every point, so the answer 72 kN m is true for A, B or C also.
+
+#b-roller300
+N r = 300 mm, W = 1000 N, block height = 150 mm. The pull is horizontal. **To find:** the pull P (i) at the centre, (ii) at the top of the roller.
+D FBD of the roller when it is about to climb: weight 1000 N at the centre, pull P, and the reaction at the corner A.
+Y When the roller starts to climb, it leaves the floor. So the floor reaction is zero.
+E Horizontal distance of the centre from A: x = √(r^2 - (r - h)^2) = √(300^2 - 150^2)
+Y This is the distance of the weight from A. The radius CA is the longest side of the right triangle and the height of C above A, 300 - 150 = 150 mm, is one side.
+S x = √67500 = 259.8 mm
+E Moments about A: P × (height of P above A) = 1000 × 259.8
+Y We choose A because the unknown corner reaction passes through it. So it has no moment, and P is the only unknown.
+E (i) At the centre, the height above A = 300 - 150 = 150 mm
+S P = 1000 × 259.8/150 = 1732 N
+E (ii) At the top, the height above A = 600 - 150 = 450 mm
+S P = 1000 × 259.8/450 = 577.4 N
+S Compare: 1732/577.4 = 3. Pulling at the top needs only one third of the force.
+Y The distance is three times longer, 450 against 150, so the force is three times smaller.
+T Always take moments about the corner of the block. Two lines give the answer. Write "floor reaction is zero at the point of climbing", because this sentence shows you understand the condition.
+
+#b-hang5
+N Mass at B = 5 kg, mass at C = m. AB: 4 down in 3 across. BC rises at 30°. CD is at 70° to the horizontal. **To find:** m.
+D Slope 4 in 3 gives a 3-4-5 triangle. So for AB, cos = 3/5 and sin = 4/5.
+D FBD of B: T_{AB} up-left, T_{BC} up-right at 30°, weight 5 × 9.81 = 49.05 N down.
+Y Start at B because the load there is known. At C the load and the tension CD are both unknown.
+E At B, ΣF_x = 0: T_{AB} × 3/5 = T_{BC} cos 30°
+S T_{AB} = 0.866/0.6 T_{BC} = 1.443 T_{BC}
+E At B, ΣF_y = 0: T_{AB} × 4/5 + T_{BC} sin 30° = 49.05
+Y Both cords go up from B, so both help to hold the 5 kg mass.
+S 1.155 T_{BC} + 0.5 T_{BC} = 49.05, so T_{BC} = 49.05/1.655 = 29.64 N
+D FBD of C: T_{CD} up-right at 70°, T_{BC} down-left at 30°, weight mg down.
+Y BC rises from B to C. So at C this cord pulls back down towards B.
+E At C, ΣF_x = 0: T_{CD} cos 70° = T_{BC} cos 30°
+S T_{CD} = 29.64 × 0.866/0.342 = 25.67/0.342 = 75.06 N
+E At C, ΣF_y = 0: T_{CD} sin 70° = T_{BC} sin 30° + mg
+S mg = 70.53 - 14.82 = 55.71 N
+S m = 55.71/9.81 = 5.68 kg
+T A cord pulls away from each joint. So the same cord BC goes up at B and down at C. Mark this on both FBDs before you write any equation. Do not forget to change the answer back to kg.
+
+#b-hexorder
+N Forces 10, 12, 15, 12, 16 and 10 kN along the sides of a regular hexagon of side 2 m, taken in order. **To find:** the resultant and its direction.
+D Take the first side along the x-axis. Taken in order, each side turns by 60°. So the directions are 0°, 60°, 120°, 180°, 240° and 300°.
+Y The outside angle of a regular hexagon is 360/6 = 60°. "Taken in order" means all arrows go round in the same sense.
+E ΣF_x = 10 + 12 cos 60° + 15 cos 120° + 12 cos 180° + 16 cos 240° + 10 cos 300°
+S ΣF_x = 10 + 6 - 7.5 - 12 - 8 + 5 = -6.5 kN
+E ΣF_y = 12 sin 60° + 15 sin 120° + 16 sin 240° + 10 sin 300°
+Y The first and fourth sides are horizontal, so they have no y-part.
+S ΣF_y = (12 + 15 - 16 - 10) × 0.866 = 1 × 0.866 = 0.866 kN
+E R = √((ΣF_x)^2 + (ΣF_y)^2)
+S R = √(6.5^2 + 0.866^2) = √43 = 6.56 kN
+S tan θ = 0.866/6.5 = 0.133, so θ = 7.6°. ΣF_x is negative and ΣF_y is positive, so R points left and slightly up.
+E Position: R × d = sum of the moments about the centre. Each side is 2 × cos 30° = 1.732 m from the centre.
+Y The forces act along the sides, so they do not meet at one point. The place where R acts is also part of a complete answer.
+S Sum of moments = (10 + 12 + 15 + 12 + 16 + 10) × 1.732 = 75 × 1.732 = 129.9 kN m
+S d = 129.9/6.56 = 19.8 m from the centre
+T Write the six angles 0, 60, 120, 180, 240, 300 under the six forces first. Then use cos and sin of the full angle in the calculator. It gives the signs by itself.
+
+#b-bolt1300
+N P = 650 N (vertical), Q = 850 N at angle θ to it, R = 1300 N. **To find:** θ and the direction of R.
+D Draw 650 N upwards, 850 N at θ from it, and R between them.
+E R^2 = P^2 + Q^2 + 2PQ cos θ
+Y Only two forces act and three sizes are known. The parallelogram law connects these with the angle.
+S 1300^2 = 650^2 + 850^2 + 2 × 650 × 850 cos θ
+S 1690000 = 422500 + 722500 + 1105000 cos θ
+S cos θ = 545000/1105000 = 0.4932, so θ = 60.45°
+E tan α = Q sin θ/(P + Q cos θ), where α is the angle of R from the 650 N force
+Y P is vertical, so α is directly the angle of the resultant from the vertical.
+S sin 60.45° = 0.8699. So tan α = 850 × 0.8699/(650 + 850 × 0.4932) = 739.5/1069.2 = 0.6916
+S α = 34.7° from the vertical, which is 90 - 34.7 = 55.3° from the horizontal
+T Do the direction part also. The question asks for it. In the direction formula the force you measure from comes alone in the bottom line, and the other force comes with sin and cos.
+
+#b-bolt4
+N Forces on a bolt: 150 kN up. 250 kN up-right, slope 3 up in 4 across. 280 kN right. 310 kN down-right at 35° below the horizontal. **To find:** the resultant.
+D Slope 3 in 4 gives a 3-4-5 triangle, so cos = 4/5 = 0.8 and sin = 3/5 = 0.6.
+Y No need to find the angle. The sides of the slope triangle give sin and cos directly and without rounding.
+E ΣF_x = 250 × 0.8 + 280 + 310 cos 35°
+Y Four forces meet at one point, so split each one into x and y parts. The 150 kN force is vertical and has no x-part.
+S ΣF_x = 200 + 280 + 253.9 = 733.9 kN
+E ΣF_y = 150 + 250 × 0.6 - 310 sin 35°
+Y The 310 kN force points below the horizontal, so its y-part is negative.
+S ΣF_y = 150 + 150 - 177.8 = 122.2 kN
+E R = √((ΣF_x)^2 + (ΣF_y)^2) and tan θ = ΣF_y/ΣF_x
+S R = √(733.9^2 + 122.2^2) = 744 kN
+S tan θ = 122.2/733.9 = 0.1665, so θ = 9.45°
+S Both sums are positive, so R points up and to the right.
+T When you see a small triangle marked 3-4-5 on a force, use 0.6 and 0.8. The side next to the horizontal goes with x.
+
+#b-two190
+N Channel width = 190 mm. Sphere 1: 75 N, r = 40 mm (bottom left). Sphere 2: 250 N, r = 60 mm (on top, right wall). **To find:** R_P (right wall), R_Q (between the spheres), R_R (left wall), R_S (floor).
+D Triangle of centres: horizontal gap = 190 - 40 - 60 = 90 mm, distance = 40 + 60 = 100 mm. So cos θ = 0.9 and θ = 25.84°, sin θ = 0.436.
+Y The contact force between two smooth spheres is along the line of centres. So we need the angle of this line first.
+D FBD of sphere 2: 250 N down, R_P to the left from the right wall, R_Q up and to the right from sphere 1.
+Y Take sphere 2 first. It has only two unknowns. Sphere 1 has three.
+E Sphere 2, ΣF_y = 0: R_Q sin θ = 250
+Y The wall force is horizontal. So only the vertical part of R_Q can carry the weight.
+S R_Q = 250/0.436 = 573.5 N
+E Sphere 2, ΣF_x = 0: R_P = R_Q cos θ
+S R_P = 573.5 × 0.9 = 516.2 N
+D FBD of sphere 1: 75 N down, R_Q now down and to the left, R_R to the right from the left wall, R_S up from the floor.
+E Sphere 1, ΣF_x = 0: R_R = R_Q cos θ
+S R_R = 516.2 N
+E Sphere 1, ΣF_y = 0: R_S = 75 + R_Q sin θ
+S R_S = 75 + 250 = 325 N
+S Check: the two wall reactions are equal, and the floor carries 75 + 250 = 325 N. Correct.
+T These two checks are always true for vertical walls and a flat floor: left wall = right wall, and floor = total weight. Use them to catch a mistake before you go to the next question.
+
+#b-sq5
+N Square of side 5 m. At A (bottom left): 50 N left. Middle of the top side: 100 N up. Top right corner: 50 N right. Bottom right corner: 75 N down-right at 45°. **To find:** the resultant and its position from A.
+E ΣF_x = -50 + 50 + 75 cos 45°
+Y Split the 75 N force. The two 50 N forces cancel in x, but they are on different lines, so they will still give a moment.
+S ΣF_x = 53.03 N
+E ΣF_y = 100 - 75 sin 45°
+S ΣF_y = 100 - 53.03 = 46.97 N
+E R = √((ΣF_x)^2 + (ΣF_y)^2)
+S R = √(53.03^2 + 46.97^2) = 70.84 N
+S tan θ = 46.97/53.03 = 0.886, so θ = 41.5° above the horizontal
+E Moments about A, anticlockwise positive: 100 × 2.5 - 50 × 5 - 53.03 × 5
+Y The forces do not meet at one point, so the position of R is needed. 100 N acts 2.5 m to the right of A and turns anticlockwise. The top 50 N is 5 m above A and turns clockwise. The down part of 75 N, 53.03 N, is 5 m to the right and turns clockwise. The force at A has no moment.
+S ΣM_A = 250 - 250 - 265.2 = -265.2 N m
+E Varignon's theorem: R × d = ΣM_A
+Y The resultant must turn the body about A by the same amount as all the forces together.
+S d = 265.2/70.84 = 3.74 m, on the side that gives a clockwise moment about A
+T For the position, take moments about the point named in the question. After finding d, say also on which side the force acts. The sign of ΣM_A tells you that.
+
+#b-sphere2r
+N Weight W, radius r. AC = 2r from the hook A to the centre C. The wall is smooth. **To find:** tension T and wall reaction R.
+D The centre C is at a distance r from the wall. In the right triangle made by the wall, the string line and this radius, sin θ = r/2r = 0.5, so θ = 30° with the wall.
+Y The angle is not given. The words "twice the radius" are the hint to find it.
+D FBD of the sphere: W down, T along CA, R horizontal away from the wall. All pass through C.
+E ΣF_y = 0: T cos 30° = W
+Y θ is measured from the vertical wall, so the vertical part of T takes the cos.
+S T = W/0.866 = 1.155W
+E ΣF_x = 0: R = T sin 30°
+S R = 1.155W × 0.5 = 0.577W
+S Check by the triangle of forces: √(W^2 + (0.577W)^2) = 1.155W. This is equal to T. Correct.
+T The answer is in terms of W, and that is fine. When the length is measured to the centre, use sin θ = r/L. Do not use tan θ.
+
+#b-pyr50
+N Lower cylinders A and B: 50 N each, r = 20 cm. String AB = 40 cm. Top cylinder: 100 N, r = 20 cm. The floor is smooth. **To find:** the string force T and the floor reactions at D and E.
+D Distance between any two centres = 20 + 20 = 40 cm, and the string is also 40 cm. So the centres make an equilateral triangle and each contact line is at 60° to the horizontal.
+Y The direction of the contact force is the line of centres. The triangle gives this angle.
+D FBD of the top cylinder: 100 N down, and two equal pushes N from the lower cylinders, each at 60° to the horizontal.
+Y The figure is the same on the left and right, so the two pushes are equal. This saves one equation.
+E Top cylinder, ΣF_y = 0: 2N sin 60° = 100
+S N = 100/1.732 = 57.74 N
+D FBD of a lower cylinder: 50 N down, N down and outwards at 60°, string tension T inwards, floor reaction R up.
+E Lower cylinder, ΣF_x = 0: T = N cos 60°
+Y The top cylinder tries to push the two lower ones apart. On a smooth floor only the string can stop this.
+S T = 57.74 × 0.5 = 28.87 N
+E Lower cylinder, ΣF_y = 0: R = 50 + N sin 60°
+S R = 50 + 50 = 100 N at D, and the same at E
+S Check: total weight = 50 + 50 + 100 = 200 N, and the floor gives 100 + 100 = 200 N. Correct.
+T By symmetry each floor reaction is half of the total weight. You can write it before starting, and use it as the check. Say the word "symmetry" in the answer.
+
+#b-pyr1000
+N Lower cylinders: 1000 N each, r = 15 cm. String between the centres = 40 cm. Top cylinder: 2000 N, r = 15 cm. **To find:** the tension T and all contact pressures.
+D Distance between the top centre and a lower centre = 15 + 15 = 30 cm. Half of the string = 20 cm. So cos θ = 20/30 = 0.667, θ = 48.19° and sin θ = 0.745.
+Y The string is 40 cm, which is more than 2 × 15 = 30 cm. So the lower cylinders do not touch each other, and the triangle is not equilateral. The angle must be calculated.
+D FBD of the top cylinder: 2000 N down, two equal pushes N at θ to the horizontal.
+E Top cylinder, ΣF_y = 0: 2N sin θ = 2000
+Y The arrangement is symmetric, so both pushes are equal and their horizontal parts cancel.
+S N = 1000/0.745 = 1341.6 N
+D FBD of a lower cylinder: 1000 N down, N down and outwards, T inwards, floor reaction R up.
+E Lower cylinder, ΣF_x = 0: T = N cos θ
+Y The floor is smooth, so only the string can stop the cylinder from moving out.
+S T = 1341.6 × 0.667 = 894.4 N
+E Lower cylinder, ΣF_y = 0: R = 1000 + N sin θ
+S R = 1000 + 1000 = 2000 N
+S Check: total weight = 1000 + 1000 + 2000 = 4000 N, floor = 2 × 2000 = 4000 N. Correct.
+T Compare the string length with the sum of the two radii first. If it is longer, there is a gap at the bottom and there is no contact force between the lower cylinders. Write this in one line.
+
+#b-stringE
+N T at the free end E = 1000 N over a smooth peg D. BC slopes down at 20° from B. Angle ABC = 150°, angle BCD = 120°. **To find:** T_{AB}, T_{BC}, T_{CD}, W_1 at B and W_2 at C.
+D Change every angle to the horizontal. BC = 20°. AB = 180 - 150 + 20 = 50°. CD = 180 - 120 - 20 = 40°.
+Y The equations need angles with the horizontal. The angles in the question are inside angles between two strings. Draw a horizontal line at B and at C to change them.
+E Smooth peg: T_{CD} = T_{DE} = 1000 N
+Y On a smooth peg there is no friction to reduce the pull. So the tension is the same on both sides.
+D Start at C, where one tension is known. FBD of C: T_{BC} up-left at 20°, T_{CD} up-right at 40°, W_2 down.
+E At C, ΣF_x = 0: T_{BC} cos 20° = 1000 cos 40°
+S T_{BC} = 766/0.9397 = 815.2 N
+E At C, ΣF_y = 0: W_2 = T_{BC} sin 20° + 1000 sin 40°
+S W_2 = 278.8 + 642.8 = 921.6 N
+D FBD of B: T_{AB} up-left at 50°, T_{BC} down-right at 20°, W_1 down.
+Y At B the string BC pulls down, because C is lower than B.
+E At B, ΣF_x = 0: T_{AB} cos 50° = T_{BC} cos 20° = 766
+Y The horizontal part of the tension is the same in every part of the string, because all the loads are vertical. Here it is 766 N everywhere.
+S T_{AB} = 766/0.6428 = 1191.8 N
+E At B, ΣF_y = 0: W_1 = T_{AB} sin 50° - T_{BC} sin 20°
+S W_1 = 912.9 - 278.8 = 634.1 N
+T With only vertical loads, the horizontal part of the tension never changes along the string. Find it once and use it for every part. It makes long string questions very short.
+
+#b-res200
+N 200 N up-right, slope 1 up in 2 across. 120 N up-left, slope 4 up in 3 across. 50 N at 60° below the negative x-axis. 100 N down-right at 40° from the vertical. **To find:** the resultant.
+D 200 N: longest side = √(1 + 4) = 2.236, so cos = 2/2.236 = 0.894 and sin = 0.447.
+D 120 N: 3-4-5 triangle, so cos = 0.6 and sin = 0.8.
+D 100 N: 40° from the vertical is 50° below the horizontal, so its x-part is 100 sin 40° and its y-part is 100 cos 40°.
+Y Three forces are given in three different ways: slope, angle with x, angle with the vertical. Change all of them to sin and cos with the horizontal first.
+E ΣF_x = 200 × 0.894 - 120 × 0.6 - 50 × 0.5 + 100 × 0.643
+Y Right is positive and left is negative.
+S ΣF_x = 178.9 - 72 - 25 + 64.3 = 146.2 N
+E ΣF_y = 200 × 0.447 + 120 × 0.8 - 50 × 0.866 - 100 × 0.766
+S ΣF_y = 89.4 + 96 - 43.3 - 76.6 = 65.5 N
+E R = √((ΣF_x)^2 + (ΣF_y)^2) and tan θ = ΣF_y/ΣF_x
+S R = √(146.2^2 + 65.5^2) = 160.2 N
+S tan θ = 65.5/146.2 = 0.448, so θ = 24.15°
+S Both sums are positive, so R is in the first quadrant.
+T Draw a sketch with the four arrows and write + or - next to each part before you use the calculator. Most lost marks in this type come from a wrong sign, not from a wrong formula.
+
+#b-two90
+N Two spheres, each 1000 N and r = 25 cm. Channel width = 90 cm. **To find:** R_A (left wall), R_B (floor), R_C (right wall).
+D Triangle of centres: horizontal gap = 90 - 25 - 25 = 40 cm, distance = 25 + 25 = 50 cm. So cos θ = 40/50 = 0.8 and sin θ = 0.6.
+Y The push between the spheres is along the line of centres, so its angle comes from this triangle.
+D FBD of the upper sphere: 1000 N down, R_C from the right wall (to the left), R_D from the lower sphere (up and to the right).
+Y Start with the upper sphere because it has only two unknowns.
+E Upper sphere, ΣF_y = 0: R_D sin θ = 1000
+S R_D = 1000/0.6 = 1666.7 N
+E Upper sphere, ΣF_x = 0: R_C = R_D cos θ
+S R_C = 1666.7 × 0.8 = 1333.3 N
+D FBD of the lower sphere: 1000 N down, R_D reversed (down and to the left), R_A from the left wall (to the right), R_B from the floor (up).
+Y Action and reaction: the lower sphere pushes the upper one up, so the upper one pushes the lower one down with the same force.
+E Lower sphere, ΣF_x = 0: R_A = R_D cos θ
+S R_A = 1333.3 N
+E Lower sphere, ΣF_y = 0: R_B = 1000 + R_D sin θ
+S R_B = 1000 + 1000 = 2000 N
+T A 3-4-5 triangle is hidden here: 30, 40, 50. KTU often picks numbers like this, so look for 0.6 and 0.8 before using the calculator. Final check: floor = total weight, left wall = right wall.
+
+#b-hexmom
+N Forces 15, 20, 25, 35 and 45 N from corner O of a regular hexagon to the other five corners. A is 5 m to the left of O. **To find:** the total moment about A.
+D From one corner the other corners are at 0°, 30°, 60°, 90° and 120° to the first side.
+Y The inside angle of a regular hexagon is 120°. The lines from one corner divide it into four equal parts of 30°.
+E By Varignon's theorem, moment about A = (sum of the vertical parts) × 5
+Y All forces act at O, and A is on the horizontal line through O. So every horizontal part passes through A and has no moment. Each vertical part is 5 m away.
+E ΣF_y = 15 sin 0° + 20 sin 30° + 25 sin 60° + 35 sin 90° + 45 sin 120°
+S ΣF_y = 0 + 10 + 21.65 + 35 + 38.97 = 105.6 N
+S Moment = 105.6 × 5 = 528.1 N m
+S The vertical parts act upwards at O, to the right of A. So the turning is anticlockwise.
+T Without Varignon you would need five perpendicular distances. With it, one sum and one multiplication are enough. Write the name of the theorem in your answer.
+
+#b-two100
+N Mass = 100 kg, so W = 100 × 9.81 = 981 N. The rope to P is at 30° to the horizontal (left), the rope to Q is at 45° (right). The pulleys are smooth. **To find:** the pulls P and Q.
+D A smooth pulley only changes the direction of the rope. So the tension at O is equal to the pull of the person.
+Y No friction means no loss of tension. This is why we can take the forces at O as P and Q.
+D FBD of O: P up-left at 30°, Q up-right at 45°, 981 N down.
+E Angles: between P and Q = 180 - 30 - 45 = 105°, between Q and the weight = 90 + 45 = 135°, between P and the weight = 90 + 30 = 120°.
+Y Three forces at one point, so Lami's theorem is the fastest way. The angles add up to 360°, so they are right.
+E Lami's theorem: P/sin 135° = Q/sin 120° = 981/sin 105°
+Y P goes with the angle between the other two, Q and the weight, which is 135°.
+S P = 981 × 0.7071/0.9659 = 718.1 N
+S Q = 981 × 0.866/0.9659 = 879.5 N
+S Check, horizontal: 718.1 cos 30° = 621.9 N and 879.5 cos 45° = 621.9 N. Equal. Correct.
+T kg is mass, not force. Multiply by 9.81 first. The steeper rope (45°) carries more load, so Q must be bigger than P.
+
+#b-gl17
+N Greatest resultant = 17 N, least resultant = 3 N. **To find:** the angle θ when R = √149 N.
+E Greatest: F_1 + F_2 = 17. Least: F_1 - F_2 = 3.
+Y Two forces give the greatest resultant when they act in the same direction and the least when they act in opposite directions.
+S Add: 2F_1 = 20, so F_1 = 10 N. Then F_2 = 17 - 10 = 7 N.
+E R^2 = F_1^2 + F_2^2 + 2F_1F_2 cos θ
+Y Now both forces and the resultant are known, so the parallelogram law gives the angle.
+S 149 = 100 + 49 + 2 × 10 × 7 cos θ
+S 149 = 149 + 140 cos θ, so cos θ = 0
+S θ = 90°
+T Two steps: first find the forces from the greatest and least values, then find the angle. If R^2 comes out exactly equal to F_1^2 + F_2^2, the angle is 90° and there is no need of a calculator.
+
+#b-hook
+N 60 N down-left at 20° to the vertical, 25 N down-right at 35° to the vertical. **To find:** the resultant.
+D Both angles are measured from the vertical. So the x-part takes sin and the y-part takes cos.
+Y The part next to the marked angle takes cos. Here the vertical line is next to the angle.
+E ΣF_x = 25 sin 35° - 60 sin 20°
+Y Right is positive. The 60 N force pulls to the left, so it is negative.
+S ΣF_x = 14.34 - 20.52 = -6.18 N
+E ΣF_y = -(25 cos 35° + 60 cos 20°)
+Y Both forces pull down, so both are negative.
+S ΣF_y = -(20.48 + 56.38) = -76.86 N
+E R = √((ΣF_x)^2 + (ΣF_y)^2)
+S R = √(6.18^2 + 76.86^2) = 77.1 N
+S Angle from the vertical: tan θ = 6.18/76.86 = 0.0804, so θ = 4.6°. It points down and slightly to the left.
+S Check with the parallelogram law: the angle between the forces is 55°, and √(60^2 + 25^2 + 2 × 60 × 25 cos 55°) = 77.1 N. Correct.
+T With only two forces you can use either method. Use one to solve and the other as a check.
+
+#b-light15
+N W = 15 N. BC is at 45° to the wall. AC is at 60° to the ceiling. **To find:** the tensions T_{AC} and T_{BC}.
+D Angles with the horizontal: AC = 60° (the ceiling is horizontal). BC = 90 - 45 = 45° (the wall is vertical).
+Y One angle is given from the ceiling and the other from the wall. Bring both to the horizontal.
+D FBD of C: T_{AC} up on one side at 60°, T_{BC} up on the other side at 45°, 15 N down.
+E Angles for Lami: between the strings = 180 - 60 - 45 = 75°, between T_{BC} and the load = 90 + 45 = 135°, between T_{AC} and the load = 90 + 60 = 150°.
+Y Three forces meet at C and balance, so Lami's theorem can be used. Check: 75 + 135 + 150 = 360°.
+E T_{AC}/sin 135° = T_{BC}/sin 150° = 15/sin 75°
+S T_{AC} = 15 × 0.7071/0.9659 = 10.98 N
+S T_{BC} = 15 × 0.5/0.9659 = 7.76 N
+S Check, vertical: 10.98 sin 60° + 7.76 sin 45° = 9.51 + 5.49 = 15 N. Correct.
+T Lami gives both tensions in two lines. For full marks draw the FBD, mark the three angles, write the theorem in letters, and only then put the numbers.
+
+#b-hexv
+N Forces 10, 15, 20, 25 and 30 N from one corner of a regular hexagon to the other five corners, in order. **To find:** the resultant.
+D Take the x-axis along the first side (10 N). The other corners are at 30°, 60°, 90° and 120° from it.
+Y The inside angle of a regular hexagon is 120°, and the three diagonals from a corner divide it into four parts of 30°.
+E ΣF_x = 10 + 15 cos 30° + 20 cos 60° + 25 cos 90° + 30 cos 120°
+Y Five forces act at one point, so resolve each one along x and y.
+S ΣF_x = 10 + 12.99 + 10 + 0 - 15 = 17.99 N
+E ΣF_y = 15 sin 30° + 20 sin 60° + 25 sin 90° + 30 sin 120°
+S ΣF_y = 7.5 + 17.32 + 25 + 25.98 = 75.8 N
+E R = √((ΣF_x)^2 + (ΣF_y)^2) and tan θ = ΣF_y/ΣF_x
+S R = √(17.99^2 + 75.8^2) = 77.9 N
+S tan θ = 75.8/17.99 = 4.21, so θ = 76.6° to the 10 N force
+T Remember this one line: from a corner of a hexagon the angles are 0, 30, 60, 90, 120. From the centre they are 0, 60, 120, 180, 240, 300. Read whether the question says corner or centre.
+
+#b-three180
+N Three cylinders, each 100 N and 80 mm diameter, so r = 40 mm. Channel width = 180 mm. B and C are on the floor at the walls, A is on top. **To find:** the force of A on B, B on the base, B on the wall.
+D Gap between the centres of B and C = 180 - 40 - 40 = 100 mm. AB = 40 + 40 = 80 mm. A is in the middle, so half of the gap = 50 mm.
+D cos θ = 50/80 = 0.625, so θ = 51.32° and sin θ = 0.781.
+Y B and C do not touch each other, because their centres are 100 mm apart and 2r is only 80 mm. A sits between them and pushes them out.
+D FBD of A: 100 N down and two equal pushes R at θ to the horizontal.
+E Cylinder A, ΣF_y = 0: 2R sin θ = 100
+Y The figure is symmetric, so B and C push A equally.
+S R = 50/0.781 = 64.05 N
+D FBD of B: 100 N down, R down and outwards, N_{base} up, N_{wall} inwards.
+E Cylinder B, ΣF_y = 0: N_{base} = 100 + R sin θ
+Y R sin θ is half of the weight of A. The other half goes to C.
+S N_{base} = 100 + 50 = 150 N
+E Cylinder B, ΣF_x = 0: N_{wall} = R cos θ
+S N_{wall} = 64.05 × 0.625 = 40.03 N
+S Check: total weight = 300 N, and the two base reactions = 150 + 150 = 300 N. Correct.
+T Find the gap between the two lower centres first. If it is bigger than 2r, they do not touch. Write this sentence, because the examiner wants to see that you checked it.
+
+#b-str1000
+N 1000 N at B and 1000 N at C. AB is at 30° to the vertical, BC at 120° to the upward vertical, CD at 60° to the vertical. **To find:** T_{AB}, T_{BC}, T_{CD}.
+D 120° from the upward vertical means 120 - 90 = 30° below the horizontal. So BC slopes down to the right at 30°.
+Y 90° from the vertical is the horizontal. The extra 30° goes below it.
+D FBD of B: T_{AB} up-left (30° to the vertical), T_{BC} down-right (30° below the horizontal), 1000 N down.
+E At B, ΣF_x = 0: T_{AB} sin 30° = T_{BC} cos 30°
+S T_{AB} = 0.866/0.5 T_{BC} = 1.732 T_{BC}
+E At B, ΣF_y = 0: T_{AB} cos 30° = 1000 + T_{BC} sin 30°
+Y BC pulls B downwards, so it adds to the load.
+S 1.732 × 0.866 T_{BC} = 1.5 T_{BC}. So 1.5 T_{BC} - 0.5 T_{BC} = 1000 and T_{BC} = 1000 N
+S T_{AB} = 1.732 × 1000 = 1732 N
+D FBD of C: T_{BC} up-left at 30° to the horizontal, T_{CD} up-right at 60° to the vertical, 1000 N down.
+E At C, ΣF_x = 0: T_{CD} sin 60° = T_{BC} cos 30°
+Y sin 60° = cos 30°, so the two tensions are equal.
+S T_{CD} = 1000 N
+S Check at C, vertical: 1000 cos 60° + 1000 sin 30° = 500 + 500 = 1000 N. This is the load at C. Correct.
+T Use the last unused equation as a check. Here the vertical equation at C was not needed, so it proves that the whole answer is right.
+
+#b-p2p3p
+N Forces P, 2P, 3P, 4P along AB, BC, CD, DA of a square of side a, in order. **To find:** the size, direction and position of the resultant.
+D A bottom left, B bottom right, C top right, D top left. So P is right, 2P up, 3P left, 4P down.
+E ΣF_x = P - 3P = -2P
+E ΣF_y = 2P - 4P = -2P
+Y Opposite sides are parallel, so subtract them in pairs.
+S R = √((2P)^2 + (2P)^2) = √(8P^2) = 2√2 P = 2.83P
+S tan θ = 2P/2P = 1, so θ = 45°. Both sums are negative, so R points down and to the left.
+E Position, moments about A: ΣM_A = 2P × a + 3P × a
+Y P and 4P pass through A, so they give nothing. 2P (up, at a distance a to the right) and 3P (left, at a height a) both turn anticlockwise.
+S ΣM_A = 5Pa
+E Varignon's theorem: R × d = ΣM_A
+S d = 5Pa/(2.83P) = 1.77a from A
+Y d is bigger than the side a, so R acts outside the square. That is allowed. It is only a line of action.
+T Work with letters only. Take P and a outside and calculate with the numbers 1, 2, 3, 4. Mention size, direction and position separately. Each one has its own marks.
+
+#b-ch200
+N P: 200 N, r = 50 mm. Q: 500 N, r = 90 mm. Base = 180 mm. One side is vertical, the other is at 60° to the horizontal. **To find:** the pressures at all four contact points.
+D Place of Q: it touches the base and the 60° side. Its centre is on the line that bisects the corner angle. The inside angle at the corner is 120°, so half is 60°. Distance of the centre from the corner along the base = 90/tan 60° = 90 tan 30° = 51.96 mm.
+Y A circle that touches two lines has its centre on the bisector of the angle between them. This is the hard step of the question. After this it is a normal two-cylinder sum.
+D Horizontal gap of the centres = 180 - 51.96 - 50 = 78.04 mm. Distance of the centres = 90 + 50 = 140 mm.
+S cos θ = 78.04/140 = 0.557, so θ = 56.12° and sin θ = 0.830
+D FBD of P: 200 N down, R_2 from the vertical wall (horizontal), R_1 from Q along the line of centres.
+E Cylinder P, ΣF_y = 0: R_1 sin θ = 200
+Y Start with P. It is on top and has only two unknowns.
+S R_1 = 200/0.830 = 240.9 N
+E Cylinder P, ΣF_x = 0: R_2 = R_1 cos θ
+S R_2 = 240.9 × 0.557 = 134.3 N
+D FBD of Q: 500 N down, R_1 reversed, R_3 from the inclined side at right angles to it, R_4 up from the base.
+Y The side is at 60° to the horizontal, so R_3 is at 30° to the horizontal. Its horizontal part is R_3 cos 30° = R_3 sin 60°, and its vertical part is R_3 sin 30° = R_3 cos 60°, upwards.
+E Cylinder Q, ΣF_x = 0: R_3 sin 60° = R_1 cos θ = 134.3
+S R_3 = 134.3/0.866 = 155 N
+E Cylinder Q, ΣF_y = 0: R_4 + R_3 cos 60° = 500 + R_1 sin θ
+S R_4 = 500 + 200 - 77.5 = 622.5 N
+T The key is the distance r tan 30° from the corner. Learn it: for a side at 60° the centre is r tan 30° away from the corner. Same figure came in May 2025 with new weights.
+
+#b-ch15
+N Ball A: 15 N, r = 5 cm. Ball B: 45 N, r = 9 cm. Base = 18 cm. One wall is vertical, the other is at 60° to the horizontal. **To find:** the reactions at E (inclined wall), Q (floor) and D (vertical wall).
+D Place of B: distance of its centre from the corner along the base = 9 tan 30° = 5.2 cm.
+Y B touches the floor and the 60° wall. Its centre is on the bisector of the 120° corner, so the distance is 9/tan 60°, which is 9 tan 30°.
+D Horizontal gap of the centres = 18 - 5.2 - 5 = 7.8 cm. Distance of the centres = 9 + 5 = 14 cm.
+S cos θ = 7.8/14 = 0.557, so θ = 56.12° and sin θ = 0.830
+D FBD of A: 15 N down, R_D horizontal from the wall, R from ball B along the line of centres.
+E Ball A, ΣF_y = 0: R sin θ = 15
+Y Ball A is the upper one with two unknowns. So it comes first.
+S R = 15/0.830 = 18.07 N
+E Ball A, ΣF_x = 0: R_D = R cos θ
+S R_D = 18.07 × 0.557 = 10.07 N
+D FBD of B: 45 N down, R reversed, R_E at right angles to the inclined wall, R_Q up from the floor.
+E Ball B, ΣF_x = 0: R_E sin 60° = R cos θ
+Y R_E is at right angles to a 60° wall. So it makes 60° with the vertical, and its horizontal part takes sin 60°.
+S R_E = 10.07/0.866 = 11.63 N
+E Ball B, ΣF_y = 0: R_Q + R_E cos 60° = 45 + R sin θ
+Y The inclined wall also helps to lift B a little. So the floor takes less than the total weight.
+S R_Q = 45 + 15 - 5.81 = 54.19 N
+T With a sloping wall the easy check "floor = total weight" does not work. The right check is R_Q + R_E cos 60° = 60 N: 54.19 + 5.81 = 60. Correct.
+
+#b-res1000
+N 1000 N along +x. 2000 N at 60° above +x. 5196 N at 30° above -x. 4000 N at 60° below +x. **To find:** the size and direction of the resultant.
+D Draw x and y axes and all four forces from the origin. Quadrants: 2000 N in the first, 5196 N in the second, 4000 N in the fourth.
+Y The quadrant gives the signs. First: x +, y +. Second: x -, y +. Fourth: x +, y -.
+E ΣF_x = 1000 + 2000 cos 60° - 5196 cos 30° + 4000 cos 60°
+Y Four forces at one point: use the method of resolution. Every angle here is measured from the x-axis, so all x-parts take cos.
+S ΣF_x = 1000 + 1000 - 4499.9 + 2000 = -499.9 N
+E ΣF_y = 2000 sin 60° + 5196 sin 30° - 4000 sin 60°
+S ΣF_y = 1732 + 2598 - 3464.1 = 865.9 N
+E R = √((ΣF_x)^2 + (ΣF_y)^2)
+S R = √(499.9^2 + 865.9^2) = √999683 = 999.9 N, which is 1000 N
+E tan θ = ΣF_y/ΣF_x (sizes only)
+S tan θ = 865.9/499.9 = 1.732, so θ = 60°
+S ΣF_x is negative and ΣF_y is positive. So R is in the second quadrant, 60° above the negative x-axis, which is 180 - 60 = 120° from +x.
+T This sum had 14 marks. So write it fully: figure, a table of x and y parts, ΣF_x, ΣF_y, R, θ, and a last sketch showing R. The final sketch makes the direction clear.
+
+#b-hexeq
+N At corner A of a regular hexagon ABCDEF: 4 kN along AB, F_1 along CA, F_2 along AD, 9 kN along AE, 8 kN along FA. A is in equilibrium. **To find:** F_1 and F_2.
+D Take AB as the x-axis. From A the corners are at: B 0°, C 30°, D 60°, E 90°, F 120°.
+D Check the order of the letters. AB, AD and AE go away from A. CA and FA come towards A. So F_1 acts at 30 + 180 = 210° and the 8 kN force acts at 120 + 180 = 300°.
+Y "Along CA" means from C to A. A force that ends at A pushes A away from C. Its direction is the opposite of AC. This is the trap in the question.
+E ΣF_x = 0: 4 + F_1 cos 210° + F_2 cos 60° + 9 cos 90° + 8 cos 300° = 0
+Y The point is in equilibrium. So both sums are zero, and two equations are enough for two unknowns.
+S 4 - 0.866F_1 + 0.5F_2 + 4 = 0, so 0.866F_1 - 0.5F_2 = 8
+E ΣF_y = 0: F_1 sin 210° + F_2 sin 60° + 9 + 8 sin 300° = 0
+S -0.5F_1 + 0.866F_2 + 9 - 6.928 = 0, so 0.5F_1 - 0.866F_2 = 2.072
+S From the first equation: F_1 = (8 + 0.5F_2)/0.866 = 9.238 + 0.577F_2
+S Put this in the second: 4.619 + 0.289F_2 - 0.866F_2 = 2.072
+S 0.577F_2 = 2.547, so F_2 = 4.41 kN
+S F_1 = 9.238 + 0.577 × 4.41 = 11.78 kN
+Y Both values are positive, so both forces act in the direction given in the question.
+T Write each force with its letters and add 180° if the pair ends at the joint. Then put the full angle in the calculator, and the signs come by themselves.
+
+#b-res150
+N 150 N at 30° above +x. 200 N at 30° above -x. 80 N at 60° below -x. 180 N at 45° below +x. **To find:** the resultant.
+D Quadrants: 150 N first, 200 N second, 80 N third, 180 N fourth.
+Y There is one force in each quadrant, so every sign combination comes once. Mark the signs on the sketch.
+E ΣF_x = 150 cos 30° - 200 cos 30° - 80 cos 60° + 180 cos 45°
+S ΣF_x = 129.9 - 173.2 - 40 + 127.3 = 44 N
+E ΣF_y = 150 sin 30° + 200 sin 30° - 80 sin 60° - 180 sin 45°
+S ΣF_y = 75 + 100 - 69.3 - 127.3 = -21.6 N
+Y All angles are measured from the x-axis. So x-parts take cos and y-parts take sin.
+E R = √((ΣF_x)^2 + (ΣF_y)^2) and tan θ = ΣF_y/ΣF_x
+S R = √(44^2 + 21.6^2) = 49 N
+S tan θ = 21.6/44 = 0.491, so θ = 26.1°
+S ΣF_x is positive and ΣF_y is negative, so R points right and down.
+T The resultant (49 N) can be much smaller than each force. This is normal, because the forces nearly cancel. Keep one more decimal in this case, because small errors matter more.
+
+#b-cab13
+N AC = 1.2 m, BC = 0.5 m, AB = 1.3 m (horizontal). Load at C = 500 N. **To find:** T_{AC} and T_{BC}.
+D Test the triangle: 1.2^2 + 0.5^2 = 1.44 + 0.25 = 1.69 and 1.3^2 = 1.69. So the angle at C is 90°.
+Y Three lengths are given but no angle. When the lengths are like 5, 12, 13, look for a right angle.
+D In triangle ABC: sin A = BC/AB = 0.5/1.3 and sin B = AC/AB = 1.2/1.3. A and B are the angles of the cables with the horizontal ceiling.
+D FBD of C: T_{AC} along CA, T_{BC} along CB, 500 N down.
+E Resolve along CA: T_{AC} = 500 sin A
+E Resolve along CB: T_{BC} = 500 sin B
+Y The two cables are at 90° to each other. So if we take them as the axes, each equation has only one unknown tension.
+S T_{AC} = 500 × 0.5/1.3 = 192.3 N
+S T_{BC} = 500 × 1.2/1.3 = 461.5 N
+S Check: √(192.3^2 + 461.5^2) = 500 N. Correct.
+S With Lami's theorem: T_{AC}/sin(90° + B) = T_{BC}/sin(90° + A) = 500/sin 90°, which gives the same values.
+T When only lengths are given, find sin and cos from the triangle and never find the angle itself. It saves time and avoids rounding. The short steep cable takes the bigger share.
+
+#b-res20
+N 20 kN along +x. 25 kN at 70° to +x. 70 kN at 110° to +x. 30 kN at 20° above -x. 40 kN at 40° below -x. **To find:** the resultant.
+D Bring every force to the nearest x-axis: 110° from +x is 70° above -x. So 25 kN is in the first quadrant, 70 kN and 30 kN in the second, 40 kN in the third.
+Y Small angles from the nearest x-axis make the signs easy to see. Left is negative and down is negative.
+E ΣF_x = 20 + 25 cos 70° - 70 cos 70° - 30 cos 20° - 40 cos 40°
+S ΣF_x = 20 + 8.55 - 23.94 - 28.19 - 30.64 = -54.2 kN
+E ΣF_y = 25 sin 70° + 70 sin 70° + 30 sin 20° - 40 sin 40°
+S ΣF_y = 23.49 + 65.78 + 10.26 - 25.71 = 73.8 kN
+E R = √((ΣF_x)^2 + (ΣF_y)^2) and tan θ = ΣF_y/ΣF_x
+Y The two sums are at right angles to each other, so Pythagoras gives R.
+S R = √(54.2^2 + 73.8^2) = 91.6 kN
+S tan θ = 73.8/54.2 = 1.362, so θ = 53.7°
+S ΣF_x is negative and ΣF_y is positive, so R is in the second quadrant, 53.7° above the negative x-axis.
+T For five forces a table is best. Write force, angle, x-part and y-part in four columns and add them at the bottom. The examiner can follow it and give step marks.
+
+#b-ridge
+N A: 50 N on a 60° plane. B: 100 N on a 30° plane. A cable joins them over the ridge. All smooth. **To find:** the tension T and the angle α of the cable with the horizontal.
+D The two planes meet at 180 - 60 - 30 = 90°. So they are at right angles to each other.
+Y In the triangle made by the two planes and the ground, the angles add up to 180°. A right angle at the top makes the next steps short.
+D Let the cable make angle β with the 60° plane. Then it makes 90° - β with the 30° plane, because the cable and the two planes form a right triangle.
+D FBD of A: 50 N down, R_A at right angles to its plane, T along the cable.
+E Roller A, along its plane: T cos β = 50 sin 60°
+Y Along the plane the reaction R_A has no part. So we get an equation with only T and β.
+S T cos β = 43.3
+D FBD of B: 100 N down, R_B at right angles to its plane, T along the cable.
+E Roller B, along its plane: T cos(90° - β) = 100 sin 30°, so T sin β = 50
+S Square and add: T^2 (cos²β + sin²β) = 43.3^2 + 50^2
+Y cos²β + sin²β = 1, so β goes away and T is left.
+S T = √(1874.9 + 2500) = 66.1 N
+S Divide: tan β = 50/43.3 = 1.155, so β = 49.1°
+S Angle with the horizontal: α = 60° - 49.1° = 10.9°
+T Two equations of the form T cos β = a and T sin β = b come many times in this subject. Square and add for T, divide for β. Resolve along each plane so that the unknown reactions never enter.
+
+#b-str800
+N AB at 60° to the horizontal, BC slopes down at 30° from B to C, CD at 60° to the horizontal. Loads 1000 N at B and 800 N at C. **To find:** T_{AB}, T_{BC} and T_{CD}.
+D FBD of B: T_{AB} up-left at 60°, T_{BC} down-right at 30°, 1000 N down.
+Y At B the load is known and there are two unknown tensions. So start here.
+E At B, ΣF_x = 0: T_{AB} cos 60° = T_{BC} cos 30°
+S T_{AB} = 0.866/0.5 T_{BC} = 1.732 T_{BC}
+E At B, ΣF_y = 0: T_{AB} sin 60° = 1000 + T_{BC} sin 30°
+Y C is lower than B, so BC pulls B down and adds to the load.
+S 1.732 × 0.866 T_{BC} - 0.5 T_{BC} = 1000, so T_{BC} = 1000 N
+S T_{AB} = 1.732 × 1000 = 1732 N
+D FBD of C: T_{BC} up-left at 30°, T_{CD} up-right at 60°, load down.
+E At C, ΣF_x = 0: T_{CD} cos 60° = T_{BC} cos 30°
+Y The load is vertical, so it is not in this equation. That is why T_{CD} can be found without using the 800 N.
+S T_{CD} = 866/0.5 = 1732 N
+S Test at C, vertical: T_{BC} sin 30° + T_{CD} sin 60° = 500 + 1500 = 2000 N. But the paper gives 800 N, so the data does not agree.
+T When all the angles are given, the second load is already fixed. So one number in this question is extra, and here it is wrong. Do not panic. Solve B fully, use ΣF_x at C, and write one line that the data is inconsistent. You will get the step marks.
+
+#b-tri100
+N Equilateral triangle, side 100 mm, A bottom left, B bottom right, C top. 500 N at A along CA (down-left), 150 N at B along AB (right), 600 N at C along BC (up-left). **To find:** the resultant.
+D Every side is at 60° to its neighbour. So CA and BC are both at 60° to the horizontal.
+E ΣF_x = -500 cos 60° + 150 - 600 cos 60°
+Y Both slanting forces point to the left, so both x-parts are negative.
+S ΣF_x = -250 + 150 - 300 = -400 N
+E ΣF_y = -500 sin 60° + 600 sin 60°
+S ΣF_y = 100 × 0.866 = 86.6 N
+E R = √((ΣF_x)^2 + (ΣF_y)^2)
+S R = √(400^2 + 86.6^2) = 409.3 N
+S tan θ = 86.6/400 = 0.2165, so θ = 12.2° above the negative x-axis
+E Position, moments about A: only the 600 N force has a moment. Its perpendicular distance from A is the height of the triangle, 100 sin 60° = 86.6 mm.
+Y 500 N acts along CA and 150 N along AB. Both lines pass through A. So A is the best corner for moments.
+S ΣM_A = 600 × 86.6 = 51960 N mm
+E R × d = ΣM_A
+S d = 51960/409.3 = 127 mm from A
+T Choose the corner where two of the three forces pass. Then the moment sum has only one term. In an equilateral triangle the distance from a corner to the opposite side is 0.866 × side.
+
+#b-modP
+N A and B are at the same level, 2 m apart. AC = 2 m along the string, at θ = 30° below the horizontal. The body at the free end is 200 kg. The pulley is small and smooth. **To find:** P at C.
+D Place of C: 2 cos 30° = 1.732 m across from A and 2 sin 30° = 1 m down.
+D From C to B: 2 - 1.732 = 0.268 m across and 1 m up. So tan φ = 1/0.268 = 3.73 and CB is at φ = 75° to the horizontal.
+Y The angle of CB is not given. It must come from the geometry before we can write any force equation.
+E The pulley is smooth: T_{CB} = 200 × 9.81 = 1962 N
+Y The free part of the string holds the 200 kg body at rest, so its tension is the weight. A smooth pulley keeps the tension the same on both sides.
+D FBD of C: T_{AC} up-left at 30°, T_{CB} up-right at 75°, P down.
+E At C, ΣF_x = 0: T_{AC} cos 30° = 1962 cos 75°
+S T_{AC} = 1962 × 0.2588/0.866 = 507.8/0.866 = 586.4 N
+E At C, ΣF_y = 0: P = 1962 sin 75° + T_{AC} sin 30°
+Y Both strings go up from C, so both together hold P.
+S P = 1895.1 + 293.2 = 2188 N
+S In kg: 2188/9.81 = 223 kg
+T This is from KTU's own model paper. The plan is always the same: geometry, tension from the hanging body, then two equations at the loaded point. Triangle ABC has AB = AC = 2 m, so its base angles are (180 - 30)/2 = 75°. This gives φ in one line.

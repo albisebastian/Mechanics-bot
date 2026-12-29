@@ -1,0 +1,825 @@
+#a-rog
+T Definition, formula, unit, one example. Four short lines make 3 marks. Write the formula for area and for mass, because the paper does not say which one it wants.
+L **Meaning in simple words.** Take a flat shape and an axis. Some parts are near the axis and some are far. Now crush the whole area into one thin line and keep this line at a distance k from the axis. If the moment of inertia stays the same as before, this k is the radius of gyration.
+L **Definition.** The radius of gyration of a body about an axis is the distance from the axis at which the whole area or mass can be assumed to be concentrated, so that its moment of inertia about that axis does not change.
+L **Formula.** If the whole area A is at distance k, then I = Ak^2. So k = √(I/A). For a body of mass m, I = mk^2 and k = √(I/m).
+L **Example 1.** A rectangle b × d about its centroidal axis: I = bd^3/12 and A = bd. So k = √(d^2/12) = 0.289d.
+L **Example 2.** A solid disc about its own axis: I = mr^2/2. So k = r/√2 = 0.707r.
+L **What it tells.** A bigger k means the material is spread far from the axis. A ring has k = r and a disc has k = 0.707r. So for the same mass and radius, a ring is harder to start turning. In Module 5 the question often gives "mass and radius of gyration". Then use I = mk^2.
+
+#a-rogprod
+T Three definitions, three formulas, three units. For the product of inertia add the line "it is zero about an axis of symmetry". That is the line that shows you know it.
+L **Moment of inertia.** Take a small area dA at a distance y from the x-axis. Multiply it by y^2, and add this for the whole figure. I_x = ∫y^2 dA. In the same way I_y = ∫x^2 dA. It is called the second moment of area because the distance is squared.
+L **What it shows.** It tells how far the area is spread from the axis. A plank on its edge bends much less than the same plank lying flat, because its I is bigger. Unit: mm^4 or m^4. It is always positive.
+L **Radius of gyration.** The distance k at which the whole area can be kept to give the same I. k = √(I/A). Unit: mm or m.
+L **Product of inertia.** Multiply each small area by both its distances, x and y, and add: I_{xy} = ∫xy dA. Unit: mm^4.
+L **Sign of the product of inertia.** x and y can be positive or negative, so the product can be positive, negative or zero. If the figure is symmetric about one of the axes, each part on one side is cancelled by its mirror part on the other side. So I_{xy} = 0.
+L **Use.** The axes for which the product of inertia is zero are called principal axes. This is used later in the study of bending.
+
+#a-first2
+T Make a table with two columns for each part. Formula, unit and use are the three rows. The question has two parts, so do not spend all the time on the first.
+L **First moment of area.** It is area × distance: ∫y dA. The distance has power one. Unit: mm^3 or m^3. If we divide it by the total area, we get the place of the centroid: ȳ = ∫y dA/A. About an axis through the centroid, the first moment is zero.
+L **Second moment of area.** It is area × distance squared: ∫y^2 dA. The distance has power two. Unit: mm^4 or m^4. This is the moment of inertia. It is never zero and never negative. It is used to find how strong a beam is in bending.
+L **Axis of reference.** To find a centroid we must measure distances from some line. We can choose any line, so we choose an easy one: normally the bottom edge for ȳ and the left edge for x̄. This chosen line is the axis of reference. If you choose another line, the number changes, but the point stays the same.
+L **Axis of symmetry.** A line that cuts the figure into two halves that are mirror images. The centroid is always on this line. An I-section has two axes of symmetry, a T-section has one, and an L-section with unequal legs has none.
+L **Why it matters.** If there is one axis of symmetry, only one distance has to be calculated. If there are two, the centroid is where they cross, and no calculation is needed.
+
+#a-cgcent
+T Write three differences side by side: meaning, used for, and depends on. Close with "for a uniform body both are the same point".
+L **Centre of gravity.** Every small part of a body is pulled down by the Earth. The total of all these small pulls is the weight, and it acts through one point. This point is the centre of gravity, G. If you hang or support the body at G, it stays balanced in any position.
+L **Centroid.** A drawing on paper has area but no weight. Its geometric centre, the point where the whole area can be assumed to be concentrated, is the centroid. For a line we use length, and for a solid we use volume.
+L **Formulas.** Centre of gravity: x̄ = ΣWx/ΣW. Centroid: x̄ = ΣAx/ΣA. The method is the same. Only weight is changed to area.
+L **When they are the same.** If a plate has the same thickness and the same material everywhere, its weight is proportional to its area. So the centroid and the centre of gravity are at the same point.
+L **When they are different.** If one half of a rod is steel and the other half is wood, the centroid is at the middle, but the centre of gravity is in the steel half.
+L **One more point.** Both can be outside the material. For a ring, both are at the centre, where there is no material.
+
+#a-pax
+T The most important line in the proof is "∫y dA = 0, because y is measured from the centroid". Without this line the proof is not complete.
+L **Meaning in simple words.** If you know the moment of inertia about the line through the centroid, you can shift it to any parallel line by adding Ah^2. The centroidal value is always the smallest.
+L **Statement.** The moment of inertia of a plane area about any axis in its plane is equal to the sum of its moment of inertia about a parallel axis through its centroid and the product of the area and the square of the distance between the two axes. I_{AB} = I_{GG} + Ah^2.
+L **Figure.** Draw any flat shape. Draw GG through its centroid and AB parallel to it at a distance h. Mark a small area dA at a distance y from GG.
+L **Proof.** The distance of dA from AB is y + h. So its moment of inertia about AB is (y + h)^2 dA. For the whole area, I_{AB} = ∫(y + h)^2 dA. Open the bracket: I_{AB} = ∫y^2 dA + 2h ∫y dA + h^2 ∫dA.
+L **The three terms.** The first, ∫y^2 dA, is I_{GG}. In the second, ∫y dA is the first moment of area about the centroidal axis. This is zero, because the area balances about its centroid. In the third, ∫dA is the total area A. So I_{AB} = I_{GG} + Ah^2.
+L **Example.** Rectangle b × d about its base: I_G = bd^3/12, A = bd and h = d/2. So I = bd^3/12 + bd × d^2/4 = bd^3/3.
+L **Going back.** To go from an outside axis to the centroid, subtract: I_G = I_{AB} - Ah^2. You cannot jump between two axes if neither of them passes through the centroid.
+
+#a-perp
+T Write r^2 = x^2 + y^2 clearly. The whole theorem is only this one line of Pythagoras added over the area. Add the word "plane area", because it does not work for thick solids.
+L **Meaning in simple words.** Put a pin through a flat sheet, at right angles to it. The moment of inertia about the pin is the sum of the moments of inertia about two lines drawn on the sheet at right angles through the same point.
+L **Statement.** If I_{XX} and I_{YY} are the moments of inertia of a plane area about two perpendicular axes in its plane, meeting at O, then its moment of inertia about the axis ZZ through O at right angles to the plane is I_{ZZ} = I_{XX} + I_{YY}.
+L **Proof.** Take a small area dA at the point (x, y). Its distance from the X axis is y, so its share in I_{XX} is y^2 dA. Its distance from the Y axis is x, so its share in I_{YY} is x^2 dA. Its distance from the Z axis is r, so its share in I_{ZZ} is r^2 dA. From the right triangle, r^2 = x^2 + y^2.
+L **Adding for the whole area.** I_{ZZ} = ∫r^2 dA = ∫x^2 dA + ∫y^2 dA = I_{YY} + I_{XX}. Proved.
+L **Polar moment of inertia.** I_{ZZ} is also called the polar moment of inertia, J. It is used for shafts that are twisted.
+L **Example.** For a circle, I_{XX} = I_{YY} = πr^4/4. So I_{ZZ} = πr^4/2. For a thin disc of mass m, I_{ZZ} = mr^2/2, so about a diameter I = mr^2/4.
+L **Limit.** It is only for plane (flat) figures and thin plates. The parallel axis theorem can be used for solids also.
+
+#a-pappus
+T Remember one sentence: "length or area, multiplied by the path of the centroid". Length gives surface, area gives volume. Add the sphere or the ring as an example.
+L **Where it is used.** Many solids are made by turning a flat shape round an axis: a bottle, a ring, a cone. These theorems give the surface and the volume without integration, if we know the centroid.
+L **Theorem 1, surface.** The area of a surface made by turning a plane curve about an axis in its plane, which does not cut the curve, is equal to the length of the curve multiplied by the distance travelled by its centroid. S = θ x̄ L, and for a full turn S = 2πx̄L.
+L **Theorem 2, volume.** The volume of a solid made by turning a plane area about an axis in its plane, which does not cut the area, is equal to the area multiplied by the distance travelled by its centroid. V = θ x̄ A, and for a full turn V = 2πx̄A.
+L **Example, surface of a sphere.** A semicircular wire of radius r has length πr, and its centroid is 2r/π from the diameter. S = 2π × (2r/π) × πr = 4πr^2.
+L **Example, volume of a sphere.** A semicircular area has A = πr^2/2 and its centroid is 4r/3π from the diameter. V = 2π × (4r/3π) × πr^2/2 = 4πr^3/3.
+L **Example, a ring like a tyre.** A circle of radius r turned about an axis at a distance R from its centre. V = 2πR × πr^2 and S = 2πR × 2πr.
+L **Condition.** The axis must not cut the curve or the area. It may touch it.
+
+#a-papp1
+T The proof has only three lines: one small piece, its ring, and the sum. Say "∫x dL = x̄L by the definition of centroid". This is the step that carries the mark.
+L **Statement.** The area of the surface made by turning a plane curve about an axis in its plane, which does not cut the curve, is equal to the length of the curve multiplied by the distance travelled by the centroid of the curve.
+L **Figure.** Draw a curve of length L on one side of a vertical axis. Mark a small piece dL at a distance x from the axis. Mark the centroid at a distance x̄.
+L **One small piece.** When the curve makes one full turn, the piece dL moves on a circle of radius x. It makes a thin band like a bangle. The length of the band is 2πx and its width is dL. So its area is dS = 2πx dL.
+L **Whole curve.** Add all bands: S = ∫2πx dL = 2π∫x dL.
+L **Centroid.** By the definition of the centroid of a line, x̄ = ∫x dL/L. So ∫x dL = x̄L.
+L **Result.** S = 2πx̄L. Here 2πx̄ is the distance travelled by the centroid in one turn. So S = L × distance travelled by the centroid. For a part turn through θ radians, S = θx̄L.
+L **Quick check with a cylinder.** A straight line of length h, parallel to the axis at a distance r, makes a cylinder. S = 2πr × h, which is the known formula.
+
+#a-misemi
+N A semicircle of radius r. **To find:** I about its base (diameter), and about the parallel axis through its centroid.
+E Full circle about a diameter: I = πr^4/4
+E Semicircle about the same diameter: I_{base} = ½ × πr^4/4 = πr^4/8
+Y The diameter cuts the circle into two equal halves. Each half has the same spread about it, so each has half of I.
+S I_{base} = 0.393r^4
+E Parallel axis theorem: I_{base} = I_G + Ah^2, so I_G = I_{base} - Ah^2
+Y We know I about the base and we want it at the centroid. So Ah^2 is subtracted.
+S A = πr^2/2 = 1.571r^2 and h = 4r/3π = 0.4244r
+S Ah^2 = 1.571r^2 × 0.1801r^2 = 0.283r^4
+S I_G = 0.393r^4 - 0.283r^4 = 0.11r^4
+T Learn 0.11r^4. It is used in nearly every composite section with a semicircle. About the other axis (the axis of symmetry) the value is 0.393r^4, with no shift.
+
+#a-mirect
+N Rectangle of width b and depth d. **To find:** I about the centroidal axis parallel to b.
+D Draw the rectangle with the x-axis through its centre. Take a thin strip parallel to this axis, at a distance y, with thickness dy.
+Y All points of the strip are at the same distance y from the axis. So one value of y^2 is right for the full strip.
+E Area of the strip: dA = b dy
+E I_{xx} = ∫y^2 dA = ∫ b y^2 dy, from y = -d/2 to y = +d/2
+Y The axis is at the middle, so the rectangle goes d/2 above it and d/2 below it.
+S I_{xx} = b [y^3/3] = (b/3) (d^3/8 + d^3/8)
+S I_{xx} = (b/3) × d^3/4 = bd^3/12
+S For the vertical centroidal axis, exchange b and d: I_{yy} = db^3/12
+T The side at right angles to the axis gets the cube. Draw the strip in the figure and mark y and dy. In a KTU valuation of such a derivation, the figure had 2 marks and the equation 1.
+
+#a-mitri
+N Triangle with base B and height H. **To find:** I about the axis through the vertex, parallel to the base.
+D Take a thin strip parallel to the base, at a distance y from the vertex, with thickness dy.
+Y We measure y from the axis that is asked. Here the axis passes through the vertex, so y starts from there.
+E Width of the strip by similar triangles: b_y/B = y/H, so b_y = By/H
+Y The width is zero at the vertex and B at the base. It grows evenly in between.
+E dA = (By/H) dy and I = ∫y^2 dA, from y = 0 to y = H
+S I = (B/H) ∫y^3 dy = (B/H) [y^4/4]
+S I = (B/H) × H^4/4 = BH^3/4
+S Check with the parallel axis theorem: I_G + Ah^2 = BH^3/36 + (BH/2) (2H/3)^2 = BH^3/36 + 8BH^3/36 = BH^3/4. Correct.
+T Three values for a triangle: BH^3/36 at the centroid, BH^3/12 at the base, BH^3/4 at the vertex. Learn them as 36, 12, 4.
+
+#a-tri200
+N Triangle: b = 100 mm, h = 200 mm. **To find:** I about the centroidal axis parallel to the base.
+E I_G = bh^3/36
+Y 36 is for the axis through the centroid. For the axis along the base it is 12. The question says centroidal, so take 36.
+S h^3 = 200^3 = 8 × 10^6 mm^3
+S I_G = 100 × 8 × 10^6/36 = 2.22 × 10^7 mm^4
+S Extra: about the base, I = 100 × 200^3/12 = 6.67 × 10^7 mm^4, which is three times bigger.
+T The height gets the cube, because it is measured at right angles to the axis. Write the unit mm^4. A missing unit can cost you marks.
+
+#a-disc
+N Thin disc of mass m and radius r. **To find:** I about the axis through its centre, at right angles to the disc.
+D Take a thin ring of radius x and width dx inside the disc.
+Y All points of a ring are at the same distance x from the axis. That is why we use a ring and not a straight strip.
+E Mass per unit area = m/(πr^2)
+E Mass of the ring: dm = (m/πr^2) × 2πx dx = 2mx dx/r^2
+Y The ring opened out is a thin rectangle, 2πx long and dx wide. Its area is 2πx dx.
+E I_{zz} = ∫x^2 dm = (2m/r^2) ∫x^3 dx, from 0 to r
+S I_{zz} = (2m/r^2) × r^4/4
+S I_{zz} = mr^2/2
+S By the perpendicular axis theorem, I_{xx} + I_{yy} = I_{zz} and I_{xx} = I_{yy}. So about a diameter I = mr^2/4.
+T Ring: mr^2. Disc: mr^2/2. Learn both together. A solid cylinder about its own axis is also mr^2/2, because it is a pile of discs.
+
+#a-ring
+N Thin ring of mass m and radius r. **To find:** I about the axis ZZ through its centre, at right angles to its plane.
+D Take a very small piece of the ring with mass dm.
+Y The ring is thin. So every piece is at the same distance r from the axis.
+E I_{zz} = ∫r^2 dm
+S r is the same for all pieces, so take it outside: I_{zz} = r^2 ∫dm
+S ∫dm is the total mass m. So I_{zz} = mr^2
+S By the perpendicular axis theorem: I_{xx} + I_{yy} = mr^2 and both are equal. So I_{xx} = I_{yy} = mr^2/2 about a diameter.
+T For a ring no real integration is needed. Say why: "all the mass is at the same distance r". Then add the value about a diameter to make the answer complete.
+
+#a-crect
+N Rectangle of width b and depth d. **To find:** the distance ȳ of its centroid from the base.
+D Take a thin strip parallel to the base, at a height y, with thickness dy.
+Y All points of the strip are at the same height y. So the strip can be treated as one small area.
+E dA = b dy
+E ȳ = ∫y dA/∫dA
+Y This is Varignon's theorem for areas: total area × ȳ = sum of (small area × its height).
+S ∫y dA = b ∫y dy from 0 to d = bd^2/2
+S ∫dA = bd
+S ȳ = (bd^2/2)/(bd) = d/2
+S In the same way, with a vertical strip, x̄ = b/2.
+T Every "centroid by integration" question has the same four lines: strip, dA, formula, limits. For a triangle only the width changes to b(h - y)/h, and the answer is h/3.
+
+#a-tsec
+N Flange 200 × 20 mm on top. Web 20 mm wide and 300 mm high. **To find:** the centroid.
+D Divide the T into two rectangles. Take the bottom edge as the reference line.
+Y The section is symmetric about the vertical centre line. So x̄ is on this line and only ȳ has to be found.
+E Flange: a_1 = 200 × 20 = 4000 mm^2, y_1 = 300 + 10 = 310 mm
+E Web: a_2 = 20 × 300 = 6000 mm^2, y_2 = 300/2 = 150 mm
+Y y is measured from the bottom edge to the centre of each part.
+E ȳ = (a_1y_1 + a_2y_2)/(a_1 + a_2)
+S ȳ = (1240000 + 900000)/10000 = 2140000/10000 = 214 mm
+T The answer must lie between the two centres, 150 and 310. If it does not, there is a mistake. Say from which edge you measured.
+
+#a-sector
+N Sector angle = 60°, R = 220 mm. **To find:** the distance of its centre of gravity from O.
+D Half of the angle: α = 30° = 0.5236 rad.
+Y In the formula α is half of the full angle, and it must be in radians when it stands alone below the line.
+E x̄ = 2R sin α/(3α)
+Y The sector is symmetric about its middle line. So the centre of gravity is on this line, and only one distance is needed.
+S x̄ = 2 × 220 × 0.5/(3 × 0.5236)
+S x̄ = 220/1.571 = 140 mm from O
+T Test the formula with a semicircle: α = 90° = π/2 gives 2R/(3π/2) = 4R/3π. This is the value you know. The answer must be less than 2R/3 = 146.7 mm. 140 mm is right.
+
+#a-mom1
+N F = 2i + 3j - 4k acts at B(1, -1, 2). **To find:** the moment about A(2, -1, 3).
+E r = B - A
+Y r starts at the moment centre and ends at the point where the force acts. So it is "force point minus moment point".
+S r = (1 - 2)i + (-1 + 1)j + (2 - 3)k = -i + 0j - k
+E M = r × F = | i j k ; -1 0 -1 ; 2 3 -4 |
+Y The second row is r and the third row is F. If you exchange them, all signs change.
+S i part: (0)(-4) - (-1)(3) = 0 + 3 = 3
+S j part: -[(-1)(-4) - (-1)(2)] = -[4 + 2] = -6
+S k part: (-1)(3) - (0)(2) = -3
+S M = 3i - 6j - 3k
+S Size: |M| = √(9 + 36 + 9) = √54 = 7.35 units
+T Check with a dot product: M · F must be zero, because M is at right angles to F. Here 3 × 2 - 6 × 3 + 3 × 4 = 0. Correct. It takes five seconds.
+
+#a-mom2
+N F = 2i + 4j - 3k acts at A(1, 1, -2). **To find:** the moment about B(2, -1, 2).
+E r = A - B
+Y The moment is about B, so r goes from B to A, where the force acts.
+S r = (1 - 2)i + (1 + 1)j + (-2 - 2)k = -i + 2j - 4k
+E M = r × F = | i j k ; -1 2 -4 ; 2 4 -3 |
+S i part: (2)(-3) - (-4)(4) = -6 + 16 = 10
+S j part: -[(-1)(-3) - (-4)(2)] = -[3 + 8] = -11
+Y The j part always has a minus sign in front. It comes from the rule for opening a determinant.
+S k part: (-1)(4) - (2)(2) = -4 - 4 = -8
+S M = 10i - 11j - 8k
+S Size: |M| = √(100 + 121 + 64) = √285 = 16.9 units
+T In the KTU valuation of a question like this, r carried 1 mark and the moment 2 marks. So write r on a separate line. Check: M · F = 20 - 44 + 24 = 0. Correct.
+
+#a-mom3
+N F = 4i + 4j - k passes through A(1, -2, 4). **To find:** the moment about C(-2, 3, 5).
+E r = A - C
+Y Any point on the line of the force can be used. A is given, so take it.
+S r = (1 + 2)i + (-2 - 3)j + (4 - 5)k = 3i - 5j - k
+E M = r × F = | i j k ; 3 -5 -1 ; 4 4 -1 |
+S i part: (-5)(-1) - (-1)(4) = 5 + 4 = 9
+S j part: -[(3)(-1) - (-1)(4)] = -[-3 + 4] = -1
+S k part: (3)(4) - (-5)(4) = 12 + 20 = 32
+S M = 9i - j + 32k
+S Size: |M| = √(81 + 1 + 1024) = √1106 = 33.3 units
+T Minus of a minus is where marks go. Write brackets around every negative number, exactly like above. Check: M · F = 36 - 4 - 32 = 0. Correct.
+
+#a-mom4
+N Force 44 N along 9i + 6j - 2k, through A(4, -1, 7). **To find:** the moment about B(1, -3, 2).
+D The vector 9i + 6j - 2k gives only the direction. First change it to the real force.
+E Length = √(9^2 + 6^2 + 2^2) = √121 = 11
+E F = 44 × (9i + 6j - 2k)/11
+Y Dividing by the length gives a unit vector. Then multiply by the size of the force.
+S F = 4 × (9i + 6j - 2k) = 36i + 24j - 8k
+E r = A - B = (4 - 1)i + (-1 + 3)j + (7 - 2)k
+S r = 3i + 2j + 5k
+E M = r × F = | i j k ; 3 2 5 ; 36 24 -8 |
+S i part: (2)(-8) - (5)(24) = -16 - 120 = -136
+S j part: -[(3)(-8) - (5)(36)] = -[-24 - 180] = 204
+S k part: (3)(24) - (2)(36) = 72 - 72 = 0
+S M = -136i + 204j, and |M| = √(136^2 + 204^2) = 245.2 units
+T KTU chooses vectors whose length is a whole number: 9, 6, 2 gives 11. Check the length first. If you get a whole number, you are on the right path.
+
+#a-eqspace
+T Vector form, three equations, number of unknowns, one example. Then add one line on rigid bodies, so that the answer is complete.
+L **Meaning in simple words.** A particle in space can move left-right, up-down and front-back. If it is at rest, there must be no net force in any of these three directions.
+L **Vector condition.** The resultant of all forces is zero: R = ΣF = 0.
+L **Three equations.** Write R in parts: R = ΣF_x i + ΣF_y j + ΣF_z k. The size is √((ΣF_x)^2 + (ΣF_y)^2 + (ΣF_z)^2). A sum of squares is zero only if each one is zero. So ΣF_x = 0, ΣF_y = 0 and ΣF_z = 0.
+L **Number of unknowns.** Three equations can give three unknowns. So a load on three cables or a tripod with three legs can be solved, but not four cables.
+L **No moment equation.** All forces meet at the particle, so none of them has a moment about it.
+L **Rigid body in space.** A big body can also turn. So three more equations are needed: ΣM_x = 0, ΣM_y = 0 and ΣM_z = 0. In total there are six.
+L **How to use it in a sum.** Write the coordinates of every point, write each force as size × unit vector, collect all i terms, j terms and k terms, and put each sum equal to zero.
+
+#b-ad19
+N Triangle on top: base 6, height 6. Web: 2 × 10. Semicircle at the bottom: r = 4, flat side up. All in cm. **To find:** I_{XX} and I_{YY} about the centroid.
+D Divide the figure into three parts: triangle, web and semicircle. Take the lowest point as the reference for y.
+Y The figure is symmetric about the vertical axis. So x̄ is on this axis, and only ȳ has to be found.
+D Centres: the semicircle is 4 cm high, so its flat side is at y = 4. Its centroid is 4r/3π = 1.70 cm below the flat side, at 4 - 1.70 = 2.30. The web is from 4 to 14, centre 9. The triangle starts at 14, centre 14 + 6/3 = 16.
+Y The centroid of a triangle is one third of its height from the base.
+G Part | a (cm²) | y (cm) | ay | I_x own ;; Triangle | 18 | 16 | 288 | 36 ;; Web | 20 | 9 | 180 | 166.7 ;; Semicircle | 25.13 | 2.30 | 57.9 | 28.1 ;; Total | 63.13 |  | 525.9 |
+Y Own values about its own centroid: triangle bh³/36 = 6 × 216/36 = 36, web bd³/12 = 2 × 1000/12 = 166.7, semicircle 0.11r⁴ = 28.1.
+E ȳ = Σay/Σa
+S ȳ = 525.9/63.13 = 8.33 cm from the bottom
+E I_{XX} = Σ(I_{own} + a h^2), with h = distance of each centre from ȳ
+Y Each own value is about its own centre. The parallel axis theorem brings all three to one common line. Only then they can be added.
+S h: triangle 16 - 8.33 = 7.67, web 9 - 8.33 = 0.67, semicircle 8.33 - 2.30 = 6.03 cm
+S I_{XX} = (36 + 18 × 7.67^2) + (166.7 + 20 × 0.67^2) + (28.1 + 25.13 × 6.03^2)
+S I_{XX} = 1095 + 176 + 941 = 2212 cm^4
+E I_{YY} = hb^3/48 + db^3/12 + πr^4/8
+Y All three centres are on the Y axis, so no shift is needed. A triangle about its line of symmetry is hb^3/48.
+S I_{YY} = 6 × 216/48 + 10 × 8/12 + π × 256/8 = 27 + 6.7 + 100.5 = 134.2 cm^4
+T Same plan for every MI question: parts, table, ȳ, h, add. In a KTU valuation each own value had 2 marks. So write the own values in a separate column.
+
+#b-mz1000
+N Force from A(4, 1, 4) towards B(-3, 4, 1), in metres. M_z = 1000 N m. **To find:** M_x and M_y.
+D The size of the force is not given. We know its direction (from A to B) and one moment. So find the force from M_z first.
+E d = B - A = (-3 - 4)i + (4 - 1)j + (1 - 4)k
+S d = -7i + 3j - 3k, length = √(49 + 9 + 9) = √67 = 8.185 m
+E F = f (-7i + 3j - 3k), where f = F/8.185
+Y Using f keeps whole numbers in the determinant. We bring in 8.185 only at the end.
+E r = OA = 4i + j + 4k
+Y Moments about the axes are the parts of the moment about the origin O. So r goes from O to a point on the force.
+E M = r × F = f | i j k ; 4 1 4 ; -7 3 -3 |
+S i part: (1)(-3) - (4)(3) = -15
+S j part: -[(4)(-3) - (4)(-7)] = -[-12 + 28] = -16
+S k part: (4)(3) - (1)(-7) = 12 + 7 = 19
+S M = f (-15i - 16j + 19k)
+E M_z = 19f = 1000
+Y The k part of the moment vector is the moment about the z axis. This is the given value.
+S f = 1000/19 = 52.63
+S F = 52.63 × 8.185 = 430.8 N
+S M_x = -15 × 52.63 = -789.5 N m
+S M_y = -16 × 52.63 = -842.1 N m
+T KTU's valuation gave up to 12 of 14 marks for reaching the moment vector and trying M_x and M_y. So write the determinant step fully, even if you are not sure of the last part.
+
+#b-ad20
+N Plate 200 × 140 mm. Cut off: corner triangle from (0, 60) to (30, 140), notch 40 × 60 at the top right, hole of 50 mm diameter at (100, 70). **To find:** x̄ and ȳ.
+D Take the origin at the bottom left corner. Shape = rectangle - triangle - notch - hole.
+Y It is easier to start from the full rectangle and take away the missing parts than to build the odd shape piece by piece.
+D Triangle: base 30, height 140 - 60 = 80. The right angle is at the top left corner. Centroid: 30/3 = 10 mm from the left, 80/3 = 26.7 mm below the top, so y = 113.3.
+D Notch: centre at x = 200 - 20 = 180, y = 140 - 30 = 110.
+G Part | a (mm²) | x | y | ax | ay ;; Rectangle | 28000 | 100 | 70 | 2800000 | 1960000 ;; Triangle | -1200 | 10 | 113.3 | -12000 | -136000 ;; Notch | -2400 | 180 | 110 | -432000 | -264000 ;; Hole | -1963.5 | 100 | 70 | -196350 | -137445 ;; Total | 22436.5 |  |  | 2159650 | 1422555
+Y Removed parts have a minus sign in three columns: a, ax and ay. The distances x and y stay positive.
+E x̄ = Σax/Σa
+S x̄ = 2159650/22436.5 = 96.26 mm
+E ȳ = Σay/Σa
+S ȳ = 1422555/22436.5 = 63.4 mm
+S Check by common sense: more material is cut from the top and from the right side. So the centroid moves down (63.4 is less than 70) and to the left (96.26 is less than 100). Correct.
+T The table is the answer. Draw it neatly, with units in the heading. If one number is wrong, you still get marks for the other rows.
+
+#b-sd20
+N Forces at A(0, 12, 0): P = 280 N to C(-4, 0, 6), Q = 260 N to B(-4, 0, -3), R = 210 N to D(6, 0, 4). **To find:** the resultant.
+D Method: force vector = size × (end point - start point)/length.
+Y The points give only the direction. Dividing by the length gives a vector of length one, and the size of the force makes it real.
+E AC = C - A = -4i - 12j + 6k, length = √(16 + 144 + 36) = 14
+S P = 280/14 × AC = 20 × AC = -80i - 240j + 120k
+E AB = B - A = -4i - 12j - 3k, length = √(16 + 144 + 9) = 13
+S Q = 260/13 × AB = 20 × AB = -80i - 240j - 60k
+E AD = D - A = 6i - 12j + 4k, length = √(36 + 144 + 16) = 14
+S R = 210/14 × AD = 15 × AD = 90i - 180j + 60k
+E Resultant = P + Q + R, adding i, j and k separately
+Y Forces along the same axis add like ordinary numbers. That is the reason for using vectors.
+S Resultant = (-80 - 80 + 90)i + (-240 - 240 - 180)j + (120 - 60 + 60)k
+S Resultant = -70i - 660j + 120k
+E Size = √(70^2 + 660^2 + 120^2)
+S Size = √454900 = 674.5 N
+E Direction: cos θ_x = -70/674.5, cos θ_y = -660/674.5, cos θ_z = 120/674.5
+S θ_x = 95.96°, θ_y = 168.1°, θ_z = 79.75°
+S Check: cos²θ_x + cos²θ_y + cos²θ_z = 0.0108 + 0.9575 + 0.0317 = 1. Correct.
+T The answer has four numbers: size and three angles. Many students stop at the size. The angles need only one line each on the calculator.
+
+#b-slab
+N Slab 4 m × 5 m in the xz plane. Loads down: 125 kN at O(0, 0), 250 kN at A(4, 0), 150 kN at B(4, 5), 100 kN at C(0, 5), as (x, z). **To find:** the resultant and its position.
+D All loads are parallel (vertical). So the resultant is also vertical, and it acts at one point (x, z).
+E R = ΣF = 125 + 250 + 150 + 100
+S R = 625 kN downwards
+E Moments about the z axis: R × x = Σ(load × its x distance)
+Y Varignon's theorem works for parallel forces in space also. The distance from the z axis is x. Loads at O and C have x = 0.
+S 625x = 250 × 4 + 150 × 4 = 1000 + 600 = 1600
+S x = 1600/625 = 2.56 m
+E Moments about the x axis: R × z = Σ(load × its z distance)
+Y The distance from the x axis is z. Loads at O and A have z = 0.
+S 625z = 150 × 5 + 100 × 5 = 750 + 500 = 1250
+S z = 1250/625 = 2 m
+S Check: the heaviest load is at A(4, 0). So the point must be on the A side, with x more than 2 and z less than 2.5. Correct.
+T This is the centroid method with loads in place of areas. Make a table: load, x, z, load × x, load × z. The totals give both answers.
+
+#b-aj21
+N Plate 400 × 600 mm. Hole of 300 mm diameter (r = 150) on the vertical centre line, 200 mm from the top. **To find:** I_{XX}, I_{YY} and k_x.
+D Take the bottom edge as the reference. Hole centre: y = 600 - 200 = 400 mm.
+Y The hole is on the vertical centre line, so the figure is symmetric about it. Only ȳ is needed.
+G Part | a (mm²) | y (mm) | ay ;; Rectangle | 240000 | 300 | 72 × 10^6 ;; Hole | -70686 | 400 | -28.27 × 10^6 ;; Total | 169314 |  | 43.73 × 10^6
+E ȳ = Σay/Σa
+S ȳ = 43.73 × 10^6/169314 = 258.3 mm from the bottom
+Y The hole is in the upper half. So the centroid moves down from 300 to 258.3.
+E Own values: rectangle bd^3/12 = 400 × 600^3/12 = 7.2 × 10^9, hole πr^4/4 = 0.398 × 10^9
+E Shifts: rectangle h = 300 - 258.3 = 41.75 mm, hole h = 400 - 258.3 = 141.75 mm
+E I_{XX} = [7.2 × 10^9 + 240000 × 41.75^2] - [0.398 × 10^9 + 70686 × 141.75^2]
+Y The full bracket of the hole is subtracted, its own value and its shift. Both parts are missing from the plate.
+S I_{XX} = (7.2 + 0.418) × 10^9 - (0.398 + 1.420) × 10^9 = 5.80 × 10^9 mm^4
+E I_{YY} = 600 × 400^3/12 - πr^4/4
+Y For the vertical axis the 400 mm side is at right angles to it, so 400 gets the cube. Both centres are on the axis, so no shift.
+S I_{YY} = 3.2 × 10^9 - 0.398 × 10^9 = 2.80 × 10^9 mm^4
+E k_x = √(I_{XX}/A)
+S k_x = √(5.80 × 10^9/169314) = 185.1 mm
+T Work with × 10^9 for all terms. Long rows of zeros are the main reason for mistakes in this type.
+
+#b-al21
+N Rectangle 120 wide × 150 high (mm). Two semicircles of radius 50 cut from the middle of the left and right sides. **To find:** I_{XX} and I_{YY} about the centroid.
+D The figure is symmetric about both axes. So the centroid is at the centre, (60, 75), without any calculation.
+Y The centroid lies on every axis of symmetry. Two such axes cross at one point.
+E I_{XX} = bd^3/12 - 2 × πr^4/8
+Y The flat side of each semicircle is vertical and its centre is on the X axis. So about X, each one is half of a full circle, πr^4/8, and there is no shift.
+S I_{XX} = 120 × 150^3/12 - 2 × π × 50^4/8
+S I_{XX} = 33.75 × 10^6 - 4.91 × 10^6 = 28.84 × 10^6 mm^4
+E I_{YY} of the rectangle = 150 × 120^3/12 = 21.6 × 10^6 mm^4
+E I_{YY} of one semicircle about its own centroid = 0.11r^4 = 0.686 × 10^6 mm^4
+Y The vertical axis is parallel to the flat side. For this axis the own value is 0.11r^4, and a shift is needed.
+S Its centroid is 4r/3π = 21.22 mm from the side. So h = 60 - 21.22 = 38.78 mm.
+S Area = π × 50^2/2 = 3927 mm^2
+E One cut-out = 0.686 × 10^6 + 3927 × 38.78^2
+S = 0.686 × 10^6 + 5.906 × 10^6 = 6.59 × 10^6 mm^4
+S I_{YY} = 21.6 × 10^6 - 2 × 6.59 × 10^6 = 8.42 × 10^6 mm^4
+T For a semicircle remember two numbers. Axis along its line of symmetry: 0.393r^4. Axis parallel to its flat side, through its centroid: 0.11r^4. Look at the flat side before you choose.
+
+#b-post
+N Top of the post at A(0, 48, 0). Cables to B(16, 0, 12), C(16, 0, -24), D(-14, 0, 0). T_{AB} = 40 N. The resultant at A is vertical. **To find:** T_{AC} and T_{AD}.
+D Vectors from A: AB = 16i - 48j + 12k, AC = 16i - 48j - 24k, AD = -14i - 48j.
+E Lengths: AB = √(256 + 2304 + 144) = 52, AC = √(256 + 2304 + 576) = 56, AD = √(196 + 2304) = 50
+Y A cable pulls away from A towards its other end. So each vector starts at A.
+E T_{AB} = 40/52 × (16i - 48j + 12k)
+S T_{AB} = 12.31i - 36.92j + 9.23k
+E T_{AC} vector = T_{AC}/56 × (16i - 48j - 24k), T_{AD} vector = T_{AD}/50 × (-14i - 48j)
+D "The resultant is vertical" means there is nothing left in the x and z directions. So ΣF_x = 0 and ΣF_z = 0.
+Y Vertical is the y direction here. ΣF_y is not zero. It is the resultant itself. This sentence is the key to the question.
+E ΣF_z = 0: 9.23 - (24/56)T_{AC} = 0
+Y Start with z, because AD has no z part. So there is only one unknown.
+S T_{AC} = 9.23 × 56/24 = 21.54 N
+E ΣF_x = 0: 12.31 + (16/56)T_{AC} - (14/50)T_{AD} = 0
+S 12.31 + 6.15 = 0.28T_{AD}
+S T_{AD} = 18.46/0.28 = 65.93 N
+S Extra: resultant = 36.92 + (48/56) × 21.54 + (48/50) × 65.93 = 118.7 N downwards
+T First find the equation with only one unknown. Look for the cable that has a zero in one direction. It came twice, so keep the numbers 52, 56 and 50 in mind.
+
+#b-ad21
+N Big circle of 4 m diameter (r = 2). Three quarters of a small circle of 2 m diameter (r = 1) is removed. The top right quarter of the small circle stays. **To find:** I about the centroidal X axis.
+D Shape = big circle - small full circle + small quarter circle. Origin at the centre.
+Y Taking away the full small circle and giving back one quarter is easier than working with a three quarter circle.
+D Centroid of the quarter circle: 4r/3π = 0.424 m above the centre.
+G Part | a (m²) | y (m) | ay | I_x own ;; Big circle r 2 | 12.566 | 0 | 0 | 12.566 ;; Small circle r 1 | -3.142 | 0 | 0 | -0.785 ;; Quarter circle r 1 | 0.785 | 0.424 | 0.333 | 0.055 ;; Total | 10.21 |  | 0.333 |
+E ȳ = Σay/Σa
+S ȳ = 0.333/10.21 = 0.0326 m above the centre
+Y Only the quarter piece is off the centre, so the centroid moves very little.
+E I about the diameter = πR^4/4 - πr^4/4 + πr^4/16
+Y All three parts have a straight formula about the diameter. So first find I about this line, and shift only once at the end.
+S I = 12.566 - 0.785 + 0.196 = 11.977 m^4
+E Parallel axis theorem: I_{XX} = I - Aȳ^2
+Y We go from an outside axis to the centroidal axis. So subtract.
+S I_{XX} = 11.977 - 10.21 × 0.0326^2 = 11.977 - 0.011 = 11.97 m^4
+T When all parts have a known I about one common line, do the total there and make a single shift at the end. It is much shorter than shifting each part.
+
+#b-cab500
+N 500 N hangs at A(0, -8, 0). Cables go to B(4, 0, 0), C(0, 0, 2), D(-1, 0, -3). **To find:** the three tensions.
+D Vectors from A: AB = 4i + 8j, AC = 8j + 2k, AD = -i + 8j - 3k.
+E Lengths: AB = √(16 + 64) = 8.944, AC = √(64 + 4) = 8.246, AD = √(1 + 64 + 9) = 8.602
+E Let p = T_{AB}/8.944, q = T_{AC}/8.246, r = T_{AD}/8.602
+Y Each force is (tension/length) × vector. If we use p, q, r for tension/length, the equations have only whole numbers.
+E ΣF_x = 0: 4p - r = 0
+S r = 4p
+E ΣF_z = 0: 2q - 3r = 0
+S q = 1.5r = 6p
+Y Point A is at rest. So the sum in each of the three directions is zero.
+E ΣF_y = 0: 8p + 8q + 8r = 500
+Y y is the vertical direction. All three cables pull up and the load pulls down.
+S 8 (p + 6p + 4p) = 88p = 500, so p = 5.682
+S q = 6 × 5.682 = 34.09 and r = 4 × 5.682 = 22.73
+S T_{AB} = 5.682 × 8.944 = 50.8 N
+S T_{AC} = 34.09 × 8.246 = 281.1 N
+S T_{AD} = 22.73 × 8.602 = 195.5 N
+T Do not forget the last step. p, q and r are not the tensions. Multiply each by its own length. All answers must be positive, because a cable can only pull.
+
+#b-an22
+N Z-section in cm. Top flange 10 × 2.5, web 2.5 thick, bottom flange 25 × 2.5. Total height = 25 + 2.5 = 27.5. **To find:** the centroid.
+D Origin at the bottom left corner of the web. Divide into three rectangles without counting any corner twice.
+Y The corner where the web meets the flange can belong to only one part. Here it is counted in the flanges, so the web is 25 - 2.5 = 22.5 cm high.
+D Centres. Top flange: it goes from x = -7.5 to 2.5, so x = -2.5, y = 27.5 - 1.25 = 26.25. Web: x = 1.25, y = 2.5 + 11.25 = 13.75. Bottom flange: x = 12.5, y = 1.25.
+G Part | a (cm²) | x | y | ax | ay ;; Top flange | 25 | -2.5 | 26.25 | -62.5 | 656.3 ;; Web 2.5 × 22.5 | 56.25 | 1.25 | 13.75 | 70.3 | 773.4 ;; Bottom flange | 62.5 | 12.5 | 1.25 | 781.3 | 78.1 ;; Total | 143.75 |  |  | 789.1 | 1507.8
+Y The top flange is to the left of the origin, so its x and ax are negative. This is not a hole. Its area is still positive.
+E x̄ = Σax/Σa
+S x̄ = 789.1/143.75 = 5.49 cm to the right of the web's left face
+E ȳ = Σay/Σa
+S ȳ = 1507.8/143.75 = 10.49 cm above the bottom
+S From the extreme left end of the top flange: x̄ = 7.5 + 5.49 = 12.99 cm
+S Check: the bottom flange is the biggest part, so ȳ must be below the middle (13.75). Correct.
+T A Z-section has no axis of symmetry. So find both x̄ and ȳ. If you want to avoid negative numbers, take the origin at the extreme left end.
+
+#b-ad22
+N Rectangle 15 × 10 cm. Triangular notch on the left side: 6 cm along the side, 9 cm deep. Semicircle r = 5 cm added on the right. **To find:** I_{XX} and I_{YY} about the centroid.
+D Shape = rectangle - triangle + semicircle. It is symmetric about the X axis, so only x̄ is needed. Measure x from the left edge.
+D Centres: rectangle 15/2 = 7.5. Triangle 9/3 = 3 from the left edge. Semicircle 15 + 4r/3π = 15 + 2.12 = 17.12.
+Y The base of the notch is on the left edge. So its centroid is one third of the depth away from that edge.
+G Part | a (cm²) | x (cm) | ax | I_x own | I_y own ;; Rectangle | 150 | 7.5 | 1125 | 1250 | 2812.5 ;; Triangle | -27 | 3 | -81 | -40.5 | -121.5 ;; Semicircle | 39.27 | 17.12 | 672.4 | 245.4 | 68.6 ;; Total | 162.27 |  | 1716.4 |  |
+Y Own values about X: rectangle 15 × 10³/12, notch 2 × (9 × 3³/12), semicircle πr⁴/8. Own values about Y: rectangle 10 × 15³/12, notch 6 × 9³/36, semicircle 0.11r⁴.
+E x̄ = Σax/Σa
+S x̄ = 1716.4/162.27 = 10.58 cm from the left edge
+E I_{XX} = 1250 - 40.5 + 245.4
+Y All three centres are on the X axis. So h = 0 for each, and only the own values are added.
+S I_{XX} = 1454.9 cm^4
+E I_{YY} = [2812.5 + 150 × 3.08^2] - [121.5 + 27 × 7.58^2] + [68.6 + 39.27 × 6.55^2]
+Y About the vertical axis the centres are at different places. So each part needs its shift: 10.58 - 7.5 = 3.08, 10.58 - 3 = 7.58, 17.12 - 10.58 = 6.55 (using unrounded values).
+S I_{YY} = 4233 - 1672 + 1751 = 4312 cm^4
+T Look for symmetry first. It removed one centroid and all the shifts for I_{XX}. That is half of the work.
+
+#b-sd22
+N Top of the post P(0, 10, 0). Cables: 15 kN to A(-3, 0, -4), 18 kN to B(1, -1, 5), 20 kN to C(5, 0, -1). **To find:** the resultant at P.
+D Vectors from P: PA = -3i - 10j - 4k, PB = i - 11j + 5k, PC = 5i - 10j - k.
+Y End point minus start point. For B, y = -1 - 10 = -11. Be careful with this one.
+E Lengths: PA = √(9 + 100 + 16) = 11.18, PB = √(1 + 121 + 25) = 12.12, PC = √(25 + 100 + 1) = 11.22
+E F_A = 15/11.18 × PA
+S F_A = -4.02i - 13.42j - 5.37k
+E F_B = 18/12.12 × PB
+S F_B = 1.48i - 16.33j + 7.42k
+E F_C = 20/11.22 × PC
+S F_C = 8.91i - 17.82j - 1.78k
+Y Each force = size × unit vector. The unit vector gives the direction only.
+E R = F_A + F_B + F_C
+S R = 6.37i - 47.57j + 0.27k
+S Size = √(6.37^2 + 47.57^2 + 0.27^2) = 48 kN
+E cos θ_x = 6.37/48, cos θ_y = -47.57/48, cos θ_z = 0.27/48
+S θ_x = 82.4°, θ_y = 172.4°, θ_z = 89.7°
+Y θ_y is close to 180°. So the resultant is almost straight down. This is right for cables that hold a post.
+T Put the three forces in a table with columns i, j, k and add the columns. It is easy to check, and it is easy for the examiner to give step marks.
+
+#b-an23
+N Right triangle on top: base 40, height 40, vertical side on the right. Semicircle r = 20 below. Hole r = 10 at the middle of the common line. All in cm. **To find:** I_{XX} and I_{YY} about the centroid.
+D Origin at the left end of the common line, y upwards. Shape = triangle + semicircle - hole.
+D Centres. Triangle: x = 2/3 × 40 = 26.67, y = 40/3 = 13.33. Semicircle: x = 20, y = -4r/3π = -8.49. Hole: (20, 0).
+Y The centroid of a right triangle is one third away from the right angle corner. The right angle is on the right side, so x is 40 - 13.33 = 26.67.
+G Part | a (cm²) | x | y | ax | ay ;; Triangle | 800 | 26.67 | 13.33 | 21333 | 10667 ;; Semicircle | 628.3 | 20 | -8.49 | 12566 | -5333 ;; Hole | -314.2 | 20 | 0 | -6283 | 0 ;; Total | 1114.2 |  |  | 27616 | 5334
+E x̄ = Σax/Σa and ȳ = Σay/Σa
+S x̄ = 27616/1114.2 = 24.79 cm, ȳ = 5334/1114.2 = 4.79 cm above the common line
+E Own values: triangle bh^3/36 = 40 × 40^3/36 = 71111 for both axes. Semicircle: 0.11r^4 = 17561 about X and 0.393r^4 = 62832 about Y. Hole: πr^4/4 = 7854 for both.
+Y The flat side of the semicircle is horizontal. So for the X axis use 0.11r^4 and for the Y axis use 0.393r^4.
+E I_{XX} = [71111 + 800 × 8.55^2] + [17561 + 628.3 × 13.28^2] - [7854 + 314.2 × 4.79^2]
+Y Shifts: 13.33 - 4.79 = 8.55, 4.79 + 8.49 = 13.28 (it is on the other side, so add), 4.79 - 0 = 4.79.
+S I_{XX} = 129544 + 128312 - 15053 = 2.43 × 10^5 cm^4
+E I_{YY} = [71111 + 800 × 1.88^2] + [62832 + 628.3 × 4.79^2] - [7854 + 314.2 × 4.79^2]
+S I_{YY} = 73938 + 77229 - 15053 = 1.36 × 10^5 cm^4
+T Take the origin on the common line of two parts. The numbers become small. If a centre is below the line, keep its y negative and the shift comes right by itself.
+
+#b-ad23
+N Right triangle: 50 cm wide at the top, 70 cm deep, right angle at the top right. Hole of 15 cm diameter (r = 7.5), 25 cm from the left and 25 cm below the top. **To find:** I_{XX} and I_{YY} about the centroid.
+D Take x from the left end and y from the level of the bottom tip. Hole centre: x = 25, y = 70 - 25 = 45.
+D Triangle centroid: one third from the right angle corner. So x = 50 - 50/3 = 33.33, y = 70 - 70/3 = 46.67.
+Y In a right triangle the centroid is closer to the right angle corner, because most of the area is there.
+G Part | a (cm²) | x | y | ax | ay ;; Triangle | 1750 | 33.33 | 46.67 | 58333 | 81667 ;; Hole | -176.7 | 25 | 45 | -4418 | -7952 ;; Total | 1573.3 |  |  | 53915 | 73715
+E x̄ = Σax/Σa and ȳ = Σay/Σa
+S x̄ = 53915/1573.3 = 34.27 cm from the left end
+S ȳ = 73715/1573.3 = 46.85 cm, which is 23.15 cm below the top edge
+E Own values: triangle 50 × 70^3/36 = 476389 about X and 70 × 50^3/36 = 243056 about Y. Hole πr^4/4 = 2485 for both.
+Y For X, the side at right angles to the axis is the 70 cm depth, so it gets the cube. For Y it is the 50 cm width.
+E I_{XX} = [476389 + 1750 × 0.19^2] - [2485 + 176.7 × 1.85^2]
+S I_{XX} = 476450 - 3092 = 4.73 × 10^5 cm^4
+E I_{YY} = [243056 + 1750 × 0.94^2] - [2485 + 176.7 × 9.27^2]
+Y For the hole, both its own value and its shift are removed.
+S I_{YY} = 244589 - 17669 = 2.27 × 10^5 cm^4
+T If the hole is small, the final I must be only a little smaller than that of the full triangle. 4.73 against 4.76 is fine. This check takes no time.
+
+#b-wall200
+N Mass = 200 kg. Cables from A(1.2, 2, 0) to B(0, 12, 8) and C(0, 12, -10). P is horizontal, along x. **To find:** P, T_{AB}, T_{AC}.
+D W = 200 × 9.81 = 1962 N, down (-j).
+D Vectors from A: AB = -1.2i + 10j + 8k, AC = -1.2i + 10j - 10k.
+E Lengths: AB = √(1.44 + 100 + 64) = 12.862, AC = √(1.44 + 100 + 100) = 14.193
+E Let p = T_{AB}/12.862 and q = T_{AC}/14.193
+Y This removes the square roots from the equations until the last step.
+E ΣF_z = 0: 8p - 10q = 0
+Y P is along x and W is along y. So only the two cables have a z part. This is the simplest equation, so take it first.
+S p = 1.25q
+E ΣF_y = 0: 10p + 10q = 1962
+Y The upward parts of the two cables carry the full weight.
+S 10 × 2.25q = 1962, so q = 87.2 and p = 109
+S T_{AB} = 109 × 12.862 = 1402 N
+S T_{AC} = 87.2 × 14.193 = 1238 N
+E ΣF_x = 0: P = 1.2p + 1.2q
+Y The cables pull the cylinder back to the wall. P must hold it away.
+S P = 1.2 × 196.2 = 235.4 N
+T Order of the equations: z, then y, then x. Take the equation with the fewest unknowns first. Check: P is small compared with the tensions, because the cylinder is only 1.2 m away from the wall.
+
+#b-aa24
+N I-section in cm: top flange 24 × 6, web 6 × 48, bottom flange 48 × 6. **To find:** I about the X axis marked at the middle of the web, and about the Y axis of symmetry.
+D Divide into three rectangles. The X axis is at the middle of the web. So the centre of each flange is 24 + 3 = 27 cm away.
+Y The web is 48 cm high, so half is 24. Half of the flange thickness is 3.
+E Top flange: bd^3/12 + ah^2 = 24 × 6^3/12 + 144 × 27^2
+S = 432 + 104976 = 105408 cm^4
+E Web: 6 × 48^3/12
+S = 55296 cm^4 (no shift, because the axis passes through its centre)
+E Bottom flange: 48 × 6^3/12 + 288 × 27^2
+S = 864 + 209952 = 210816 cm^4
+Y Look at the size of the shift terms. Nearly all of I comes from the flanges, because they are far from the axis. This is why steel beams have the shape of an I.
+S I_{XX} = 105408 + 55296 + 210816 = 371520 cm^4
+E I_{YY} = 6 × 24^3/12 + 48 × 6^3/12 + 6 × 48^3/12
+Y For the vertical axis the horizontal side gets the cube. All three centres are on this axis, so there is no shift.
+S I_{YY} = 6912 + 864 + 55296 = 63072 cm^4
+T Read which axis is asked: "the axis shown" or "the centroidal axis". If it is centroidal, first find ȳ and then shift: I_G = 371520 - 720 × 5.4^2 = 3.505 × 10^5 cm^4. Writing both answers with one line of reason is the safest way.
+
+#b-tria24
+N Top P(0, 10, 0). Feet A(-4, 0, 0), B(5, 0, 2), C(-2, 0, -3), in metres. At P: 8 kN along +x and 16 kN down. **To find:** the forces in the legs.
+D Assume every leg pulls at P (tension). A negative answer then means compression.
+Y We cannot see which leg is pulled and which is pushed. So assume the same for all and let the sign tell.
+D Vectors from P: PA = -4i - 10j, PB = 5i - 10j + 2k, PC = -2i - 10j - 3k.
+E Lengths: PA = √116 = 10.77, PB = √129 = 11.36, PC = √113 = 10.63
+E Let a, b, c = force/length for the three legs
+E ΣF_z = 0: 2b - 3c = 0
+Y PA has no z part and the loads have no z part. So start here.
+S b = 1.5c
+E ΣF_y = 0: -10 (a + b + c) - 16 = 0
+S a + 1.5c + c = -1.6, so a = -1.6 - 2.5c
+E ΣF_x = 0: -4a + 5b - 2c + 8 = 0
+S 6.4 + 10c + 7.5c - 2c + 8 = 0, so 15.5c = -14.4
+S c = -0.929, b = -1.394, a = -1.6 + 2.323 = 0.723
+E Force = value × length
+S F_A = 0.723 × 10.77 = 7.78 kN, F_B = -1.394 × 11.36 = -15.83 kN, F_C = -0.929 × 10.63 = -9.88 kN
+S PA is positive, so it is in tension. PB and PC are negative, so they are in compression.
+Y The 8 kN push along +x tries to tip the tripod over towards B. So leg A on the other side is pulled.
+T Always finish with the words tension or compression for each leg. The number alone is only half of the answer.
+
+#b-am24
+N Rectangle 80 × 40 mm. Quarter circle r = 20 cut at the top left. Right triangle 40 × 40 cut at the bottom right. **To find:** I_{XX} and I_{YY} about the centroid.
+D Origin at the bottom left. Shape = rectangle - quarter circle - triangle.
+D Quarter circle: centroid is 4r/3π = 8.49 mm from each straight edge. So x = 8.49, y = 40 - 8.49 = 31.51.
+D Triangle: right angle at (80, 0). Centroid is one third of 40 = 13.33 mm from each short side. So x = 80 - 13.33 = 66.67, y = 13.33.
+G Part | a (mm²) | x | y | ax | ay ;; Rectangle | 3200 | 40 | 20 | 128000 | 64000 ;; Quarter circle | -314.2 | 8.49 | 31.51 | -2667 | -9900 ;; Triangle | -800 | 66.67 | 13.33 | -53333 | -10667 ;; Total | 2085.8 |  |  | 72000 | 43433
+E x̄ = Σax/Σa and ȳ = Σay/Σa
+S x̄ = 72000/2085.8 = 34.52 mm, ȳ = 43433/2085.8 = 20.82 mm
+E Own values. Rectangle: 80 × 40^3/12 = 426667 and 40 × 80^3/12 = 1706667. Quarter circle: 0.055r^4 = 8781 for both. Triangle: bh^3/36 = 71111 for both.
+Y 0.055r^4 is for a quarter circle about its own centroid. It is half of the 0.11r^4 of a semicircle.
+E I_{XX} = [426667 + 3200 × 0.82^2] - [8781 + 314.2 × 10.69^2] - [71111 + 800 × 7.49^2]
+Y Shifts from ȳ = 20.82: rectangle 0.82, quarter circle 31.51 - 20.82 = 10.69, triangle 20.82 - 13.33 = 7.49.
+S I_{XX} = 428835 - 44672 - 115988 = 2.68 × 10^5 mm^4
+E I_{YY} = [1706667 + 3200 × 5.48^2] - [8781 + 314.2 × 26.03^2] - [71111 + 800 × 32.15^2]
+S I_{YY} = 1802818 - 221639 - 897920 = 6.83 × 10^5 mm^4
+T Table 1 for the centroid, table 2 for the own value, h and ah^2. With two clean tables you can finish this in 15 minutes and every row has its marks.
+
+#b-sm24
+N A(50, 0, 0), B(0, 50, 40), C(0, 62, -50), in mm. 2000 N along AB, 1500 N along AC. **To find:** the resultant at A.
+D Vectors from A: AB = -50i + 50j + 40k, AC = -50i + 62j - 50k.
+Y The cables pull A towards B and C. So subtract the coordinates of A from those of B and C.
+E Length AB = √(2500 + 2500 + 1600) = √6600 = 81.24 mm
+E Length AC = √(2500 + 3844 + 2500) = √8844 = 94.04 mm
+E T_{AB} = 2000/81.24 × AB
+S T_{AB} = -1230.9i + 1230.9j + 984.7k
+E T_{AC} = 1500/94.04 × AC
+S T_{AC} = -797.5i + 988.9j - 797.5k
+Y mm cancels with mm, so the units of the lengths do not matter in a unit vector.
+E R = T_{AB} + T_{AC}
+S R = -2028.4i + 2219.8j + 187.2k
+S |R| = √(2028.4^2 + 2219.8^2 + 187.2^2) = 3012.8 N
+E cos θ_x = -2028.4/3012.8, cos θ_y = 2219.8/3012.8, cos θ_z = 187.2/3012.8
+S θ_x = 132.3°, θ_y = 42.5°, θ_z = 86.4°
+S Check: 0.4533 + 0.5429 + 0.0039 = 1.000. Correct.
+T A negative cosine gives an angle bigger than 90°. That is right and does not need a change. Write the check cos² + cos² + cos² = 1 at the end.
+
+#b-an24
+N Semicircular ring: outer radius 20 cm, inner radius 16 cm. **To find:** I_{XX} and I_{YY} about the centroid.
+D Shape = outer semicircle - inner semicircle. It is symmetric about Y, so only ȳ is needed. Reference line = the base (common diameter).
+E Areas: a_1 = π × 20^2/2 = 628.3, a_2 = π × 16^2/2 = 402.1 cm^2
+S A = 628.3 - 402.1 = 226.2 cm^2
+E Centroids from the base: 4r/3π
+S y_1 = 8.49 cm, y_2 = 6.79 cm
+E ȳ = (a_1y_1 - a_2y_2)/A
+S ȳ = 2602.7/226.2 = 11.51 cm from the base
+Y ȳ is bigger than both y_1 and y_2. This is right, because the removed part takes away the material near the base.
+E About the base: I = πr^4/8 for each semicircle
+S I_{base} = π (20^4 - 16^4)/8 = 62832 - 25736 = 37096 cm^4
+Y Both semicircles have the same base line. So their values can be subtracted directly, without any shift.
+E Parallel axis theorem: I_{XX} = I_{base} - Aȳ^2
+S I_{XX} = 37096 - 226.2 × 11.51^2 = 37096 - 29947 = 7149 cm^4
+E I_{YY} = π (20^4 - 16^4)/8
+Y About the axis of symmetry also, a semicircle is half of a full circle.
+S I_{YY} = 37096 cm^4
+T Use the base as a middle step. Total about the base first, one shift at the end. If you use 0.11r^4 for each part you need two shifts and get the same answer with more work.
+
+#b-trin24
+N Top D(0, 1.8, 0). Feet A(1.2, 0, 0), B(0, 0, 1.2), C(-1, 0, -0.8), in metres. Load 2 kN down. **To find:** the forces in the legs.
+D The load presses down, so all legs are pushed. Take each leg force as a push on D, from the foot towards D.
+Y A tripod with only a downward load inside its base always has all its legs in compression.
+D Vectors from the feet to D: AD = -1.2i + 1.8j, BD = 1.8j - 1.2k, CD = i + 1.8j + 0.8k.
+E Lengths: AD = BD = √(1.44 + 3.24) = 2.163, CD = √(1 + 3.24 + 0.64) = 2.209
+E Let a, b, c = force/length
+E ΣF_x = 0: -1.2a + 1.0c = 0
+S a = 0.833c
+E ΣF_z = 0: -1.2b + 0.8c = 0
+S b = 0.667c
+Y x and z have only two unknowns each. So write a and b in terms of c first.
+E ΣF_y = 0: 1.8 (a + b + c) = 2
+Y The upward parts of the three legs carry the load.
+S 0.833c + 0.667c + c = 2.5c = 1.111
+S c = 0.444, a = 0.370, b = 0.296
+E Force = value × length
+S F_A = 0.370 × 2.163 = 0.801 kN
+S F_B = 0.296 × 2.163 = 0.641 kN
+S F_C = 0.444 × 2.209 = 0.982 kN
+T Check with the vertical parts: 1.8 × (0.370 + 0.296 + 0.444) = 2.0 kN. If this line is right, the whole answer is right.
+
+#b-ad24
+N Rectangle 200 × 150 mm. Right triangle on its left: 100 mm wide at the top, 150 mm deep, point at the bottom. Semicircle r = 50 mm cut from the middle of the base. **To find:** I about the horizontal centroidal axis.
+D Shape = rectangle + triangle - semicircle. Take the base as the reference line. Only ȳ is needed, because only the horizontal axis is asked.
+D Centres. Rectangle: 75. Triangle: its base is at the top, so its centroid is 150 - 50 = 100 from the bottom. Semicircle: 4r/3π = 21.22 from the base.
+Y The wide side of the triangle is on top. So its centroid is one third from the top, and two thirds from the bottom.
+G Part | a (mm²) | y (mm) | ay | I_x own ;; Rectangle | 30000 | 75 | 2250000 | 56.25 × 10^6 ;; Triangle | 7500 | 100 | 750000 | 9.375 × 10^6 ;; Semicircle | -3927 | 21.22 | -83333 | -0.686 × 10^6 ;; Total | 33573 |  | 2916667 |
+Y Own values: 200 × 150³/12, 100 × 150³/36 and 0.11 × 50⁴.
+E ȳ = Σay/Σa
+S ȳ = 2916667/33573 = 86.9 mm from the base
+E Shifts: rectangle 86.9 - 75 = 11.88, triangle 100 - 86.9 = 13.13, semicircle 86.9 - 21.22 = 65.65 mm
+E I_{XX} = [56.25 × 10^6 + 30000 × 11.88^2] + [9.375 × 10^6 + 7500 × 13.13^2] - [0.686 × 10^6 + 3927 × 65.65^2]
+Y Parallel axis theorem for each part. The cut part is subtracted together with its shift.
+S I_{XX} = (60.48 + 10.67 - 17.61) × 10^6
+S I_{XX} = 53.5 × 10^6 mm^4
+T Before writing y for a triangle, ask "where is its wide side?" The centroid is always h/3 from the wide side. This is the most common error in this type.
+
+#b-sd24
+N Cube of side 2 m, corner O at the origin. 500 N towards A(2, 0, 2), 700 N towards B(2, 2, 0), 800 N towards C(0, 2, 2). **To find:** the resultant.
+D Each force is along a face diagonal. Length of each diagonal = √(4 + 4) = 2.828 m.
+E Unit vector: OA/2.828 = 0.7071i + 0.7071k
+Y Every face diagonal is at 45° to two edges and at 90° to the third edge. So two parts are 0.7071 and one is zero.
+E 500 N: 500 × (0.7071i + 0.7071k)
+S = 353.6i + 353.6k
+E 700 N: 700 × (0.7071i + 0.7071j)
+S = 495i + 495j
+E 800 N: 800 × (0.7071j + 0.7071k)
+S = 565.7j + 565.7k
+E R = sum of i, j and k parts
+S R = 848.5i + 1060.7j + 919.2k
+S |R| = √(848.5^2 + 1060.7^2 + 919.2^2) = 1640 N
+E cos θ_x = 848.5/1640 = 0.517, cos θ_y = 1060.7/1640 = 0.647, cos θ_z = 919.2/1640 = 0.561
+S θ_x = 58.8°, θ_y = 49.7°, θ_z = 55.9°
+S Check: 0.267 + 0.418 + 0.314 = 1.0. Correct.
+T The side of the cube does not matter. 2 m or 5 m gives the same answer, because only the direction is used. Draw the cube with the three diagonals. The figure has its own marks.
+
+#b-am25
+N Square 100 × 100 mm. Quarter circle r = 60 mm cut from the top right corner. **To find:** I_{XX} and I_{YY} about the centroid.
+D Origin at the bottom left. The figure is symmetric about the diagonal, so x̄ = ȳ and I_{XX} = I_{YY}.
+Y Turn the figure about its diagonal and it looks the same. So one calculation gives both answers. Say this in words.
+D The centre of the quarter circle is at the corner (100, 100). Its centroid is 4r/3π = 25.46 mm from both edges. So y = 100 - 25.46 = 74.54.
+G Part | a (mm²) | y (mm) | ay | I own ;; Square | 10000 | 50 | 500000 | 8.333 × 10^6 ;; Quarter circle | -2827.4 | 74.54 | -210744 | -0.711 × 10^6 ;; Total | 7172.6 |  | 289256 |
+Y Own values: square 100⁴/12, quarter circle 0.055r⁴ = 0.055 × 60⁴.
+E ȳ = Σay/Σa
+S x̄ = ȳ = 289256/7172.6 = 40.33 mm
+E Shifts: square 50 - 40.33 = 9.67, quarter circle 74.54 - 40.33 = 34.21 mm
+E I = [8.333 × 10^6 + 10000 × 9.67^2] - [0.711 × 10^6 + 2827.4 × 34.21^2]
+S I = 9.269 × 10^6 - 4.020 × 10^6 = 5.25 × 10^6 mm^4
+S I_{XX} = I_{YY} = 5.25 × 10^6 mm^4
+T Values for a quarter circle: area πr²/4, centroid 4r/3π from both straight edges, own I = 0.055r^4. Write them at the top of your answer before the table.
+
+#b-par423
+N Box 4 × 2 × 3 cm. P = 500 N along EO, Q = 500 N along AD, R = 1000 N along FB. E(4, 0, 3), A(4, 0, 0), D(4, 2, 3), F(0, 0, 3), B(4, 2, 0). **To find:** one force and one couple at O.
+D 2P = 2Q = R = 1000, so P = Q = 500 N and R = 1000 N.
+E EO = -4i - 3k, length 5. P = 500/5 × (-4i - 3k)
+S P = -400i - 300k
+E AD = 2j + 3k, length √13 = 3.606. Q = 500/3.606 × (2j + 3k)
+S Q = 277.4j + 416k
+E FB = 4i + 2j - 3k, length √29 = 5.385. R = 1000/5.385 × (4i + 2j - 3k)
+S R = 742.8i + 371.4j - 557.1k
+E Resultant force = P + Q + R
+S Resultant = 342.8i + 648.7j - 441.1k, size = √(342.8^2 + 648.7^2 + 441.1^2) = 856 N
+Y Moving all forces to O keeps the total force the same. What is lost is their turning effect about O. So we add one couple, equal to the sum of the moments about O.
+E Moment of P about O = 0
+Y P goes along EO, so its line passes through O.
+E Moment of Q = OA × Q = (4i) × (277.4j + 416k)
+S i × j = k and i × k = -j, so it is -1664j + 1109.4k
+E Moment of R = OF × R = (3k) × (742.8i + 371.4j - 557.1k)
+S k × i = j and k × j = -i, so it is -1114.2i + 2228.3j
+S Couple M = -1114.2i + (2228.3 - 1664)j + 1109.4k = -1114.2i + 564.2j + 1109.4k N cm
+S Size = 1670.5 N cm = 16.7 N m
+T "Force and couple at O" has a fixed plan: vectors, add the forces, r × F for each force, add the moments. For r use the easiest point on the line of the force. Choose the one with the most zeros, like A(4, 0, 0) and F(0, 0, 3).
+
+#b-ad25
+N Rectangle 6 × 4 cm. Semicircle r = 2 cm on its left. Right triangle on its right: base 3, height 4, vertical side on the rectangle. **To find:** I_{XX} and I_{YY} about the centroid.
+D Origin at the bottom left corner of the rectangle. All three parts are added, because there is no hole.
+D Centres. Rectangle (3, 2). Semicircle: x = -4r/3π = -0.85, y = 2. Triangle: x = 6 + 3/3 = 7, y = 4/3 = 1.33.
+Y The semicircle is to the left of the origin, so its x is negative. The triangle has its right angle at (6, 0), so its centroid is one third from there in both directions.
+G Part | a (cm²) | x | y | ax | ay | I_x own | I_y own ;; Rectangle | 24 | 3 | 2 | 72 | 48 | 32 | 72 ;; Semicircle | 6.28 | -0.85 | 2 | -5.33 | 12.57 | 6.28 | 1.76 ;; Triangle | 6 | 7 | 1.33 | 42 | 8 | 5.33 | 3 ;; Total | 36.28 |  |  | 108.67 | 68.57 |  |
+Y Own values about X: 6 × 4³/12 = 32, πr⁴/8 = 6.28, 3 × 4³/36 = 5.33. About Y: 4 × 6³/12 = 72, 0.11r⁴ = 1.76, 4 × 3³/36 = 3.
+E x̄ = Σax/Σa and ȳ = Σay/Σa
+S x̄ = 108.67/36.28 = 3.0 cm, ȳ = 68.57/36.28 = 1.89 cm
+E I_{XX} = [32 + 24 × 0.11^2] + [6.28 + 6.28 × 0.11^2] + [5.33 + 6 × 0.557^2]
+S I_{XX} = 32.29 + 6.36 + 7.19 = 45.8 cm^4
+Y All three centres are nearly at the same height. So the shifts are small and the own values matter most.
+E I_{YY} = [72 + 24 × 0.005^2] + [1.76 + 6.28 × 3.84^2] + [3 + 6 × 4.005^2]
+S I_{YY} = 72 + 94.6 + 99.2 = 265.8 cm^4
+Y Here the semicircle and the triangle are far from the axis, so the shifts are big.
+T The flat side of this semicircle is vertical. So the two values change places: πr^4/8 about X and 0.11r^4 about Y. Turn your page and look at it if you are not sure.
+
+#b-sd25
+N Forces at the origin: 35 N to P(2, 2, 6), 25 N to Q(5, -3, 5), 25 N to R(-4, -3, 2), 125 N to S(6, 2, -3). **To find:** the resultant.
+D All forces start at the origin. So the coordinates of each point are directly the direction vector.
+E Lengths: OP = √(4 + 4 + 36) = 6.633, OQ = √(25 + 9 + 25) = 7.681, OR = √(16 + 9 + 4) = 5.385, OS = √(36 + 4 + 9) = 7
+E Each force = size/length × vector
+Y size/length is one number for each force. Calculate it once and multiply it with the three coordinates.
+G Force | size/length | i | j | k ;; 35 N | 5.277 | 10.55 | 10.55 | 31.66 ;; 25 N to Q | 3.255 | 16.27 | -9.76 | 16.27 ;; 25 N to R | 4.642 | -18.57 | -13.93 | 9.28 ;; 125 N | 17.857 | 107.14 | 35.71 | -53.57 ;; Total |  | 115.4 | 22.58 | 3.65
+E R = 115.4i + 22.58j + 3.65k
+S |R| = √(115.4^2 + 22.58^2 + 3.65^2) = 117.6 N
+E cos θ_x = 115.4/117.6, cos θ_y = 22.58/117.6, cos θ_z = 3.65/117.6
+S θ_x = 11.2°, θ_y = 78.9°, θ_z = 88.2°
+Y The 125 N force is much bigger than the others and points mostly along x. So a small θ_x is expected.
+T With four forces the table is the answer. Write the total row in a box and take the size from it.
+
+#b-am26
+N Circle of 20 cm diameter (R = 10). Hole of 10 cm diameter (r = 5), its centre 5 cm to the right of the big centre. **To find:** I_{XX} and I_{YY} about the centroid.
+D Origin at the centre of the big circle. The figure is symmetric about the horizontal diameter, so ȳ = 0.
+E Areas: a_1 = π × 10^2 = 314.16, a_2 = π × 5^2 = 78.54
+S A = 314.16 - 78.54 = 235.62 cm^2
+E x̄ = (a_1 × 0 - a_2 × 5)/A
+Y The big circle is centred at the origin, so its x is zero. The hole is subtracted.
+S x̄ = -392.7/235.62 = -1.67 cm, to the left of the centre
+Y The hole is on the right side. So the balance point moves to the left.
+E I_{XX} = πR^4/4 - πr^4/4
+Y Both centres are on the X axis. So there is no shift.
+S I_{XX} = 7854 - 490.9 = 7363 cm^4
+E Shifts for the Y axis: big circle 1.67, hole 5 + 1.67 = 6.67 cm
+E I_{YY} = [7854 + 314.16 × 1.67^2] - [490.9 + 78.54 × 6.67^2]
+S I_{YY} = 8726.6 - 3981.5 = 4745 cm^4
+T The centroid and the hole are on opposite sides of the centre. So the distances add: 5 + 1.67. Writing 5 - 1.67 is the usual mistake.
+
+#b-sm26
+N Forces at the origin: 40 N through A(-1, 2, 4), 10 N through B(3, 0, -3), 30 N through C(2, -2, 4). **To find:** the resultant and its direction.
+D The forces start at the origin. So the position vectors of A, B and C give the directions.
+E Lengths: OA = √(1 + 4 + 16) = 4.583, OB = √(9 + 0 + 9) = 4.243, OC = √(4 + 4 + 16) = 4.899
+E 40 N: 40/4.583 × (-i + 2j + 4k)
+S = -8.73i + 17.46j + 34.91k
+E 10 N: 10/4.243 × (3i - 3k)
+S = 7.07i - 7.07k
+E 30 N: 30/4.899 × (2i - 2j + 4k)
+S = 12.25i - 12.25j + 24.49k
+Y Force vector = size × unit vector. The unit vector is the position vector divided by its length.
+E R = sum of the three
+S R = 10.59i + 5.21j + 52.34k
+S |R| = √(10.59^2 + 5.21^2 + 52.34^2) = 53.65 N
+E cos θ_x = 10.59/53.65, cos θ_y = 5.21/53.65, cos θ_z = 52.34/53.65
+Y The direction cosines tell how much of R is along each axis.
+S θ_x = 78.6°, θ_y = 84.4°, θ_z = 12.7°
+T Read the points slowly. A zero coordinate, as in B(3, 0, -3), means that part is missing in the vector. The biggest part here is k, so θ_z must be the smallest angle.
+
+#b-amod
+N Triangle: base 10 cm, height 9 cm. Rectangular hole 2 cm wide × 3 cm high, from 3 cm to 6 cm above the base. **To find:** I about the centroidal axis parallel to the base.
+D Shape = triangle - rectangle. Reference line = the base.
+E Triangle: a_1 = 10 × 9/2 = 45 cm^2, y_1 = 9/3 = 3 cm
+E Hole: a_2 = 2 × 3 = 6 cm^2, y_2 = 3 + 1.5 = 4.5 cm
+Y The hole starts at 3 cm and ends at 6 cm. So its centre is halfway, at 4.5 cm.
+E ȳ = (a_1y_1 - a_2y_2)/(a_1 - a_2)
+S ȳ = (135 - 27)/39 = 108/39 = 2.77 cm from the base
+Y The hole is above the centroid of the triangle. So the balance point moves down from 3 to 2.77.
+E Own values: triangle bh^3/36 = 10 × 9^3/36 = 202.5, hole bd^3/12 = 2 × 3^3/12 = 4.5 cm^4
+E Shifts: triangle 3 - 2.77 = 0.23, hole 4.5 - 2.77 = 1.73 cm
+E I_{XX} = [202.5 + 45 × 0.23^2] - [4.5 + 6 × 1.73^2]
+Y Parallel axis theorem for each part, and the whole bracket of the hole is subtracted.
+S I_{XX} = 204.9 - 22.5 = 182.4 cm^4
+T This is the model paper question and the easiest of its kind. Use it to learn the pattern. Then the bigger sections are only longer tables.
+
+#b-mod16
+N Plate in the xy plane with vertical ropes at C(0, 0), at (4, 0) and at (0, 3). Loads: 400 N at (2, 0) and 300 N at (0, 2), in metres. **To find:** the rope tensions.
+D FBD: three rope pulls up, T_C, T_1 at (4, 0), T_2 at (0, 3), and two loads down. All forces are parallel.
+Y For parallel forces in space we have three equations: one force equation and two moment equations. There are three unknowns, so it can be solved.
+E Moments about the y axis: T_1 × 4 = 400 × 2
+Y The y axis passes through C and the rope at (0, 3), and also through the 300 N load. So they have no moment, and only T_1 is unknown.
+S T_1 = 200 N
+E Moments about the x axis: T_2 × 3 = 300 × 2
+Y The x axis passes through C, the rope at (4, 0) and the 400 N load.
+S T_2 = 200 N
+E ΣF_z = 0: T_C + T_1 + T_2 = 400 + 300
+S T_C = 700 - 400 = 300 N
+S Check: every tension is positive, so all ropes are tight.
+T Choose the axis that passes through the most unknowns. Here each axis removes two ropes at once, and the answer comes in one line. "Light" means the weight of the plate is neglected.

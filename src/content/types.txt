@@ -1,0 +1,406 @@
+#equi
+S The words "equilibrium", "two-force body", "three-force body", or a body held by a few forces that all meet at one point.
+W If nothing moves, the pushes to the left and right cancel, and the pushes up and down cancel. Two equations are enough, because forces through one point cannot turn the body.
+R Draw the body alone with all forces.
+R Split each force into a horizontal and a vertical part.
+R Write ΣF_x = 0 and ΣF_y = 0. Two unknowns come out.
+R Check by putting the answers back in one equation.
+T For theory, write the condition in words and also as an equation. The equation carries the mark.
+X Using a moment equation for forces that meet at one point. It gives 0 = 0.
+
+#fbd
+S "Draw the free body diagram of ...". No numbers are asked.
+W The body does not know what is touching it. It only feels forces. So remove every contact and draw a force in its place.
+R Draw only the outline of the body.
+R Mark the weight straight down from its centre.
+R Go round the body. Smooth contact: one force at right angles to the surface. String: a pull away from the body. Hinge: two forces.
+R Write a name on every arrow and mark the angles.
+T Count the contacts in the question figure. The number of reactions in your FBD must match.
+X Drawing the floor, wall or string itself. Only forces are allowed in an FBD.
+
+#lami
+S One load, two strings, all meeting at one joint. Exactly three forces.
+W Three balanced forces make a closed triangle. The sine rule of that triangle is Lami's theorem.
+R Draw the joint with three arrows going out.
+R Find the angle between each pair of forces. The three angles must add up to 360°.
+R Write force/sin(opposite angle) for each force and make them equal.
+R Use the known load to find the other two.
+T The angle in Lami is the angle between the other two forces, not the angle of the string with the wall.
+X Using Lami when four forces act at the joint.
+
+#plaw
+S Two forces and the angle between them. The size or direction of the resultant is asked.
+W Two forces drawn tail to tail make two sides of a parallelogram. The diagonal is their total.
+R Place both forces tail to tail and mark θ between them.
+R R = √(P^2 + Q^2 + 2PQ cos θ).
+R tan α = Q sin θ/(P + Q cos θ), measured from P.
+R Check that R is between P - Q and P + Q.
+T If the forces are at right angles, cos 90° = 0 and R = √(P^2 + Q^2). See this and save time.
+X Taking the angle from head to tail in place of tail to tail.
+
+#sqr
+S Forces along the sides or diagonals of a square, triangle or hexagon. "Find the resultant and its position."
+W The forces do not meet at one point. So the resultant has a size, a direction and also a place. Moments give the place.
+R Write the corners with coordinates. The order of the letters gives the arrow: AB goes from A to B.
+R Find ΣF_x and ΣF_y, then R and θ.
+R Take moments of all forces about one corner. Choose the corner with the most forces passing through it.
+R d = ΣM/R. If R = 0 and ΣM is not zero, the answer is a couple.
+T A diagonal of a square is at 45°. So it gives equal x and y parts, 0.707 of the force.
+X Stopping after R and θ. The question asks for the position too.
+
+#trans
+S "State and explain the principle of transmissibility" or "superposition".
+W A rigid body does not bend. So only the line of the force matters, not the point on this line where you push.
+R Write the statement.
+R Draw the body with the force at A, and again with the force at B on the same line.
+R Explain with two equal and opposite forces added at B.
+R Write the limit: it is true only for rigid bodies and only for the external effect.
+T The figure with three small sketches (force at A, two forces added at B, force at B) is the proof. Draw all three.
+X Forgetting the words "rigid body" and "external effect".
+
+#varig
+S "State and prove Varignon's theorem", or a slanting force whose moment is wanted.
+W The turning effect of the whole is equal to the sum of the turning effects of its parts.
+R Write the statement and R × d = ΣF × d.
+R Draw the forces and the resultant from one point O, and the moment centre A.
+R Compare the parts of each force at right angles to OA.
+R In a sum: split the slanting force and take the moment of each part.
+T KTU's 2019 valuation gave 2 marks for the statement and 1 for the figure. So never leave out the figure.
+X Mixing the slant length with the perpendicular distance.
+
+#cyl
+S Two or three smooth cylinders or balls in a channel or box. "Find the reactions at all contact points."
+W Smooth contact means the push is at right angles to the surface. Between two balls it is along the line of centres. So a triangle of centres gives every angle.
+R Draw the triangle of centres. Longest side = sum of the radii. Horizontal side = width - both radii.
+R Find sin θ and cos θ.
+R FBD of the top cylinder. ΣF_y = 0, then ΣF_x = 0.
+R FBD of the lower cylinder with the contact force reversed. Again two equations.
+R Check: floor reaction = total weight, if the walls are vertical and the floor is flat.
+T Do not find θ in degrees unless it is asked. sin and cos from the triangle are more exact.
+X Starting with the lower cylinder. It has three unknowns.
+
+#res
+S Several forces at one point with their angles. "Find the resultant" or "find the missing force".
+W Any slanting force is the same as one horizontal and one vertical force together. Horizontals can be added, and verticals can be added.
+R Make a table: force, x part, y part.
+R Put the signs first: right and up are plus.
+R Add both columns. R = √((ΣF_x)^2 + (ΣF_y)^2).
+R tan θ = ΣF_y/ΣF_x. Say the quadrant in words.
+T For a slope of 3 up and 4 across, use 0.6 and 0.8 directly.
+X Using cos for every x part. If the angle is given from the vertical, sin and cos change places.
+
+#str
+S A string or rope with weights tied at two or more joints. The tensions and one weight are asked.
+W Each joint is at rest. So each joint is a small equilibrium problem with two equations.
+R Start with the joint where the load is known and only two tensions are unknown.
+R Write ΣF_x = 0 and ΣF_y = 0, or use Lami.
+R Carry the common tension to the next joint. It pulls in the opposite direction there.
+R Solve the next joint in the same way.
+T The horizontal part of the tension is the same along the full string, if all loads are vertical. Use it to check.
+X Drawing the middle string as pulling in the same direction at both joints.
+
+#whl
+S A wheel or roller that must be pulled over a step or kerb. "Find the least force."
+W When the wheel is just about to lift, the floor gives no reaction. Everything turns about the corner of the step.
+R Write "floor reaction = 0 at the moment of lifting".
+R Mark the corner of the step. Find its distances from the centre with the triangle: r, r - h, and the third side.
+R Take moments about the corner: force × its arm = weight × its arm.
+R For the least force, pull at right angles to the line from the corner to the centre.
+T Three forces act: W, P and the push of the corner. They must meet at one point, so Lami also works.
+X Keeping the floor reaction in the equation.
+
+#claw
+S Friction theory: Coulomb's laws, angle of friction, angle of repose, cone of friction.
+W Friction only matches the push up to a limit. The limit is µ times the normal reaction.
+R Write the definition in one sentence.
+R Write the formula: F = µN or µ = tan φ.
+R Draw the block with W, N, F and R.
+R Finish with one example.
+T All these terms come from one triangle with sides N and F. Draw that triangle in each answer.
+X Writing that friction depends on the contact area.
+
+#fblk
+S A block on a floor or a slope with µ given. "Find the force to move it", or "find µ".
+W "Just moves" or "about to slide" means friction has reached its limit µN. This gives one extra equation.
+R Decide which way the block is about to move. Draw friction against it.
+R Take axes along and at right angles to the surface.
+R First equation: at right angles to the surface. It gives N.
+R Second equation: along the surface, with F = µN.
+R Two blocks: a separate FBD for each, with the same tension.
+T Never write N = W without checking. Any force with a part towards or away from the surface changes N.
+X Drawing friction in the direction of motion.
+
+#wdg
+S A wedge pushed under a block, µ or φ given. "Find the force to raise the load."
+W Every surface gives one total reaction that leans by φ from the normal. So the block has only three forces, and it can be solved first.
+R Write the motion of each body: wedge goes in, block goes up.
+R Change µ to φ: tan φ = µ.
+R FBD of the block: W, wall reaction at φ to the horizontal, wedge reaction at (α + φ) to the vertical.
+R ΣF_x = 0 and ΣF_y = 0 for the block.
+R FBD of the wedge with the common reaction reversed. ΣF_y = 0, then ΣF_x = 0 gives P.
+T The sketch part of a 14-mark answer has 4 marks. Draw both FBDs big, with every arrow named.
+X Turning the reaction to the wrong side of the normal. It always leans against the sliding.
+
+#lad
+S A ladder on a wall with µ at the floor, at the wall, or both. A man may be climbing.
+W The ladder is about to slip, so friction is µN at both ends. Three equations of equilibrium are then enough.
+R FBD: two reactions and two frictions, the weight at the middle, and the man.
+R ΣF_x = 0 and ΣF_y = 0 give both normal reactions.
+R ΣM about the foot = 0. Heights take sin θ and horizontal distances take cos θ.
+R Solve for the angle, the distance climbed or the load.
+T If the angle is asked, divide the moment equation by cos θ. Only tan θ is left.
+X Using the angle with the wall as the angle with the floor.
+
+#par
+S Several vertical forces on a bar with distances. "Find the resultant and its position", or "force and couple at A".
+W Parallel forces simply add with signs. Their moment about a point tells where the total acts.
+R R = ΣF, with up as positive.
+R ΣM about one end, with anticlockwise as positive.
+R Position: x = ΣM/R.
+R For a force and couple at a point: R at that point and the ΣM about that point.
+T The force is the same at every point, but the couple changes. Check with ΣM_B = ΣM_A ± R × AB.
+X Forgetting to say on which side of A the resultant acts.
+
+#beam
+S A beam with loads, usually a hinge at A and a roller at B. "Find the reactions."
+W The beam does not move and does not turn. Moments about the hinge remove two unknowns at once and leave only the roller reaction.
+R Split the slanting loads. Change a spread load to w × l at its middle.
+R FBD: H_A and V_A at the hinge, R_B at right angles to the roller base.
+R ΣM_A = 0 gives R_B.
+R ΣF_y = 0 gives V_A. ΣF_x = 0 gives H_A.
+R R_A = √(H_A^2 + V_A^2) and its angle.
+T If the roller is on a slope, its reaction also has a horizontal part. It must come in ΣF_x.
+X Multiplying a couple by a distance. A couple goes into ΣM as it is.
+
+#supp
+S Theory on types of supports, reactions or types of beams.
+W A support gives a reaction only in the direction in which it stops the beam.
+R Draw a small sketch of each support.
+R Write which movements it stops.
+R Mark the reactions: roller 1, hinge 2, fixed 3.
+T The numbers 1, 2, 3 are the heart of the answer. Write them next to the sketches.
+X Giving a moment at a hinge. A hinge lets the beam turn, so it has no moment.
+
+#axes
+S "State and prove the parallel axis theorem" or "perpendicular axis theorem".
+W Both proofs take one small area dA, write its distance from the axis, and add for the whole figure.
+R Statement in words, then the formula.
+R Figure with both axes and dA marked.
+R Write I = ∫(distance)^2 dA and open it.
+R Give the reason for the term that becomes zero, or for r^2 = x^2 + y^2.
+T Parallel: ∫y dA = 0 about the centroid. Perpendicular: Pythagoras. One key line for each proof.
+X Mixing up the two names. Parallel has Ah^2, perpendicular has a sum of two.
+
+#cent
+S "Locate the centroid" of a T, L, Z, I section or a plate with holes.
+W The moment of the whole area about a line is equal to the sum of the moments of its parts.
+R Choose the bottom left corner as the origin. Look for symmetry.
+R Divide the figure into simple shapes and number them.
+R Table: a, x, y, ax, ay. Holes are negative in a, ax and ay.
+R x̄ = Σax/Σa and ȳ = Σay/Σa.
+T Before calculating, guess the place. The centroid moves towards the bigger part and away from holes.
+X Measuring y from the wrong edge for one of the parts.
+
+#mi
+S "Find the moment of inertia of the section about the centroidal axes." It is asked in every paper.
+W The formula of each simple shape is only for its own centroid. The parallel axis theorem shifts all of them to one common axis, and then they can be added.
+R Table 1: a, x, y, ax, ay. Find x̄ and ȳ.
+R Table 2: own I of each part, h, and ah^2.
+R I_{XX} = Σ(own I + ah^2) with h in the y direction. Holes are subtracted.
+R I_{YY} in the same way with h in the x direction.
+T Write the own values first: rectangle bd³/12, triangle bh³/36, semicircle 0.11r⁴, quarter circle 0.055r⁴. In a KTU valuation each own value had 2 marks.
+X Using ȳ itself as h. h is the difference between ȳ and the y of the part.
+
+#midef
+S Definitions of moment of inertia or radius of gyration, or "derive I for a rectangle or triangle".
+W Moment of inertia adds area × distance squared. A thin strip parallel to the axis has one distance for all its points.
+R Draw the figure, the axis and a thin strip parallel to the axis.
+R Write the area of the strip.
+R Write I = ∫y^2 dA with the limits.
+R Integrate and simplify.
+T The side at right angles to the axis gets the cube. Use this to check your final formula.
+X Drawing the strip at right angles to the axis.
+
+#massmi
+S Mass moment of inertia of a disc, ring, rod or cylinder.
+W It is the same idea as area moment of inertia, but with mass: ∫r^2 dm.
+R Take a small ring or a small length as the element.
+R Write its mass using mass per unit area or length.
+R Write I = ∫r^2 dm with the limits.
+R Use the perpendicular axis theorem for the diameter.
+T Ring mr², disc mr²/2, rod ml²/12, sphere 2mr²/5. Learn these four.
+X Leaving the density in the final answer. Replace it with the total mass m.
+
+#papp
+S "State the Pappus-Guldinus theorems", or the surface or volume of a body made by rotation.
+W Every small piece moves on a circle. On average the pieces move as far as the centroid moves.
+R Write the statement.
+R Draw the curve or area, the axis and the centroid.
+R Take a small piece, write its circle 2πx, and add.
+R Replace ∫x dL by x̄L, or ∫x dA by x̄A.
+T Length gives surface and area gives volume. Give the sphere as an example.
+X Leaving out the condition that the axis must not cut the figure.
+
+#vec
+S A force with i, j, k, and two points. "Find the moment about the point."
+W The moment vector is r × F. The cross product keeps only the part of the force that turns the body.
+R r = point on the force - moment centre.
+R Write the determinant: i j k, then r, then F.
+R Open it. The j part has a minus sign in front.
+R Size = √(M_x^2 + M_y^2 + M_z^2).
+T Check: M · F must be zero. It takes five seconds.
+X Taking r from the force to the moment centre. All the signs become wrong.
+
+#sp
+S Cables, tripod legs or forces through given points in x, y, z. It is asked in every paper.
+W A line between two points gives the direction. Force = size × unit vector. After that everything is simple adding of i, j and k.
+R Write the coordinates of all points.
+R Vector = end - start. Find its length.
+R Resultant type: write each force as a vector, add, find the size and the three angles.
+R Unknown type: ΣF_x = 0, ΣF_y = 0, ΣF_z = 0. Let p = force/length.
+R Multiply p by the length at the end. Say tension or compression.
+T Take first the equation with the fewest unknowns. Look for a zero coordinate.
+X Forgetting to multiply p, q and r by the lengths.
+
+#kin
+S Distance, speed, acceleration and time, with no force. Two stones or two cars, or a formula in t.
+W Constant acceleration has three ready equations. If the acceleration changes with time, only calculus works.
+R List u, v, a, s, t. Mark what is given and what is asked.
+R Constant a: choose the equation without the quantity that is not needed.
+R Formula in t: differentiate for v and a, integrate for s and find C.
+R Two bodies: write one equation for each, from the same starting point and the same clock.
+T Translate the words: "from rest" u = 0, "comes to rest" v = 0, "maximum velocity" a = 0, "meet" same position.
+X Using the same time for both bodies when one starts later.
+
+#proj
+S A ball, stone or shell in the air. Range, height, "just clears a wall", or "hits a target".
+W Gravity acts only down. So the horizontal speed never changes, and the vertical motion is a simple up and down throw. Time joins the two.
+R Split u: u_x = u cos α and u_y = u sin α.
+R Same level: use the formulas for T, h and R directly.
+R Different level: vertical equation with the height difference, solve for t, then x = u_xt.
+R Wall and range given: y = x tan α (1 - x/R).
+T For the ratio of range and height, tan α = 4h/R gives the answer in one line.
+X Using the range formula when it lands at a different level.
+
+#dal
+S "State D'Alembert's principle", or a person in a lift.
+W Move ma to the other side of F = ma, and the moving body looks like a body at rest.
+R Draw all real forces.
+R Mark the acceleration, and add ma in the opposite direction.
+R Write ΣF = 0 with this extra force.
+R Lift going up: R = W + ma. Going down: R = W - ma.
+T At constant speed a = 0, so the reaction is simply W. This is a common trick question.
+X Drawing ma in the direction of the motion.
+
+#conn
+S Two blocks joined by a string or a bar, or one block pulled along a floor or a slope with an acceleration.
+W Each body follows ΣF = ma. The string makes the acceleration and the tension equal for both.
+R Decide the direction of motion by comparing the pulls.
+R FBD of each body, with friction against the motion.
+R For each body: forces along the motion - forces against it = ma.
+R Add the equations. T cancels and a comes.
+R Put a back to find T. Use s = ½at^2 or v = at if asked.
+T Fast check: a = (driving force - resisting force)/total mass.
+X Using the weight in newtons as the mass. m = W/9.81.
+
+#mpul
+S One of the pulleys can move, and a load hangs from it. It is a favourite 14-mark question.
+W Two parts of the string hold the movable pulley. So it gets twice the pull but moves half the distance.
+R Write: movable pulley body gets 2T and a, free end body gets T and 2a.
+R Find the direction: compare half of the load with the pull of the other body, friction included.
+R Write ΣF = ma for each body with its own acceleration.
+R Put T from one equation in the other. Find a, then T.
+R Give both accelerations with directions.
+T T must lie between the two values you compared for the direction. If not, there is a sign mistake.
+X Giving the same acceleration to both bodies.
+
+#curv
+S A car or train on a curve with a radius. "Find the tangential and normal acceleration."
+W On a curve the speed and the direction can both change. Each change needs its own acceleration, and the two are at right angles.
+R Change km/h to m/s.
+R a_t = (v - u)/t, or from v^2 = u^2 + 2a_ts.
+R Find the speed at the asked moment.
+R a_n = v^2/r with this speed.
+R a = √(a_t^2 + a_n^2).
+T Length of a quarter circle = πr/2. Use it when the arc length is given in place of the radius.
+X Using the final speed for a_n when an earlier moment is asked.
+
+#theo
+S Work-energy, impulse-momentum, collisions, or theory on these.
+W Force through a distance changes kinetic energy. Force through a time changes momentum.
+R See what is given: distance means work-energy, time means impulse-momentum.
+R Work-energy: Fs = ½mv^2 - ½mu^2.
+R Impulse: Ft = mv - mu.
+R Collision: momentum equation and e = separation/approach. Solve the two together.
+T For a ball bouncing on the floor, e = √(h_2/h_1).
+X Forgetting the minus sign for a body that moves in the opposite direction.
+
+#ic
+S "What is the instantaneous centre?", a rolling wheel, a sliding ladder or a crank and connecting rod.
+W At any moment there is one point with zero velocity. The body is only rotating about this point at that moment.
+R Mark the directions of velocity at two points.
+R Draw a line at right angles to each velocity. They meet at I.
+R ω = v_A/IA.
+R v_B = ω × IB.
+T It is the most repeated theory question. Practise the figure till you can draw it in one minute.
+X Drawing the lines along the velocities and not at right angles to them.
+
+#rkin
+S A wheel, rotor or flywheel with rpm, revolutions and time. No mass and no torque.
+W Rotation has the same equations as straight line motion. θ is for s, ω for v and α for a.
+R Change rpm to rad/s with 2πN/60, and revolutions to radians with 2π.
+R Draw the ω-t graph if there are two or three phases.
+R Choose the equation with only one unknown.
+R Change back to revolutions if asked.
+T If only revolutions are asked, work in rev/s. Average speed × time gives the answer directly.
+X Mixing revolutions and radians in one equation.
+
+#rotk
+S Torque, moment of inertia, or weights hanging from a pulley with mass.
+W M = Iα is the F = ma of rotation. A pulley with mass needs a net moment, so the tensions on its two sides are different.
+R Find I: mk^2, or ½mr^2 for a solid disc, or mr^2 for a ring.
+R Hanging weights: one equation ΣF = ma for each.
+R Pulley: (T_2 - T_1) r = Iα.
+R Join them with a = rα. Add to remove the tensions.
+R Put a back to find the tensions.
+T The pulley works like an extra mass I/r². So a = (net weight)/(sum of masses + I/r²). Use it to check.
+X Using k in place of r for the arm of the rope.
+
+#shm
+S A particle in SHM with velocities at two distances, or amplitude and period.
+W Speed and position are joined by v² = ω²(A² - x²). Time and position are joined by sine or cosine.
+R Two velocities: write the equation twice and subtract. ω comes, then A.
+R Period given: ω = 2π/T.
+R v_{max} = Aω at the centre and a_{max} = Aω^2 at the ends.
+R Time questions: x = A sin ωt from the centre, x = A cos ωt from the end.
+T Keep the calculator in RAD mode for all ωt values.
+X Taking the stroke as the amplitude. Amplitude is half of the stroke.
+
+#shmd
+S Definitions and derivations of simple harmonic motion.
+W The restoring force grows with the distance and always points to the centre. This gives a = -ω²x.
+R Definition with the two key phrases: "proportional to displacement" and "towards the mean position".
+R Draw the circle with P and its shadow N.
+R x = A cos ωt. Differentiate for v, and again for a.
+R T = 2π/ω and f = 1/T.
+T The minus sign in a = -ω^2x means "towards the centre". Say it in words.
+X Writing that the velocity is constant.
+
+#spr
+S A mass on one or more springs. "Find the frequency", "find the stiffness".
+W A stiffer spring pulls back harder, so it is faster. A bigger mass is harder to move, so it is slower. ω² = k/m says both.
+R Change k to N/m. If W is given in newtons, m = W/9.81.
+R More than one spring: series 1/k = 1/k_1 + 1/k_2, parallel k = k_1 + k_2.
+R ω = √(k/m), f = ω/2π, T = 1/f.
+R v_{max} = Aω and a_{max} = Aω^2.
+T A block between two springs, one on each side, is parallel.
+X Using kN/m or N/cm in the formula.
+
+#vib
+S "Differentiate between free and forced", "damped and undamped", or "degrees of freedom".
+W Free or forced tells who keeps the motion going. Damped or undamped tells if energy is lost.
+R Two columns with three rows: meaning, amplitude or frequency, example.
+R Draw the two graphs of displacement against time.
+R Add one line on resonance or on the equation of motion.
+T Examples get marks: a guitar string (free), a washing machine (forced), a shock absorber (damped).
+X Writing that damping and forced vibration are opposites. They are two different ideas.
